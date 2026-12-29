@@ -1,0 +1,341 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>毛概客观题刷题与记忆回顾（2023版 · 440题）</title>
+  <link rel="stylesheet" href="assets/styles.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <!-- 顶部导航栏 -->
+    <header class="topbar">
+      <div class="topbar-brand">
+        <span class="brand-badge" aria-hidden="true">概</span>
+        <div class="brand-text">
+          <h1>毛概客观题刷题台</h1>
+          <p class="brand-sub" id="brandSub">2023版配套题库 · 共 440 题</p>
+        </div>
+      </div>
+
+      <nav class="mode-tabs" role="tablist" aria-label="学习模式">
+        <button class="mode-tab active" data-mode="practice" role="tab" aria-selected="true">刷题</button>
+        <button class="mode-tab" data-mode="recite" role="tab" aria-selected="false">背题·闪卡</button>
+        <button class="mode-tab" data-mode="wrong" role="tab" aria-selected="false">
+          错题本
+          <span class="tab-badge" id="wrongTabBadge">0</span>
+        </button>
+        <button class="mode-tab" data-mode="exam" role="tab" aria-selected="false">模拟自测</button>
+      </nav>
+
+      <div class="topbar-actions">
+        <button class="icon-btn" id="sheetToggleBtn" type="button" title="展开/收起答题卡" aria-label="展开或收起答题卡">
+          <span class="btn-glyph" aria-hidden="true">▦</span>
+          <span class="btn-label">答题卡</span>
+        </button>
+        <button class="icon-btn" id="shortcutBtn" type="button" title="键盘快捷键（?）" aria-label="键盘快捷键">
+          <span class="btn-glyph" aria-hidden="true">⌨</span>
+        </button>
+        <button class="icon-btn" id="themeToggleBtn" type="button" title="切换浅色/深色主题" aria-label="切换主题">
+          <span class="btn-glyph" id="themeGlyph" aria-hidden="true">☾</span>
+        </button>
+        <button class="icon-btn" id="settingsBtn" type="button" title="进度与设置" aria-label="进度与设置">
+          <span class="btn-glyph" aria-hidden="true">⚙</span>
+        </button>
+      </div>
+    </header>
+
+    <!-- 进度概览条 -->
+    <section class="stats-strip" aria-label="复习进度总览">
+      <div class="stat-pill">
+        <span class="stat-label">已做</span>
+        <strong id="statDone">0 / 440</strong>
+      </div>
+      <div class="stat-pill stat-green">
+        <span class="stat-label">正确率</span>
+        <strong id="statAccuracy">—</strong>
+      </div>
+      <div class="stat-pill stat-red">
+        <span class="stat-label">错题本</span>
+        <strong id="statWrong">0</strong>
+      </div>
+      <div class="stat-pill stat-amber">
+        <span class="stat-label">待复习</span>
+        <strong id="statReview">0</strong>
+      </div>
+      <div class="stat-pill">
+        <span class="stat-label">已掌握</span>
+        <strong id="statMastered">0</strong>
+      </div>
+      <div class="stat-pill">
+        <span class="stat-label">收藏</span>
+        <strong id="statBookmarked">0</strong>
+      </div>
+      <div class="overall-progress" title="总体作答进度">
+        <div class="overall-progress-fill" id="overallProgressFill" style="width: 0%"></div>
+      </div>
+    </section>
+
+    <!-- 主体布局：主内容区 + 答题卡侧栏 -->
+    <div class="workspace">
+      <main class="main-pane" id="mainPane">
+        <!-- 筛选栏（刷题与背题模式显示） -->
+        <section class="filter-panel card" id="filterPanel" aria-label="筛选与搜索">
+          <div class="filter-row">
+            <div class="filter-group" id="typeFilterGroup" role="group" aria-label="题型筛选">
+              <button class="chip active" data-type="all" type="button">全部</button>
+              <button class="chip" data-type="single" type="button">单选</button>
+              <button class="chip" data-type="multiple" type="button">多选</button>
+              <button class="chip" data-type="judge" type="button">判断</button>
+            </div>
+
+            <div class="filter-select-wrap">
+              <label for="statusFilter" class="sr-only">状态筛选</label>
+              <select id="statusFilter" class="select-input">
+                <option value="all">状态：全部</option>
+                <option value="unseen">状态：未做</option>
+                <option value="wrong">状态：已错（错题本）</option>
+                <option value="bookmarked">状态：已收藏</option>
+                <option value="review">状态：待复习</option>
+                <option value="mastered">状态：已掌握</option>
+              </select>
+            </div>
+
+            <div class="search-wrap">
+              <input
+                type="search"
+                id="searchInput"
+                class="text-input"
+                placeholder="搜题干 / 选项 / 题号 / P页码 / 笔记..."
+                autocomplete="off"
+              />
+            </div>
+
+            <button class="ghost-btn" id="resetFiltersBtn" type="button">重置</button>
+          </div>
+
+          <div class="filter-row filter-row-secondary">
+            <div class="page-presets" id="pagePresetGroup" aria-label="页码快捷分段">
+              <span class="mini-label">页码：</span>
+              <button class="chip chip-sm active" data-range="all" type="button">全部</button>
+              <button class="chip chip-sm" data-range="1-50" type="button">P1-50</button>
+              <button class="chip chip-sm" data-range="51-100" type="button">P51-100</button>
+              <button class="chip chip-sm" data-range="101-150" type="button">P101-150</button>
+              <button class="chip chip-sm" data-range="151-200" type="button">P151-200</button>
+              <button class="chip chip-sm" data-range="201-260" type="button">P201-260</button>
+              <button class="chip chip-sm" data-range="none" type="button">无页码</button>
+            </div>
+
+            <div class="page-custom">
+              <input type="number" id="pageMinInput" class="num-input" min="1" max="300" placeholder="起页" aria-label="起始页码" />
+              <span class="sep">-</span>
+              <input type="number" id="pageMaxInput" class="num-input" min="1" max="300" placeholder="止页" aria-label="结束页码" />
+            </div>
+
+            <span class="match-count" id="matchCount">匹配 440 题</span>
+          </div>
+        </section>
+
+        <!-- 动态主视图容器 -->
+        <section id="viewContainer" class="view-container" aria-live="polite"></section>
+      </main>
+
+      <!-- 答题卡侧栏 -->
+      <aside class="sheet-sidebar card" id="sheetSidebar" aria-label="全题库答题卡">
+        <div class="sheet-header">
+          <h2 id="sheetTitle">全题库答题卡</h2>
+          <button class="icon-btn icon-btn-sm mobile-only" id="sheetCloseBtn" type="button" aria-label="关闭答题卡">✕</button>
+        </div>
+        <div class="sheet-legend">
+          <span><i class="dot dot-unseen"></i>未做</span>
+          <span><i class="dot dot-correct"></i>答对</span>
+          <span><i class="dot dot-wrong"></i>答错</span>
+          <span><i class="dot dot-review"></i>待复习</span>
+          <span><i class="dot dot-star"></i>收藏</span>
+        </div>
+        <div class="sheet-body" id="sheetBody"></div>
+      </aside>
+    </div>
+
+    <div class="sidebar-backdrop" id="sidebarBackdrop"></div>
+
+    <!-- 底部快捷键提示条 -->
+    <footer class="footer-bar">
+      <span>快捷键：<kbd>A-D</kbd> / <kbd>1-4</kbd> 选选项</span>
+      <span><kbd>Enter</kbd> 提交 / 下一题</span>
+      <span><kbd>←</kbd> <kbd>→</kbd> 切换</span>
+      <span><kbd>Space</kbd> 闪卡翻面</span>
+      <span><kbd>S</kbd> 收藏</span>
+      <span><kbd>?</kbd> 更多</span>
+      <span class="footer-right">数据本地离线保存 · 仅基于 2023 版原 Word 题库整理</span>
+    </footer>
+  </div>
+
+  <!-- 设置与进度管理弹窗 -->
+  <div class="modal-overlay hidden" id="settingsModal" role="dialog" aria-modal="true" aria-labelledby="settingsModalTitle">
+    <div class="modal-card">
+      <div class="modal-header">
+        <h2 id="settingsModalTitle">进度管理与偏好设置</h2>
+        <button class="icon-btn icon-btn-sm" data-close-modal="settingsModal" type="button" aria-label="关闭">✕</button>
+      </div>
+      <div class="modal-body">
+        <div class="settings-section">
+          <h3>答题偏好</h3>
+          <label class="toggle-row">
+            <span>题目乱序（刷题 / 抽背）</span>
+            <input type="checkbox" id="optShuffleQuestions" />
+          </label>
+          <label class="toggle-row">
+            <span>选项乱序（单选 / 多选，按原键精准判题）</span>
+            <input type="checkbox" id="optShuffleOptions" />
+          </label>
+          <label class="toggle-row">
+            <span>答对后自动跳转下一题（刷题模式）</span>
+            <input type="checkbox" id="optAutoNext" />
+          </label>
+          <label class="toggle-row">
+            <span>错题自动移出规则</span>
+            <select id="optWrongRemoveRule" class="select-input">
+              <option value="streak1">答对 1 次移出</option>
+              <option value="streak2">连对 2 次移出</option>
+              <option value="manual">仅手动移出</option>
+            </select>
+          </label>
+        </div>
+
+        <div class="settings-section">
+          <h3>备份与恢复（JSON）</h3>
+          <p class="helper-text">所有作答记录、错题本、收藏、熟练度、自测历史与笔记均保存在当前浏览器 <code>localStorage</code> 中。</p>
+          <div class="btn-row">
+            <button class="btn btn-primary" id="exportDataBtn" type="button">导出进度 JSON</button>
+            <label class="btn btn-secondary file-label">
+              导入恢复 JSON
+              <input type="file" id="importDataInput" accept="application/json,.json" hidden />
+            </label>
+          </div>
+        </div>
+
+        <div class="settings-section danger-zone">
+          <h3>重置学习记录</h3>
+          <p class="helper-text">将清空所有刷题记录、错题本、收藏、笔记与自测历史（不影响原题库）。</p>
+          <button class="btn btn-danger" id="resetProgressBtn" type="button">重置全部学习记录</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- 快捷键说明弹窗 -->
+  <div class="modal-overlay hidden" id="shortcutModal" role="dialog" aria-modal="true" aria-labelledby="shortcutModalTitle">
+    <div class="modal-card modal-card-sm">
+      <div class="modal-header">
+        <h2 id="shortcutModalTitle">键盘快捷键</h2>
+        <button class="icon-btn icon-btn-sm" data-close-modal="shortcutModal" type="button" aria-label="关闭">✕</button>
+      </div>
+      <div class="modal-body">
+        <table class="shortcut-table">
+          <tbody>
+            <tr><td><kbd>A</kbd> <kbd>B</kbd> <kbd>C</kbd> <kbd>D</kbd> 或 <kbd>1</kbd>–<kbd>4</kbd></td><td>选择对应选项（单选 / 多选）</td></tr>
+            <tr><td><kbd>1</kbd> / <kbd>T</kbd>、<kbd>2</kbd> / <kbd>F</kbd></td><td>判断题：选「√ 正确」或「× 错误」</td></tr>
+            <tr><td><kbd>Enter</kbd></td><td>多选题提交答案；已判题时跳到下一题</td></tr>
+            <tr><td><kbd>←</kbd> / <kbd>→</kbd></td><td>上一题 / 下一题</td></tr>
+            <tr><td><kbd>Space</kbd></td><td>闪卡模式：显示 / 隐藏答案</td></tr>
+            <tr><td><kbd>S</kbd></td><td>收藏 / 取消收藏当前题</td></tr>
+            <tr><td><kbd>Esc</kbd></td><td>关闭弹窗或收起抽屉</td></tr>
+            <tr><td><kbd>?</kbd></td><td>打开此快捷键说明</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </div>
+
+  <!-- 轻提示 Toast -->
+  <div class="toast-container" id="toastContainer" aria-live="polite"></div>
+
+  <!-- 离线直开题库数据与主脚本 -->
+  <script src="data/questions.js"></script>
+  <script src="assets/app.js"></script>
+
+<!-- REVIEW_HUB_FLOAT_START -->
+<style id="review-hub-float-style">
+  #review-hub-float {
+    position: fixed;
+    left: 12px;
+    bottom: 76px;
+    z-index: 99990;
+    display: inline-flex;
+    align-items: center;
+    gap: 2px;
+    padding: 3px 4px 3px 10px;
+    border-radius: 999px;
+    background: rgba(15, 23, 42, 0.82);
+    color: #f8fafc;
+    border: 1px solid rgba(255, 255, 255, 0.18);
+    box-shadow: 0 6px 18px rgba(15, 23, 42, 0.22);
+    backdrop-filter: blur(8px);
+    -webkit-backdrop-filter: blur(8px);
+    font-family: system-ui, -apple-system, "Segoe UI", "PingFang SC", "Microsoft YaHei", sans-serif;
+    font-size: 12px;
+    line-height: 1.2;
+    user-select: none;
+    transition: opacity 0.18s ease, transform 0.18s ease;
+  }
+  #review-hub-float:hover {
+    background: rgba(15, 23, 42, 0.94);
+    transform: translateY(-1px);
+  }
+  #review-hub-float a {
+    color: #f8fafc !important;
+    text-decoration: none !important;
+    font-weight: 600;
+    white-space: nowrap;
+    padding: 4px 4px 4px 0;
+  }
+  #review-hub-float button {
+    appearance: none;
+    border: 0;
+    background: transparent;
+    color: rgba(248, 250, 252, 0.72);
+    font-size: 14px;
+    line-height: 1;
+    width: 22px;
+    height: 22px;
+    border-radius: 999px;
+    cursor: pointer;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 0;
+  }
+  #review-hub-float button:hover {
+    background: rgba(255, 255, 255, 0.16);
+    color: #fff;
+  }
+  @media print {
+    #review-hub-float { display: none !important; }
+  }
+</style>
+<div id="review-hub-float" role="navigation" aria-label="返回复习总站">
+  <a href="../../index.html">🏠 总站</a>
+  <button type="button" id="review-hub-float-close" title="本次浏览隐藏悬浮按钮" aria-label="隐藏悬浮按钮">×</button>
+</div>
+<script>
+  (function () {
+    var el = document.getElementById('review-hub-float');
+    var btn = document.getElementById('review-hub-float-close');
+    if (!el) return;
+    try {
+      if (sessionStorage.getItem('hide_hub_float') === '1') {
+        el.style.display = 'none';
+      }
+    } catch (e) {}
+    if (btn) {
+      btn.addEventListener('click', function () {
+        el.style.display = 'none';
+        try { sessionStorage.setItem('hide_hub_float', '1'); } catch (e) {}
+      });
+    }
+  })();
+</script>
+<!-- REVIEW_HUB_FLOAT_END -->
+</body>
+</html>

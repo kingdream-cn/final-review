@@ -1,0 +1,5426 @@
+{
+  "meta": {
+    "title": "高频电子线路期末快速复习题库",
+    "chapters": {
+      "ch1": "第1章 绪论",
+      "ch2": "第2章 高频小信号放大器",
+      "ch3": "第3章 高频功率放大器",
+      "ch4": "第4章 正弦波振荡器",
+      "ch5": "第5章 振幅调制、解调及混频"
+    },
+    "total_objective": 325,
+    "total_mcq": 201,
+    "total_tf": 124,
+    "total_short": 42,
+    "with_images": 25,
+    "by_chapter": {
+      "ch1": 28,
+      "ch2": 111,
+      "ch3": 60,
+      "ch4": 41,
+      "ch5": 85
+    },
+    "by_source": {
+      "高频电子线路客观题.docx": 128,
+      "通信电子线路题库.pdf": 146,
+      "高频电子线路学习通题整理.pdf": 51
+    }
+  },
+  "objective": [
+    {
+      "id": "q_001",
+      "type": "mcq",
+      "chapter": "ch1",
+      "section": "1 绪论",
+      "source": "高频电子线路客观题.docx",
+      "stem": "根据(   )信号类型，把调制分为模拟调制和数字调制。",
+      "options": [
+        "载波",
+        "已调波",
+        "调制",
+        "语音"
+      ],
+      "answer": "C",
+      "images": []
+    },
+    {
+      "id": "q_002",
+      "type": "mcq",
+      "chapter": "ch1",
+      "section": "1 绪论",
+      "source": "高频电子线路客观题.docx",
+      "stem": "关于超外差式收音机中，中频信号描述正确的是(   )。",
+      "options": [
+        "声音的中频是3400Hz",
+        "不同收音机有不同的中频",
+        "是高频信号",
+        "是低频信号"
+      ],
+      "answer": "C",
+      "images": []
+    },
+    {
+      "id": "q_003",
+      "type": "mcq",
+      "chapter": "ch1",
+      "section": "1 绪论",
+      "source": "高频电子线路客观题.docx",
+      "stem": "哪项不是调制的作用：(   )",
+      "options": [
+        "改变频率",
+        "多路复用",
+        "放大",
+        "便于天线制作"
+      ],
+      "answer": "C",
+      "images": []
+    },
+    {
+      "id": "q_004",
+      "type": "mcq",
+      "chapter": "ch1",
+      "section": "1 绪论",
+      "source": "高频电子线路客观题.docx",
+      "stem": "发送设备的核心是()电路。",
+      "options": [
+        "放大",
+        "滤波",
+        "天线",
+        "调制"
+      ],
+      "answer": "D",
+      "images": []
+    },
+    {
+      "id": "q_005",
+      "type": "mcq",
+      "chapter": "ch1",
+      "section": "1 绪论",
+      "source": "高频电子线路客观题.docx",
+      "stem": "与直接放大式接收机相比，超外差式接收机的结构特点是具有(   )。",
+      "options": [
+        "解调电路",
+        "载波电路",
+        "混频电路",
+        "本振电路"
+      ],
+      "answer": "C",
+      "images": []
+    },
+    {
+      "id": "q_006",
+      "type": "mcq",
+      "chapter": "ch1",
+      "section": "1 绪论",
+      "source": "高频电子线路客观题.docx",
+      "stem": "下列电路是线性电路的是(   )。",
+      "options": [
+        "调制器",
+        "高频小信号放大器",
+        "丙类功率放大器",
+        "混频器"
+      ],
+      "answer": "B",
+      "images": []
+    },
+    {
+      "id": "q_007",
+      "type": "mcq",
+      "chapter": "ch1",
+      "section": "1 绪论",
+      "source": "高频电子线路客观题.docx",
+      "stem": "下面(  )不是高频电子线路的基本电路。",
+      "options": [
+        "调制器",
+        "振荡器",
+        "音频放大器",
+        "功放"
+      ],
+      "answer": "C",
+      "images": []
+    },
+    {
+      "id": "q_008",
+      "type": "mcq",
+      "chapter": "ch1",
+      "section": "1 绪论",
+      "source": "高频电子线路客观题.docx",
+      "stem": "“超外差”是指(   )信号超过(   )信号一个固定的频率差。",
+      "options": [
+        "输入、本振",
+        "本振、输入",
+        "输入、中频",
+        "中频、输入"
+      ],
+      "answer": "B",
+      "images": []
+    },
+    {
+      "id": "q_009",
+      "type": "mcq",
+      "chapter": "ch1",
+      "section": "1 绪论",
+      "source": "高频电子线路客观题.docx",
+      "stem": "哪个不是模拟调制",
+      "options": [
+        "AM",
+        "FM",
+        "PM",
+        "ASK"
+      ],
+      "answer": "D",
+      "images": []
+    },
+    {
+      "id": "q_010",
+      "type": "mcq",
+      "chapter": "ch1",
+      "section": "题库PDF",
+      "source": "通信电子线路题库.pdf",
+      "stem": "为了有效地发射电磁波,天线尺寸必须与辐射信号的 。",
+      "options": [
+        "频率相比拟",
+        "振幅相比拟",
+        "相位相比拟",
+        "波长相比拟"
+      ],
+      "answer": "D",
+      "images": []
+    },
+    {
+      "id": "q_011",
+      "type": "mcq",
+      "chapter": "ch1",
+      "section": "题库PDF",
+      "source": "通信电子线路题库.pdf",
+      "stem": "下列表述正确的是 。",
+      "options": [
+        "低频信号可直接从天线上有效地辐射",
+        "低频信号必须装载到高频信号上才能有效地辐射",
+        "低频信号和高频信号都不能从天线上有效地辐射",
+        "低频信号和高频信号都能从天线上有效地辐射"
+      ],
+      "answer": "B",
+      "images": []
+    },
+    {
+      "id": "q_012",
+      "type": "mcq",
+      "chapter": "ch1",
+      "section": "题库PDF",
+      "source": "通信电子线路题库.pdf",
+      "stem": "调制应用在通信系统的 。",
+      "options": [
+        "输入变换器",
+        "发送设备",
+        "接收设备",
+        "输出变换器"
+      ],
+      "answer": "B",
+      "images": []
+    },
+    {
+      "id": "q_013",
+      "type": "mcq",
+      "chapter": "ch1",
+      "section": "题库PDF",
+      "source": "通信电子线路题库.pdf",
+      "stem": "如图所示电路,已知开关 S 断开时,该电路发生谐振。当把开关 S 合上时, 电路呈现 。",
+      "options": [
+        "感性",
+        "阻性",
+        "容性",
+        "不确定"
+      ],
+      "answer": "C",
+      "images": []
+    },
+    {
+      "id": "q_014",
+      "type": "mcq",
+      "chapter": "ch1",
+      "section": "题库PDF",
+      "source": "通信电子线路题库.pdf",
+      "stem": "如图所示的正弦交流电路,电源电压为 220V,当频率为 50Hz 电路发生谐振, 若将将电源的频率变为 70Hz,电压的有效值不变,则电流将 。",
+      "options": [
+        "变小",
+        "无法确定",
+        "变大",
+        "不变"
+      ],
+      "answer": "A",
+      "images": []
+    },
+    {
+      "id": "q_015",
+      "type": "mcq",
+      "chapter": "ch1",
+      "section": "题库PDF",
+      "source": "通信电子线路题库.pdf",
+      "stem": "下面哪个器件不能实现频谱的线性搬移。",
+      "options": [
+        "二极管",
+        "三极管",
+        "电阻",
+        "场效应管"
+      ],
+      "answer": "C",
+      "images": []
+    },
+    {
+      "id": "q_016",
+      "type": "tf",
+      "chapter": "ch1",
+      "section": "1 绪论",
+      "source": "高频电子线路客观题.docx",
+      "stem": "不同广播电台的信号，利用频率复用技术可以同时传输。",
+      "options": [
+        "对",
+        "错"
+      ],
+      "answer": "对",
+      "images": []
+    },
+    {
+      "id": "q_017",
+      "type": "tf",
+      "chapter": "ch1",
+      "section": "1 绪论",
+      "source": "高频电子线路客观题.docx",
+      "stem": "光纤是利用光波传输，是无线信道。",
+      "options": [
+        "对",
+        "错"
+      ],
+      "answer": "错",
+      "images": []
+    },
+    {
+      "id": "q_018",
+      "type": "tf",
+      "chapter": "ch1",
+      "section": "1 绪论",
+      "source": "高频电子线路客观题.docx",
+      "stem": "线性电路指输入输出信号频率不变。",
+      "options": [
+        "对",
+        "错"
+      ],
+      "answer": "对",
+      "images": []
+    },
+    {
+      "id": "q_019",
+      "type": "tf",
+      "chapter": "ch1",
+      "section": "1 绪论",
+      "source": "高频电子线路客观题.docx",
+      "stem": "在高频电路中需要处理的基带信号、载波信号和已调波信号都属于高频的范畴。",
+      "options": [
+        "对",
+        "错"
+      ],
+      "answer": "错",
+      "images": []
+    },
+    {
+      "id": "q_020",
+      "type": "tf",
+      "chapter": "ch1",
+      "section": "题库PDF",
+      "source": "通信电子线路题库.pdf",
+      "stem": "失配是指信号源内阻不与晶体管输入阻抗匹配，晶体管输出端的负载阻抗 不与本级晶体管的输出阻抗匹配。",
+      "options": [
+        "对",
+        "错"
+      ],
+      "answer": "对",
+      "images": []
+    },
+    {
+      "id": "q_021",
+      "type": "tf",
+      "chapter": "ch1",
+      "section": "题库PDF",
+      "source": "通信电子线路题库.pdf",
+      "stem": "Y 参数等效电路中正向传输导纳越大，晶体管的放大能力越强。",
+      "options": [
+        "对",
+        "错"
+      ],
+      "answer": "对",
+      "images": []
+    },
+    {
+      "id": "q_022",
+      "type": "tf",
+      "chapter": "ch1",
+      "section": "题库PDF",
+      "source": "通信电子线路题库.pdf",
+      "stem": "由于晶体管内部存在寄生电容 Cb’c ,高频时形成内反馈,影响放大器的稳定 性。",
+      "options": [
+        "对",
+        "错"
+      ],
+      "answer": "对",
+      "images": []
+    },
+    {
+      "id": "q_023",
+      "type": "tf",
+      "chapter": "ch1",
+      "section": "题库PDF",
+      "source": "通信电子线路题库.pdf",
+      "stem": "调谐放大器主要由放大器和调谐回路两部分组成。",
+      "options": [
+        "对",
+        "错"
+      ],
+      "answer": "对",
+      "images": []
+    },
+    {
+      "id": "q_024",
+      "type": "tf",
+      "chapter": "ch1",
+      "section": "题库PDF",
+      "source": "通信电子线路题库.pdf",
+      "stem": "高频电路中的元件包含线性和非线性元件。",
+      "options": [
+        "对",
+        "错"
+      ],
+      "answer": "对",
+      "images": []
+    },
+    {
+      "id": "q_025",
+      "type": "tf",
+      "chapter": "ch1",
+      "section": "题库PDF",
+      "source": "通信电子线路题库.pdf",
+      "stem": "非线性电路的分析方法包括:幂级数分析法，线性时变电路分析法。",
+      "options": [
+        "对",
+        "错"
+      ],
+      "answer": "对",
+      "images": []
+    },
+    {
+      "id": "q_026",
+      "type": "tf",
+      "chapter": "ch1",
+      "section": "题库PDF",
+      "source": "通信电子线路题库.pdf",
+      "stem": "频谱非线性搬移电路对输入信号频谱不仅在频域上搬移，而且频谱结构 也发生变化。",
+      "options": [
+        "对",
+        "错"
+      ],
+      "answer": "对",
+      "images": []
+    },
+    {
+      "id": "q_027",
+      "type": "tf",
+      "chapter": "ch1",
+      "section": "题库PDF",
+      "source": "通信电子线路题库.pdf",
+      "stem": "二极管平衡电路中当两个二极管特性不一致或变压器不对称时，将使控 制信号分量泄露。",
+      "options": [
+        "对",
+        "错"
+      ],
+      "answer": "对",
+      "images": []
+    },
+    {
+      "id": "q_028",
+      "type": "tf",
+      "chapter": "ch1",
+      "section": "题库PDF",
+      "source": "通信电子线路题库.pdf",
+      "stem": "单差分对电路，电流源通道为线性通道，差模输入通道为非线性通道且 呈(双曲)正切函数关系。",
+      "options": [
+        "对",
+        "错"
+      ],
+      "answer": "对",
+      "images": []
+    },
+    {
+      "id": "q_029",
+      "type": "mcq",
+      "chapter": "ch2",
+      "section": "2-1",
+      "source": "高频电子线路客观题.docx",
+      "stem": "常用高频电路中，需要考虑高频效应的无源元件是：(    )",
+      "options": [
+        "电感",
+        "电阻",
+        "三极管",
+        "电容"
+      ],
+      "answer": "A",
+      "images": []
+    },
+    {
+      "id": "q_030",
+      "type": "mcq",
+      "chapter": "ch2",
+      "section": "2-1",
+      "source": "高频电子线路客观题.docx",
+      "stem": "将谐振回路与信号源和负载直接相连，下面描述不正确的是(    )。 回路的品质因数下降 回路的调谐频率发生偏移 选择性变差",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "电路不稳定"
+      ],
+      "answer": "D",
+      "images": []
+    },
+    {
+      "id": "q_031",
+      "type": "mcq",
+      "chapter": "ch2",
+      "section": "2-1",
+      "source": "高频电子线路客观题.docx",
+      "stem": "工作频率相同的条件下，串并联之间的等效是指（   ）。",
+      "options": [
+        "电阻相等",
+        "电抗不变",
+        "阻抗相等",
+        "性质不变"
+      ],
+      "answer": "C",
+      "images": []
+    },
+    {
+      "id": "q_032",
+      "type": "mcq",
+      "chapter": "ch2",
+      "section": "2-1",
+      "source": "高频电子线路客观题.docx",
+      "stem": "（请看下图作答）",
+      "options": [
+        "电感分压，接入电感23两端",
+        "电感分压，接入电感12两端",
+        "互感耦合，接入电感45两端",
+        "电感分压，接入电感13两端"
+      ],
+      "answer": "B",
+      "images": [
+        "assets/quiz_imgs/image1.png"
+      ]
+    },
+    {
+      "id": "q_033",
+      "type": "mcq",
+      "chapter": "ch2",
+      "section": "2-1",
+      "source": "高频电子线路客观题.docx",
+      "stem": "（请看下图作答）",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "answer": "C",
+      "images": [
+        "assets/quiz_imgs/image2.png"
+      ]
+    },
+    {
+      "id": "q_034",
+      "type": "mcq",
+      "chapter": "ch2",
+      "section": "2-1",
+      "source": "高频电子线路客观题.docx",
+      "stem": "当工作频率小于谐振频率时，并联回路的性质相当于(   )。",
+      "options": [
+        "电容",
+        "电阻",
+        "电感",
+        "0"
+      ],
+      "answer": "C",
+      "images": []
+    },
+    {
+      "id": "q_035",
+      "type": "mcq",
+      "chapter": "ch2",
+      "section": "2-1",
+      "source": "高频电子线路客观题.docx",
+      "stem": "下面常用的阻抗变换电路不包括(    )。",
+      "options": [
+        "电容分压式",
+        "电阻分压式",
+        "电感分压式",
+        "互感耦合式"
+      ],
+      "answer": "B",
+      "images": []
+    },
+    {
+      "id": "q_036",
+      "type": "mcq",
+      "chapter": "ch2",
+      "section": "2-1",
+      "source": "高频电子线路客观题.docx",
+      "stem": "当工作频率小于谐振频率时，串联联回路的性质相当于（   ）。",
+      "options": [
+        "电阻",
+        "0",
+        "电感",
+        "电容"
+      ],
+      "answer": "D",
+      "images": []
+    },
+    {
+      "id": "q_037",
+      "type": "mcq",
+      "chapter": "ch2",
+      "section": "2-1",
+      "source": "高频电子线路客观题.docx",
+      "stem": "（请看下图作答）",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "answer": "A",
+      "images": [
+        "assets/quiz_imgs/image3.png"
+      ]
+    },
+    {
+      "id": "q_038",
+      "type": "mcq",
+      "chapter": "ch2",
+      "section": "2-1",
+      "source": "高频电子线路客观题.docx",
+      "stem": "下列不属于高频振荡回路作用的是（    ）。",
+      "options": [
+        "滤波",
+        "匹配",
+        "阻抗变换",
+        "放大"
+      ],
+      "answer": "D",
+      "images": []
+    },
+    {
+      "id": "q_039",
+      "type": "mcq",
+      "chapter": "ch2",
+      "section": "2-2",
+      "source": "高频电子线路客观题.docx",
+      "stem": "（请看下图作答）",
+      "options": [
+        "并联",
+        "串联",
+        "短路",
+        "断路"
+      ],
+      "answer": "A",
+      "images": [
+        "assets/quiz_imgs/image4.png"
+      ]
+    },
+    {
+      "id": "q_040",
+      "type": "mcq",
+      "chapter": "ch2",
+      "section": "2-2",
+      "source": "高频电子线路客观题.docx",
+      "stem": "高频电路中不可以短路的是(   )电容。",
+      "options": [
+        "旁路",
+        "谐振",
+        "耦合",
+        "滤波"
+      ],
+      "answer": "B",
+      "images": []
+    },
+    {
+      "id": "q_041",
+      "type": "mcq",
+      "chapter": "ch2",
+      "section": "2-2",
+      "source": "高频电子线路客观题.docx",
+      "stem": "单回路谐振放大器的矩形系数(   )。",
+      "options": [
+        "与元件有关",
+        "近似等于10",
+        "与带宽有关",
+        "近似等于1"
+      ],
+      "answer": "B",
+      "images": []
+    },
+    {
+      "id": "q_042",
+      "type": "mcq",
+      "chapter": "ch2",
+      "section": "2-2",
+      "source": "高频电子线路客观题.docx",
+      "stem": "高频电路中，晶体管的输入导纳在电路可等效为(   )。",
+      "options": [
+        "纯电阻",
+        "电容",
+        "电导和电容并联",
+        "电导和电感并联"
+      ],
+      "answer": "C",
+      "images": []
+    },
+    {
+      "id": "q_043",
+      "type": "mcq",
+      "chapter": "ch2",
+      "section": "2-2",
+      "source": "高频电子线路客观题.docx",
+      "stem": "共(   )极的晶体管可以组成反相放大器。",
+      "options": [
+        "其余都不对",
+        "基",
+        "集电",
+        "射"
+      ],
+      "answer": "D",
+      "images": []
+    },
+    {
+      "id": "q_044",
+      "type": "mcq",
+      "chapter": "ch2",
+      "section": "2-2",
+      "source": "高频电子线路客观题.docx",
+      "stem": "在高频电路中，晶体管采用(      )等效电路。",
+      "options": [
+        "h参数",
+        "混合",
+        "线性",
+        "y参数"
+      ],
+      "answer": "D",
+      "images": [
+        "assets/quiz_imgs/image5.png"
+      ]
+    },
+    {
+      "id": "q_045",
+      "type": "mcq",
+      "chapter": "ch2",
+      "section": "2-3",
+      "source": "高频电子线路客观题.docx",
+      "stem": "引入(  )反馈电路，可以减小Yre的影响。",
+      "options": [
+        "內部电感",
+        "外部电感",
+        "外部电容",
+        "外加电阻"
+      ],
+      "answer": "C",
+      "images": []
+    },
+    {
+      "id": "q_046",
+      "type": "mcq",
+      "chapter": "ch2",
+      "section": "2-3",
+      "source": "高频电子线路客观题.docx",
+      "stem": "（请看下图作答）",
+      "options": [
+        "高频放大",
+        "天线",
+        "变频",
+        "中放"
+      ],
+      "answer": "A",
+      "images": [
+        "assets/quiz_imgs/image8.png"
+      ]
+    },
+    {
+      "id": "q_047",
+      "type": "mcq",
+      "chapter": "ch2",
+      "section": "2-3",
+      "source": "高频电子线路客观题.docx",
+      "stem": "功放为(   )类时，输出效率最高。",
+      "options": [
+        "丙",
+        "甲",
+        "甲乙",
+        "乙"
+      ],
+      "answer": "A",
+      "images": []
+    },
+    {
+      "id": "q_048",
+      "type": "mcq",
+      "chapter": "ch2",
+      "section": "2-3",
+      "source": "高频电子线路客观题.docx",
+      "stem": "(   ),可以提高小信号谐振放大器谐振时的电压增益。",
+      "options": [
+        "增加谐振电导",
+        "使用Yfe小的晶体管",
+        "使用Yoe大的晶体管",
+        "增加谐振电阻"
+      ],
+      "answer": "D",
+      "images": []
+    },
+    {
+      "id": "q_049",
+      "type": "mcq",
+      "chapter": "ch2",
+      "section": "2-3",
+      "source": "高频电子线路客观题.docx",
+      "stem": "为了降低整机噪声，对接收机最前端放大器的要求是(   )。",
+      "options": [
+        "噪声系数大",
+        "功率增益高",
+        "频率高",
+        "滤波效果好"
+      ],
+      "answer": "B",
+      "images": []
+    },
+    {
+      "id": "q_050",
+      "type": "mcq",
+      "chapter": "ch2",
+      "section": "题库PDF",
+      "source": "通信电子线路题库.pdf",
+      "stem": "关于电感的品质因数 Q 说法不正确的是 。",
+      "options": [
+        "电感 Q 值定义为 wL/R，其中：w 为工作角频率，L 为电感量，R 为损耗电 阻",
+        "电感 Q 值越高，储能越强",
+        "电感 Q 值反映电感线圈损耗大小",
+        "电感 Q 值越低，储能越强"
+      ],
+      "answer": "D",
+      "images": []
+    },
+    {
+      "id": "q_051",
+      "type": "mcq",
+      "chapter": "ch2",
+      "section": "题库PDF",
+      "source": "通信电子线路题库.pdf",
+      "stem": "关于 LC 串联谐振回路谐振时的说法不正确的是 。",
+      "options": [
+        "回路电流最小",
+        "回路电阻最小",
+        "串联谐振频率为",
+        "串联谐振也称为电压谐振,需要注意元器件的耐压问题"
+      ],
+      "answer": "A",
+      "images": []
+    },
+    {
+      "id": "q_052",
+      "type": "mcq",
+      "chapter": "ch2",
+      "section": "题库PDF",
+      "source": "通信电子线路题库.pdf",
+      "stem": "关于 LC 并联谐振回路中的感性和容性说法正确的是 。",
+      "options": [
+        "当外加信号源频率大于谐振频率时,呈容性",
+        "当外加信号源频率小于谐振频率时,电流相位超前电压",
+        "当外加信号源频率大于谐振频率时,电压相位超前电流",
+        "当外加信号源频率小于谐振频率时,呈容性"
+      ],
+      "answer": "A",
+      "images": []
+    },
+    {
+      "id": "q_053",
+      "type": "mcq",
+      "chapter": "ch2",
+      "section": "题库PDF",
+      "source": "通信电子线路题库.pdf",
+      "stem": "关于 LC 串联或并联谐振回路中的广义失谐系数ξ,错误的说法是",
+      "options": [
+        "回路谐振时的广义失谐系数等于零",
+        "当失谐不大时,广义失谐系数=品质因数×2×频率偏移/谐振频率",
+        "反映回路失谐量的大小,即回路偏离谐振频率的程度",
+        "广义失谐系数定义为回路谐振时的电抗之和除以损耗电阻 R"
+      ],
+      "answer": "D",
+      "images": []
+    },
+    {
+      "id": "q_054",
+      "type": "mcq",
+      "chapter": "ch2",
+      "section": "题库PDF",
+      "source": "通信电子线路题库.pdf",
+      "stem": "下列关于串谐和并谐的谐振曲线,错误的说法是 。",
+      "options": [
+        "回路品质因数越高,通频带越小",
+        "回路品质因数越高,谐振曲线越尖锐",
+        "并联谐振回路的谐振曲线 N(f)=失谐时的电压/谐振时的电压",
+        "串谐回路和并谐回路的相频特性均为-arctgξ 。"
+      ],
+      "answer": "D",
+      "images": []
+    },
+    {
+      "id": "q_055",
+      "type": "mcq",
+      "chapter": "ch2",
+      "section": "题库PDF",
+      "source": "通信电子线路题库.pdf",
+      "stem": "设接入系数为 p,则关于抽头的等效阻抗转换,以下表述错误的是 。",
+      "options": [
+        "由低抽头向高抽头转换时,等效电压提高为 1/p 倍",
+        "由低抽头向高抽头转换时,负载电阻的等效电阻提高为 1/p2 倍",
+        "由低抽头向高抽头转换时,负载电容的等效电容提高为 1/p2 倍",
+        "由低抽头向高抽头转换时,负载电感的等效电感提高为 1/p2 倍"
+      ],
+      "answer": "C",
+      "images": []
+    },
+    {
+      "id": "q_056",
+      "type": "mcq",
+      "chapter": "ch2",
+      "section": "题库PDF",
+      "source": "通信电子线路题库.pdf",
+      "stem": "陶瓷滤波器工作时呈感性的工作频率为 。",
+      "options": [
+        "并联谐振频率 f0",
+        "任意频率",
+        "并联谐振频率与串联谐振频率之间",
+        "串联谐振频 fp"
+      ],
+      "answer": "C",
+      "images": []
+    },
+    {
+      "id": "q_057",
+      "type": "mcq",
+      "chapter": "ch2",
+      "section": "题库PDF",
+      "source": "通信电子线路题库.pdf",
+      "stem": "高频小信号放大器如下图所示,并接 R4 的作用为 。",
+      "options": [
+        "选择性变差",
+        "增大品质因素",
+        "增大通频带",
+        "降低谐振频率"
+      ],
+      "answer": "C",
+      "images": []
+    },
+    {
+      "id": "q_058",
+      "type": "mcq",
+      "chapter": "ch2",
+      "section": "题库PDF",
+      "source": "通信电子线路题库.pdf",
+      "stem": "在高频谐振小信号放大器中,不属于提升稳定性的方法是 。",
+      "options": [
+        "适当降低放大器电压增益",
+        "减少通频带",
+        "失配法",
+        "选择内反馈小的晶体管"
+      ],
+      "answer": "B",
+      "images": []
+    },
+    {
+      "id": "q_059",
+      "type": "mcq",
+      "chapter": "ch2",
+      "section": "题库PDF",
+      "source": "通信电子线路题库.pdf",
+      "stem": "高频谐振小信号放大器中的噪声系数定义为 。",
+      "options": [
+        "输出端的信噪比/输入端的信噪比",
+        "输入端的信号功率/输出端的噪声功率",
+        "输入端的信噪比/输出端的信噪比",
+        "输出端的噪声功率/输入端的噪声功率"
+      ],
+      "answer": "C",
+      "images": []
+    },
+    {
+      "id": "q_060",
+      "type": "mcq",
+      "chapter": "ch2",
+      "section": "题库PDF",
+      "source": "通信电子线路题库.pdf",
+      "stem": "在多级单调谐高频谐振小信号放大器中,若各级参数相同,则级数越多,总 通频带 矩形系数 。",
+      "options": [
+        "变宽; 变小",
+        "变窄; 不变",
+        "变窄; 变小",
+        "变宽; 变大"
+      ],
+      "answer": "C",
+      "images": []
+    },
+    {
+      "id": "q_061",
+      "type": "mcq",
+      "chapter": "ch2",
+      "section": "题库PDF",
+      "source": "通信电子线路题库.pdf",
+      "stem": "对于采用谐振回路的高频谐振小信号放大器,矩形系数越____越好。",
+      "options": [
+        "等于 1",
+        "小于 1",
+        "接近于 1",
+        "大于 1"
+      ],
+      "answer": "C",
+      "images": []
+    },
+    {
+      "id": "q_062",
+      "type": "mcq",
+      "chapter": "ch2",
+      "section": "题库PDF",
+      "source": "通信电子线路题库.pdf",
+      "stem": "在高频谐振小信号放大器中,在如下三个参量允许的取值范围内,矩形系数 越____越好,噪声系数越____越好,稳定系数越____越好。",
+      "options": [
+        "小; 大; 大;",
+        "小; 小; 大;",
+        "小; 小; 小;",
+        "小; 大; 小;"
+      ],
+      "answer": "B",
+      "images": []
+    },
+    {
+      "id": "q_063",
+      "type": "mcq",
+      "chapter": "ch2",
+      "section": "题库PDF",
+      "source": "通信电子线路题库.pdf",
+      "stem": "关于高频谐振小信号放大器常用谐振回路作为负载的作用,描述错误的 是 。",
+      "options": [
+        "产生新的频率",
+        "选频",
+        "滤波",
+        "阻抗匹配"
+      ],
+      "answer": "A",
+      "images": []
+    },
+    {
+      "id": "q_064",
+      "type": "mcq",
+      "chapter": "ch2",
+      "section": "题库PDF",
+      "source": "通信电子线路题库.pdf",
+      "stem": "下列关于高频谐振小信号放大器自激的原因,描述正确的是( )。",
+      "options": [
+        "晶体管为双向器件,内部集电结电容不能忽略,所以当放大器的正反馈能力 抵消了回路损耗能量,且电纳部分也恰好抵消时,放大器失去放大性能,处于自激 振荡工作状态",
+        "晶体管为双向器件,内部存在正向传输导纳,所以当放大器的正反馈能力抵 消了回路损耗能量,且电纳部分也恰好抵消时,放大器失去放大性能,处于自激振 荡工作状态",
+        "晶体管为双向器件,内部集电结电容不能忽略,所以当放大器的负反馈能力 抵消了回路损耗能量,且电纳部分也恰好抵消时,放大器失去放大性能,处于自激 振荡工作状态",
+        "晶体管为双向器件,内部存在正向传输导纳,所以当放大器的负反馈能力抵 消了回路损耗能量,且电纳部分也恰好抵消时,放大器失去放大性能,处于自激振 荡工作状态"
+      ],
+      "answer": "A",
+      "images": []
+    },
+    {
+      "id": "q_065",
+      "type": "mcq",
+      "chapter": "ch2",
+      "section": "题库PDF",
+      "source": "通信电子线路题库.pdf",
+      "stem": "高频谐振小信号放大器如下图,已知 N12=15 匝,N23=35 匝,N45=30 匝,则接入 系数 p1=,p2= ( )。",
+      "options": [
+        "3/7,6/7",
+        "7/10,3/5",
+        "3/5 ,3/5",
+        "4/7 ,6/7"
+      ],
+      "answer": "B",
+      "images": []
+    },
+    {
+      "id": "q_066",
+      "type": "mcq",
+      "chapter": "ch2",
+      "section": "题库PDF",
+      "source": "通信电子线路题库.pdf",
+      "stem": "单调谐放大器中,并联谐振回路做负载,常采用抽头的目的 。",
+      "options": [
+        "展宽频带",
+        "提高工作频率",
+        "减小矩形系数",
+        "减小晶体管和负载对谐振回路的影响"
+      ],
+      "answer": "D",
+      "images": []
+    },
+    {
+      "id": "q_067",
+      "type": "mcq",
+      "chapter": "ch2",
+      "section": "题库PDF",
+      "source": "通信电子线路题库.pdf",
+      "stem": "同步调谐放大器中,单调谐的级数增加时,其 。",
+      "options": [
+        "矩形系数变小,通频带变窄",
+        "谐振增益增大,通频带变宽",
+        "选择性改善、通频带变宽",
+        "矩形系数变大,稳定性下降"
+      ],
+      "answer": "B",
+      "images": []
+    },
+    {
+      "id": "q_068",
+      "type": "mcq",
+      "chapter": "ch2",
+      "section": "题库PDF",
+      "source": "通信电子线路题库.pdf",
+      "stem": "小信号调谐放大器主要用于无线通信系统的 。",
+      "options": [
+        "发送设备",
+        "接收设备",
+        "发送设备、接收设备",
+        "以上说法均不对"
+      ],
+      "answer": "B",
+      "images": []
+    },
+    {
+      "id": "q_069",
+      "type": "mcq",
+      "chapter": "ch2",
+      "section": "第一部分",
+      "source": "高频电子线路学习通题整理.pdf",
+      "stem": "将谐振回路与信号源和负载直接相连，下面描述不正确的是（）。",
+      "options": [
+        "回声器的调谐频率发生偏移",
+        "电路不稳定",
+        "选择性变差",
+        "回声器的品质因数下降"
+      ],
+      "answer": "B",
+      "images": []
+    },
+    {
+      "id": "q_070",
+      "type": "mcq",
+      "chapter": "ch2",
+      "section": "第一部分",
+      "source": "高频电子线路学习通题整理.pdf",
+      "stem": "在高频电路中，晶体管采用（）等效电路。",
+      "options": [
+        "线性",
+        "y 参 数",
+        "1 参数",
+        "混合"
+      ],
+      "answer": "B",
+      "images": []
+    },
+    {
+      "id": "q_071",
+      "type": "mcq",
+      "chapter": "ch2",
+      "section": "第一部分",
+      "source": "高频电子线路学习通题整理.pdf",
+      "stem": "高频电路中，晶体管的输入导纳在电路可等效为（）。",
+      "options": [
+        "电导和电容并联",
+        "纯电阻",
+        "电导和电感并联",
+        "电容"
+      ],
+      "answer": "A",
+      "images": []
+    },
+    {
+      "id": "q_072",
+      "type": "mcq",
+      "chapter": "ch2",
+      "section": "第一部分",
+      "source": "高频电子线路学习通题整理.pdf",
+      "stem": "单回路谐振放大器的矩形系数（）。",
+      "options": [
+        "与带宽有关",
+        "与元件有关",
+        "近似等于 1",
+        "近似等于 10"
+      ],
+      "answer": "D",
+      "images": []
+    },
+    {
+      "id": "q_073",
+      "type": "mcq",
+      "chapter": "ch2",
+      "section": "第一部分",
+      "source": "高频电子线路学习通题整理.pdf",
+      "stem": "当工作频率小于谐振频率时，并联回路的性质相当于（）。",
+      "options": [
+        "电阻",
+        "电感",
+        "电容",
+        "0"
+      ],
+      "answer": "B",
+      "images": []
+    },
+    {
+      "id": "q_074",
+      "type": "mcq",
+      "chapter": "ch2",
+      "section": "第一部分",
+      "source": "高频电子线路学习通题整理.pdf",
+      "stem": "3 13. 当工作频率小于谐振频率时，串联回路的性质相当于（）。",
+      "options": [
+        "电阻",
+        "电感",
+        "电容",
+        "0"
+      ],
+      "answer": "C",
+      "images": []
+    },
+    {
+      "id": "q_075",
+      "type": "mcq",
+      "chapter": "ch2",
+      "section": "第二部分",
+      "source": "高频电子线路学习通题整理.pdf",
+      "stem": "[单选题] 频谱的线性搬移电路是指（ ）。",
+      "options": [
+        "频谱不变",
+        "波形不变",
+        "频谱的相对大小和位置不变",
+        "由线性器件实现"
+      ],
+      "answer": "C",
+      "images": []
+    },
+    {
+      "id": "q_076",
+      "type": "mcq",
+      "chapter": "ch2",
+      "section": "第二部分",
+      "source": "高频电子线路学习通题整理.pdf",
+      "stem": "[单选题] 已调波：(5+3cos2π×4000t)cos2π×10^5t V，下列正确的是（ ）。",
+      "options": [
+        "带宽为 4kHz",
+        "载波振幅为 5V",
+        "载波频率为 4kHz",
+        "调制度为 3"
+      ],
+      "answer": "B",
+      "images": []
+    },
+    {
+      "id": "q_077",
+      "type": "mcq",
+      "chapter": "ch2",
+      "section": "第二部分",
+      "source": "高频电子线路学习通题整理.pdf",
+      "stem": "[单选题] 关于图形，下面描述正确的是（ ）。",
+      "options": [
+        "载波振幅为 7V",
+        "调制度为 0.4",
+        "调制信号为正弦波",
+        "调制信号频率为 10^7 Hz"
+      ],
+      "answer": "C",
+      "images": []
+    },
+    {
+      "id": "q_078",
+      "type": "mcq",
+      "chapter": "ch2",
+      "section": "第二部分",
+      "source": "高频电子线路学习通题整理.pdf",
+      "stem": "[单选题] 根据傅里叶变换的频移特性，( ) 可以实现频谱线性搬移。",
+      "options": [
+        "相乘电路",
+        "线性电路",
+        "谐振回路",
+        "相加器"
+      ],
+      "answer": "A",
+      "images": []
+    },
+    {
+      "id": "q_079",
+      "type": "mcq",
+      "chapter": "ch2",
+      "section": "第二部分",
+      "source": "高频电子线路学习通题整理.pdf",
+      "stem": "[单选题] 已知 A 点电压为 cos(2π·10^6 t) ·cos(2π·10^3 t)，则 B 点电压为（ ）。",
+      "options": [
+        "cos(2π·10^3 t)",
+        "cos(2π·10^6 t)",
+        "cos(4π·10^6 t)",
+        "cos(4π·10^3 t)"
+      ],
+      "answer": "D",
+      "images": []
+    },
+    {
+      "id": "q_080",
+      "type": "tf",
+      "chapter": "ch2",
+      "section": "2-1",
+      "source": "高频电子线路客观题.docx",
+      "stem": "LC并联谐振回路中，电容量增加，谐振频率下降，品质因数也下降。",
+      "options": [
+        "对",
+        "错"
+      ],
+      "answer": "错",
+      "images": []
+    },
+    {
+      "id": "q_081",
+      "type": "tf",
+      "chapter": "ch2",
+      "section": "2-1",
+      "source": "高频电子线路客观题.docx",
+      "stem": "小信号谐振放大器在广播系统中，主要用于接收机。",
+      "options": [
+        "对",
+        "错"
+      ],
+      "answer": "对",
+      "images": []
+    },
+    {
+      "id": "q_082",
+      "type": "tf",
+      "chapter": "ch2",
+      "section": "2-1",
+      "source": "高频电子线路客观题.docx",
+      "stem": "有载品质因数通常比空载时小。",
+      "options": [
+        "对",
+        "错"
+      ],
+      "answer": "对",
+      "images": []
+    },
+    {
+      "id": "q_083",
+      "type": "tf",
+      "chapter": "ch2",
+      "section": "2-1",
+      "source": "高频电子线路客观题.docx",
+      "stem": "小信号谐振放大器中，需要考虑晶体管的极间电容，因此是非线性电路。",
+      "options": [
+        "对",
+        "错"
+      ],
+      "answer": "错",
+      "images": []
+    },
+    {
+      "id": "q_084",
+      "type": "tf",
+      "chapter": "ch2",
+      "section": "2-1",
+      "source": "高频电子线路客观题.docx",
+      "stem": "LC并联谐振回路中，只增加电阻，品质因数下降。",
+      "options": [
+        "对",
+        "错"
+      ],
+      "answer": "错",
+      "images": []
+    },
+    {
+      "id": "q_085",
+      "type": "tf",
+      "chapter": "ch2",
+      "section": "2-2",
+      "source": "高频电子线路客观题.docx",
+      "stem": "小信号谐振放大器的负载一般是串联谐振回路，谐振时，输出电压最大。",
+      "options": [
+        "对",
+        "错"
+      ],
+      "answer": "错",
+      "images": []
+    },
+    {
+      "id": "q_086",
+      "type": "tf",
+      "chapter": "ch2",
+      "section": "2-2",
+      "source": "高频电子线路客观题.docx",
+      "stem": "单调谐小信号放大器选择性比较差。",
+      "options": [
+        "对",
+        "错"
+      ],
+      "answer": "对",
+      "images": []
+    },
+    {
+      "id": "q_087",
+      "type": "tf",
+      "chapter": "ch2",
+      "section": "2-2",
+      "source": "高频电子线路客观题.docx",
+      "stem": "矩形系数是放大器选择性好坏的指标，越小越好。",
+      "options": [
+        "对",
+        "错"
+      ],
+      "answer": "错",
+      "images": []
+    },
+    {
+      "id": "q_088",
+      "type": "tf",
+      "chapter": "ch2",
+      "section": "2-2",
+      "source": "高频电子线路客观题.docx",
+      "stem": "单调谐放大器的有载品质因数越大，带宽越窄。",
+      "options": [
+        "对",
+        "错"
+      ],
+      "answer": "对",
+      "images": []
+    },
+    {
+      "id": "q_089",
+      "type": "tf",
+      "chapter": "ch2",
+      "section": "2-3",
+      "source": "高频电子线路客观题.docx",
+      "stem": "中和电路只能对一个频率点实现完全中和",
+      "options": [
+        "对",
+        "错"
+      ],
+      "answer": "对",
+      "images": []
+    },
+    {
+      "id": "q_090",
+      "type": "tf",
+      "chapter": "ch2",
+      "section": "2-3",
+      "source": "高频电子线路客观题.docx",
+      "stem": "由于晶体管内部存在负反馈，引起放大器自激振荡。",
+      "options": [
+        "对",
+        "错"
+      ],
+      "answer": "错",
+      "images": []
+    },
+    {
+      "id": "q_091",
+      "type": "tf",
+      "chapter": "ch2",
+      "section": "2-3",
+      "source": "高频电子线路客观题.docx",
+      "stem": "噪声系数总是大于1.",
+      "options": [
+        "对",
+        "错"
+      ],
+      "answer": "对",
+      "images": []
+    },
+    {
+      "id": "q_092",
+      "type": "tf",
+      "chapter": "ch2",
+      "section": "2-3",
+      "source": "高频电子线路客观题.docx",
+      "stem": "根据晶体管工作是否进入饱和区，将功放分为甲类、甲乙类、乙类、丙类等工作状态。",
+      "options": [
+        "对",
+        "错"
+      ],
+      "answer": "错",
+      "images": []
+    },
+    {
+      "id": "q_093",
+      "type": "tf",
+      "chapter": "ch2",
+      "section": "题库PDF",
+      "source": "通信电子线路题库.pdf",
+      "stem": "LC 谐振回路中，电容 C 增大，其它参数不变时，谐振频率下降，品质因数 变大。",
+      "options": [
+        "对",
+        "错"
+      ],
+      "answer": "错",
+      "images": []
+    },
+    {
+      "id": "q_094",
+      "type": "tf",
+      "chapter": "ch2",
+      "section": "题库PDF",
+      "source": "通信电子线路题库.pdf",
+      "stem": "单调谐回路的 Q 值越大,谐振曲线越尖锐,其通频带越窄,矩形系数越小。",
+      "options": [
+        "对",
+        "错"
+      ],
+      "answer": "错",
+      "images": []
+    },
+    {
+      "id": "q_095",
+      "type": "tf",
+      "chapter": "ch2",
+      "section": "题库PDF",
+      "source": "通信电子线路题库.pdf",
+      "stem": "LC 回路的品质因数 Q 值愈小,其选频能力愈强。",
+      "options": [
+        "对",
+        "错"
+      ],
+      "answer": "错",
+      "images": []
+    },
+    {
+      "id": "q_096",
+      "type": "tf",
+      "chapter": "ch2",
+      "section": "题库PDF",
+      "source": "通信电子线路题库.pdf",
+      "stem": "提高通频带能改善选择性。",
+      "options": [
+        "对",
+        "错"
+      ],
+      "answer": "错",
+      "images": []
+    },
+    {
+      "id": "q_097",
+      "type": "tf",
+      "chapter": "ch2",
+      "section": "题库PDF",
+      "source": "通信电子线路题库.pdf",
+      "stem": "选频性能通常用通频带和选择性两个指标衡量。",
+      "options": [
+        "对",
+        "错"
+      ],
+      "answer": "对",
+      "images": []
+    },
+    {
+      "id": "q_098",
+      "type": "tf",
+      "chapter": "ch2",
+      "section": "题库PDF",
+      "source": "通信电子线路题库.pdf",
+      "stem": "在回路的参数相同的情况下，双调谐回路的带宽比单调谐的带宽",
+      "options": [
+        "对",
+        "错"
+      ],
+      "answer": "对",
+      "images": []
+    },
+    {
+      "id": "q_099",
+      "type": "tf",
+      "chapter": "ch2",
+      "section": "题库PDF",
+      "source": "通信电子线路题库.pdf",
+      "stem": "双调谐回路放大器具有频带宽、选择性好的优点。",
+      "options": [
+        "对",
+        "错"
+      ],
+      "answer": "对",
+      "images": []
+    },
+    {
+      "id": "q_100",
+      "type": "tf",
+      "chapter": "ch2",
+      "section": "题库PDF",
+      "source": "通信电子线路题库.pdf",
+      "stem": "系统级联后的总系统的噪声系数主要由第一级的噪声系数、功率增益和第 二级的噪声系数决定。",
+      "options": [
+        "对",
+        "错"
+      ],
+      "answer": "对",
+      "images": []
+    },
+    {
+      "id": "q_101",
+      "type": "tf",
+      "chapter": "ch2",
+      "section": "题库PDF",
+      "source": "通信电子线路题库.pdf",
+      "stem": "噪声系数等于系统的输入信噪比与系统输出的信噪比的比值，其值大于等 于 1。",
+      "options": [
+        "对",
+        "错"
+      ],
+      "answer": "对",
+      "images": []
+    },
+    {
+      "id": "q_102",
+      "type": "tf",
+      "chapter": "ch2",
+      "section": "题库PDF",
+      "source": "通信电子线路题库.pdf",
+      "stem": "系统级联后，当第一级的功率增益远大于 1 时，主要由第一级噪声系数决 定；越靠后的网络, 对噪声系数的影响越小,因此系统设计时要求第一级的噪 声系数小, 增益大, 以减小后级噪声的影响。",
+      "options": [
+        "对",
+        "错"
+      ],
+      "answer": "对",
+      "images": []
+    },
+    {
+      "id": "q_103",
+      "type": "tf",
+      "chapter": "ch2",
+      "section": "题库PDF",
+      "source": "通信电子线路题库.pdf",
+      "stem": "由于谐振回路具有选频性能,在通信系统中通常用作带通滤波器。",
+      "options": [
+        "对",
+        "错"
+      ],
+      "answer": "对",
+      "images": []
+    },
+    {
+      "id": "q_104",
+      "type": "tf",
+      "chapter": "ch2",
+      "section": "题库PDF",
+      "source": "通信电子线路题库.pdf",
+      "stem": "噪声系数是衡量系统噪声性能的参数，噪声系数越大，系统的噪声越大。",
+      "options": [
+        "对",
+        "错"
+      ],
+      "answer": "对",
+      "images": []
+    },
+    {
+      "id": "q_105",
+      "type": "tf",
+      "chapter": "ch2",
+      "section": "题库PDF",
+      "source": "通信电子线路题库.pdf",
+      "stem": "在调谐放大器的 LC 回路两端并上一个电阻 R 可以加宽通频带。",
+      "options": [
+        "对",
+        "错"
+      ],
+      "answer": "对",
+      "images": []
+    },
+    {
+      "id": "q_106",
+      "type": "tf",
+      "chapter": "ch2",
+      "section": "题库PDF",
+      "source": "通信电子线路题库.pdf",
+      "stem": "小信号单调谐放大器比小信号双调谐的矩形系数小。",
+      "options": [
+        "对",
+        "错"
+      ],
+      "answer": "错",
+      "images": []
+    },
+    {
+      "id": "q_107",
+      "type": "tf",
+      "chapter": "ch2",
+      "section": "题库PDF",
+      "source": "通信电子线路题库.pdf",
+      "stem": "高频小信号多级调谐放大器级数越多，增益越大，矩形系数越小，选择性 越好。",
+      "options": [
+        "对",
+        "错"
+      ],
+      "answer": "对",
+      "images": []
+    },
+    {
+      "id": "q_108",
+      "type": "tf",
+      "chapter": "ch2",
+      "section": "题库PDF",
+      "source": "通信电子线路题库.pdf",
+      "stem": "在实际中，应保证在满足通频带和选择性的基础上，尽可能提高放大倍 数。",
+      "options": [
+        "对",
+        "错"
+      ],
+      "answer": "对",
+      "images": []
+    },
+    {
+      "id": "q_109",
+      "type": "tf",
+      "chapter": "ch2",
+      "section": "题库PDF",
+      "source": "通信电子线路题库.pdf",
+      "stem": "高频小信号调谐放大器作用是放大微弱的有用信号并滤除无用的干扰和噪 声信号。",
+      "options": [
+        "对",
+        "错"
+      ],
+      "answer": "对",
+      "images": []
+    },
+    {
+      "id": "q_110",
+      "type": "tf",
+      "chapter": "ch2",
+      "section": "题库PDF",
+      "source": "通信电子线路题库.pdf",
+      "stem": "双参差调谐是将两级单调谐回路放大器的谐振频率，分别调整到略高于和 略低于信号的中心频率上。",
+      "options": [
+        "对",
+        "错"
+      ],
+      "answer": "对",
+      "images": []
+    },
+    {
+      "id": "q_111",
+      "type": "tf",
+      "chapter": "ch2",
+      "section": "题库PDF",
+      "source": "通信电子线路题库.pdf",
+      "stem": "中和法不能在同一频段中满足实际需求；目前，仅在收音机里采用中和电 路，而一些较高的通信设备大多不再用中和电路。",
+      "options": [
+        "对",
+        "错"
+      ],
+      "answer": "对",
+      "images": []
+    },
+    {
+      "id": "q_112",
+      "type": "tf",
+      "chapter": "ch2",
+      "section": "第一部分",
+      "source": "高频电子线路学习通题整理.pdf",
+      "stem": "有载品质因数通常比空载时小。（判断题）",
+      "options": [
+        "对",
+        "错"
+      ],
+      "answer": "对",
+      "images": []
+    },
+    {
+      "id": "q_113",
+      "type": "tf",
+      "chapter": "ch2",
+      "section": "第一部分",
+      "source": "高频电子线路学习通题整理.pdf",
+      "stem": "以并联谐振回路为例，只增加电阻，品质因数下降。（判断题）",
+      "options": [
+        "对",
+        "错"
+      ],
+      "answer": "错",
+      "images": []
+    },
+    {
+      "id": "q_114",
+      "type": "tf",
+      "chapter": "ch2",
+      "section": "第一部分",
+      "source": "高频电子线路学习通题整理.pdf",
+      "stem": "LG 并联谐振回路中，电容量增加，谐振频率下降，品质因数也下降。（判断题）",
+      "options": [
+        "对",
+        "错"
+      ],
+      "answer": "错",
+      "images": []
+    },
+    {
+      "id": "q_115",
+      "type": "tf",
+      "chapter": "ch2",
+      "section": "第一部分",
+      "source": "高频电子线路学习通题整理.pdf",
+      "stem": "小信号增强放大器中，需要考虑晶体管的极间电容，因此是非线性电路。（判断题）",
+      "options": [
+        "对",
+        "错"
+      ],
+      "answer": "错",
+      "images": []
+    },
+    {
+      "id": "q_116",
+      "type": "tf",
+      "chapter": "ch2",
+      "section": "第一部分",
+      "source": "高频电子线路学习通题整理.pdf",
+      "stem": "小信号播放放大器在广播系统中，主要用于接收机。（判断题）",
+      "options": [
+        "对",
+        "错"
+      ],
+      "answer": "对",
+      "images": []
+    },
+    {
+      "id": "q_117",
+      "type": "tf",
+      "chapter": "ch2",
+      "section": "第二部分",
+      "source": "高频电子线路学习通题整理.pdf",
+      "stem": "振荡器不需要输入交流信号。（判断题）",
+      "options": [
+        "对",
+        "错"
+      ],
+      "answer": "对",
+      "images": []
+    },
+    {
+      "id": "q_118",
+      "type": "tf",
+      "chapter": "ch2",
+      "section": "第二部分",
+      "source": "高频电子线路学习通题整理.pdf",
+      "stem": "振荡电路中，选频回路总的电抗之和为零。（判断题）",
+      "options": [
+        "对",
+        "错"
+      ],
+      "answer": "对",
+      "images": []
+    },
+    {
+      "id": "q_119",
+      "type": "tf",
+      "chapter": "ch2",
+      "section": "第二部分",
+      "source": "高频电子线路学习通题整理.pdf",
+      "stem": "与放大器一样，振荡器是一种能量转换器。（判断题）",
+      "options": [
+        "对",
+        "错"
+      ],
+      "answer": "对",
+      "images": []
+    },
+    {
+      "id": "q_120",
+      "type": "tf",
+      "chapter": "ch2",
+      "section": "第二部分",
+      "source": "高频电子线路学习通题整理.pdf",
+      "stem": "石英晶体在振荡电路中可以做短路元件。（判断题）",
+      "options": [
+        "对",
+        "错"
+      ],
+      "answer": "对",
+      "images": []
+    },
+    {
+      "id": "q_121",
+      "type": "tf",
+      "chapter": "ch2",
+      "section": "第二部分",
+      "source": "高频电子线路学习通题整理.pdf",
+      "stem": "克拉波振荡器不能用于多波段振荡电路。（判断题）",
+      "options": [
+        "对",
+        "错"
+      ],
+      "answer": "对",
+      "images": []
+    },
+    {
+      "id": "q_122",
+      "type": "tf",
+      "chapter": "ch2",
+      "section": "第二部分",
+      "source": "高频电子线路学习通题整理.pdf",
+      "stem": "[判断题] 低频信号频率 300-3400Hz，用 AM 调制，可以分配信道带宽为 8KHz。",
+      "options": [
+        "对",
+        "错"
+      ],
+      "answer": "对",
+      "images": []
+    },
+    {
+      "id": "q_123",
+      "type": "tf",
+      "chapter": "ch2",
+      "section": "第二部分",
+      "source": "高频电子线路学习通题整理.pdf",
+      "stem": "[判断题] AM 调幅波的包络线和低频信号变化相同。",
+      "options": [
+        "对",
+        "错"
+      ],
+      "answer": "对",
+      "images": []
+    },
+    {
+      "id": "q_124",
+      "type": "tf",
+      "chapter": "ch2",
+      "section": "第二部分",
+      "source": "高频电子线路学习通题整理.pdf",
+      "stem": "[判断题] AM 已调波包含三个频道分量。",
+      "options": [
+        "对",
+        "错"
+      ],
+      "answer": "错",
+      "images": []
+    },
+    {
+      "id": "q_125",
+      "type": "tf",
+      "chapter": "ch2",
+      "section": "第二部分",
+      "source": "高频电子线路学习通题整理.pdf",
+      "stem": "[判断题] 当音频信号的位数较大时，AM 已调波的下变频分量可能是低频信号。",
+      "options": [
+        "对",
+        "错"
+      ],
+      "answer": "错",
+      "images": []
+    },
+    {
+      "id": "q_126",
+      "type": "tf",
+      "chapter": "ch2",
+      "section": "第二部分",
+      "source": "高频电子线路学习通题整理.pdf",
+      "stem": "[判断题] 低频分量频率越小，相对于载波的位置越近。",
+      "options": [
+        "对",
+        "错"
+      ],
+      "answer": "对",
+      "images": []
+    },
+    {
+      "id": "q_127",
+      "type": "tf",
+      "chapter": "ch2",
+      "section": "第二部分",
+      "source": "高频电子线路学习通题整理.pdf",
+      "stem": "[判断题] 调制解调混频等电路是发送设备的主要组成部分。",
+      "options": [
+        "对",
+        "错"
+      ],
+      "answer": "错",
+      "images": []
+    },
+    {
+      "id": "q_128",
+      "type": "tf",
+      "chapter": "ch2",
+      "section": "第二部分",
+      "source": "高频电子线路学习通题整理.pdf",
+      "stem": "[判断题] 调制解调混频的线性概率电路。",
+      "options": [
+        "对",
+        "错"
+      ],
+      "answer": "错",
+      "images": []
+    },
+    {
+      "id": "q_129",
+      "type": "tf",
+      "chapter": "ch2",
+      "section": "第二部分",
+      "source": "高频电子线路学习通题整理.pdf",
+      "stem": "[判断题] 调制解调都是非线性电子线路。",
+      "options": [
+        "对",
+        "错"
+      ],
+      "answer": "对",
+      "images": []
+    },
+    {
+      "id": "q_130",
+      "type": "tf",
+      "chapter": "ch2",
+      "section": "第二部分",
+      "source": "高频电子线路学习通题整理.pdf",
+      "stem": "[判断题] SSBLDSB 的数据利用率高。",
+      "options": [
+        "对",
+        "错"
+      ],
+      "answer": "对",
+      "images": []
+    },
+    {
+      "id": "q_131",
+      "type": "tf",
+      "chapter": "ch2",
+      "section": "第二部分",
+      "source": "高频电子线路学习通题整理.pdf",
+      "stem": "[判断题] 功放具有相乘作用，可以实现 AM 调制。",
+      "options": [
+        "对",
+        "错"
+      ],
+      "answer": "错",
+      "images": []
+    },
+    {
+      "id": "q_132",
+      "type": "tf",
+      "chapter": "ch2",
+      "section": "第二部分",
+      "source": "高频电子线路学习通题整理.pdf",
+      "stem": "[判断题] DSBLAM 的数据利用率高。",
+      "options": [
+        "对",
+        "错"
+      ],
+      "answer": "错",
+      "images": []
+    },
+    {
+      "id": "q_133",
+      "type": "tf",
+      "chapter": "ch2",
+      "section": "第二部分",
+      "source": "高频电子线路学习通题整理.pdf",
+      "stem": "[判断题] 单边带信号幅度不变，所以不属于调幅波。",
+      "options": [
+        "对",
+        "错"
+      ],
+      "answer": "错",
+      "images": []
+    },
+    {
+      "id": "q_134",
+      "type": "tf",
+      "chapter": "ch2",
+      "section": "第二部分",
+      "source": "高频电子线路学习通题整理.pdf",
+      "stem": "[判断题] DSB 信号的包络线和低频信号是线性关系，是调幅波。",
+      "options": [
+        "对",
+        "错"
+      ],
+      "answer": "错",
+      "images": []
+    },
+    {
+      "id": "q_135",
+      "type": "tf",
+      "chapter": "ch2",
+      "section": "第二部分",
+      "source": "高频电子线路学习通题整理.pdf",
+      "stem": "[判断题] 单边带调幅波是由双边带滤掉一个边带后获得，滤波后会丢失一部分调制信号信息。",
+      "options": [
+        "对",
+        "错"
+      ],
+      "answer": "错",
+      "images": []
+    },
+    {
+      "id": "q_136",
+      "type": "tf",
+      "chapter": "ch2",
+      "section": "第二部分",
+      "source": "高频电子线路学习通题整理.pdf",
+      "stem": "[判断题] 二极管调幅电路中，二极管工作于开关状态，是非线性状态。",
+      "options": [
+        "对",
+        "错"
+      ],
+      "answer": "对",
+      "images": []
+    },
+    {
+      "id": "q_137",
+      "type": "tf",
+      "chapter": "ch2",
+      "section": "第二部分",
+      "source": "高频电子线路学习通题整理.pdf",
+      "stem": "[判断题] 乘法器调幅电路，只能产生 DSB 信号。",
+      "options": [
+        "对",
+        "错"
+      ],
+      "answer": "错",
+      "images": []
+    },
+    {
+      "id": "q_138",
+      "type": "tf",
+      "chapter": "ch2",
+      "section": "第二部分",
+      "source": "高频电子线路学习通题整理.pdf",
+      "stem": "[判断题] 包络检波器检波调制度为 1 时的 AM 波，一定会产生负峰切割失真。",
+      "options": [
+        "对",
+        "错"
+      ],
+      "answer": "对",
+      "images": []
+    },
+    {
+      "id": "q_139",
+      "type": "tf",
+      "chapter": "ch2",
+      "section": "第二部分",
+      "source": "高频电子线路学习通题整理.pdf",
+      "stem": "[判断题] 工作于开关状态的二极管，可以实现调制、解调和混频电路。",
+      "options": [
+        "对",
+        "错"
+      ],
+      "answer": "对",
+      "images": []
+    },
+    {
+      "id": "q_140",
+      "type": "mcq",
+      "chapter": "ch3",
+      "section": "3-1",
+      "source": "高频电子线路客观题.docx",
+      "stem": "丙类功放输入电压最大时(   )。",
+      "options": [
+        "输出电流最小",
+        "输入电流最小",
+        "输入电流最大",
+        "输出电压最大"
+      ],
+      "answer": "C",
+      "images": []
+    },
+    {
+      "id": "q_141",
+      "type": "mcq",
+      "chapter": "ch3",
+      "section": "3-1",
+      "source": "高频电子线路客观题.docx",
+      "stem": "在高频功放的集电极电流分解中，(   )。",
+      "options": [
+        "直流信号通过回路，产生压降，形成总功率",
+        "对高次谐波，回路呈现很小的电抗",
+        "一次谐波通过回路，产生压降，形成总功率",
+        "对高次谐波，回路呈现纯电阻的性质"
+      ],
+      "answer": "B",
+      "images": []
+    },
+    {
+      "id": "q_142",
+      "type": "mcq",
+      "chapter": "ch3",
+      "section": "3-1",
+      "source": "高频电子线路客观题.docx",
+      "stem": "关于丙类工作状态描述正确的是(   ).",
+      "options": [
+        "晶体管的导通角是180°",
+        "晶体管的效率高",
+        "晶体管大部分工作在线性区",
+        "集电极输出电流是无失真的脉冲"
+      ],
+      "answer": "B",
+      "images": []
+    },
+    {
+      "id": "q_143",
+      "type": "mcq",
+      "chapter": "ch3",
+      "section": "3-1",
+      "source": "高频电子线路客观题.docx",
+      "stem": "面导通角为(   )时，功放效率最高。",
+      "options": [
+        "120",
+        "180",
+        "70",
+        "90"
+      ],
+      "answer": "C",
+      "images": []
+    },
+    {
+      "id": "q_144",
+      "type": "mcq",
+      "chapter": "ch3",
+      "section": "3-1",
+      "source": "高频电子线路客观题.docx",
+      "stem": "关于谐振功放和小信号谐振放大器的描述，下列正确的是(   )。",
+      "options": [
+        "静态工作点设置相同",
+        "工作状态相同",
+        "都要以谐振回路为负载",
+        "输入信号都是高频小信号"
+      ],
+      "answer": "C",
+      "images": []
+    },
+    {
+      "id": "q_145",
+      "type": "mcq",
+      "chapter": "ch3",
+      "section": "3-1",
+      "source": "高频电子线路客观题.docx",
+      "stem": "丙类功放负载的作用是从电流脉冲中得到(   )成分。",
+      "options": [
+        "二次谐波",
+        "高次谐波",
+        "一次谐波",
+        "直流"
+      ],
+      "answer": "C",
+      "images": []
+    },
+    {
+      "id": "q_146",
+      "type": "mcq",
+      "chapter": "ch3",
+      "section": "3-1",
+      "source": "高频电子线路客观题.docx",
+      "stem": "功放动态特性的B点，(   )。",
+      "options": [
+        "输出电压最小",
+        "是放大区与截止区的交点",
+        "是放大区与饱和区的交点",
+        "输入电压最小"
+      ],
+      "answer": "B",
+      "images": []
+    },
+    {
+      "id": "q_147",
+      "type": "mcq",
+      "chapter": "ch3",
+      "section": "3-1",
+      "source": "高频电子线路客观题.docx",
+      "stem": "180导通角为下面(  )°时，功放输出功率最大。",
+      "options": [
+        "120",
+        "90",
+        "70",
+        "180"
+      ],
+      "answer": "A",
+      "images": []
+    },
+    {
+      "id": "q_148",
+      "type": "mcq",
+      "chapter": "ch3",
+      "section": "3-1",
+      "source": "高频电子线路客观题.docx",
+      "stem": "高频功放的输出电流经LC谐振回路选频后，输出电压是(   )。",
+      "options": [
+        "不失真的余弦波",
+        "失真的余弦波",
+        "不失真的脉冲波",
+        "尖顶余弦脉冲"
+      ],
+      "answer": "A",
+      "images": []
+    },
+    {
+      "id": "q_149",
+      "type": "mcq",
+      "chapter": "ch3",
+      "section": "3-2",
+      "source": "高频电子线路客观题.docx",
+      "stem": "增加或减小负载电阻后，功放输出功率都减小，功放原来工作于(   )状态。",
+      "options": [
+        "过压",
+        "饱和",
+        "临界",
+        "欠压"
+      ],
+      "answer": "C",
+      "images": []
+    },
+    {
+      "id": "q_150",
+      "type": "mcq",
+      "chapter": "ch3",
+      "section": "3-2",
+      "source": "高频电子线路客观题.docx",
+      "stem": "增加vcc时，功放输出功率增加，原来功放工作于(  )。",
+      "options": [
+        "过压",
+        "线性",
+        "欠压",
+        "临界"
+      ],
+      "answer": "A",
+      "images": []
+    },
+    {
+      "id": "q_151",
+      "type": "mcq",
+      "chapter": "ch3",
+      "section": "3-2",
+      "source": "高频电子线路客观题.docx",
+      "stem": "（请看下图作答）",
+      "options": [
+        "直流负偏置，功放工作于丙类",
+        "晶体管be短路，不能正常工作",
+        "直流零偏置，功放工作于丙类",
+        "直流正偏置，功放工作于甲类"
+      ],
+      "answer": "C",
+      "images": [
+        "assets/quiz_imgs/image9.png"
+      ]
+    },
+    {
+      "id": "q_152",
+      "type": "mcq",
+      "chapter": "ch3",
+      "section": "3-2",
+      "source": "高频电子线路客观题.docx",
+      "stem": "增加负载电阻后，功放输出电压基本不变，但输出功率减小，功放原来工作于（    ）状态。",
+      "options": [
+        "临界",
+        "欠压",
+        "饱和",
+        "过压"
+      ],
+      "answer": "D",
+      "images": []
+    },
+    {
+      "id": "q_153",
+      "type": "mcq",
+      "chapter": "ch3",
+      "section": "3-2",
+      "source": "高频电子线路客观题.docx",
+      "stem": "（请看下图作答）",
+      "options": [
+        "输出是π型网络",
+        "c1、c2、L1作用是滤波和阻抗匹配",
+        "基极Lb是匹配电路元件",
+        "L2是谐振回路的元件"
+      ],
+      "answer": "C",
+      "images": [
+        "assets/quiz_imgs/image10.png"
+      ]
+    },
+    {
+      "id": "q_154",
+      "type": "mcq",
+      "chapter": "ch3",
+      "section": "3-2",
+      "source": "高频电子线路客观题.docx",
+      "stem": "根据负载特性，放大器在临界状态时，(  )。",
+      "options": [
+        "集电极效率最高，用于设备的中间级",
+        "输出功率最大，用于设备的输出级",
+        "集电极效率最高，用于设备的输出级",
+        "输出功率最大，用于设备的中间级"
+      ],
+      "answer": "B",
+      "images": []
+    },
+    {
+      "id": "q_155",
+      "type": "mcq",
+      "chapter": "ch3",
+      "section": "3-2",
+      "source": "高频电子线路客观题.docx",
+      "stem": "集电极调幅功放工作于(   ).",
+      "options": [
+        "线性",
+        "临界",
+        "过压",
+        "欠压"
+      ],
+      "answer": "C",
+      "images": []
+    },
+    {
+      "id": "q_156",
+      "type": "mcq",
+      "chapter": "ch3",
+      "section": "3-2",
+      "source": "高频电子线路客观题.docx",
+      "stem": "把功放的工作状态从临界调整为过压，下列正确的做法是(   )。",
+      "options": [
+        "减小电阻",
+        "减小vbb",
+        "减小vcc",
+        "增加vcc"
+      ],
+      "answer": "C",
+      "images": []
+    },
+    {
+      "id": "q_157",
+      "type": "mcq",
+      "chapter": "ch3",
+      "section": "3-2",
+      "source": "高频电子线路客观题.docx",
+      "stem": "增加负载电阻后，功放输出功率增加到最大值，功放原来工作于(   )状态。",
+      "options": [
+        "过压",
+        "临界",
+        "欠压",
+        "截至"
+      ],
+      "answer": "C",
+      "images": []
+    },
+    {
+      "id": "q_158",
+      "type": "mcq",
+      "chapter": "ch3",
+      "section": "题库PDF",
+      "source": "通信电子线路题库.pdf",
+      "stem": "谐振功放工作在丙类的目的是为了提高放大器的 。",
+      "options": [
+        "输出功率",
+        "工作频率",
+        "效率",
+        "增益"
+      ],
+      "answer": "C",
+      "images": []
+    },
+    {
+      "id": "q_159",
+      "type": "mcq",
+      "chapter": "ch3",
+      "section": "题库PDF",
+      "source": "通信电子线路题库.pdf",
+      "stem": "高频谐振功率放大器的工作状态属于( )。",
+      "options": [
+        "乙类放大",
+        "甲类放大",
+        "线性放大",
+        "丙类放大"
+      ],
+      "answer": "D",
+      "images": []
+    },
+    {
+      "id": "q_160",
+      "type": "mcq",
+      "chapter": "ch3",
+      "section": "题库PDF",
+      "source": "通信电子线路题库.pdf",
+      "stem": "丙类高频谐振功率放大器的基极回路处于 ,半导通角 。",
+      "options": [
+        "反向偏置;90°<θ≤180°",
+        "反向偏置;<90°",
+        "反向偏置;≤90°",
+        "反向偏置;≤70°"
+      ],
+      "answer": "B",
+      "images": []
+    },
+    {
+      "id": "q_161",
+      "type": "mcq",
+      "chapter": "ch3",
+      "section": "题库PDF",
+      "source": "通信电子线路题库.pdf",
+      "stem": "谐振功率放大器输出的余弦脉冲电流为 iC = IC0 + Ic1mcosωt + Ic2mcos2ω t + ···,LC 并联谐振回路的谐振电阻为 Re,当谐振频率ω0 = ω 时,可以 获得的交流输出电压为( )。",
+      "options": [
+        "uc = Re(IC0 + Ic1mcosωt + Ic2mcos2ωt + ···)",
+        "uc = ReIc0",
+        "uc = ReIc1mcosωt",
+        "uc = R E、 Ic2mcos2ωt"
+      ],
+      "answer": "C",
+      "images": []
+    },
+    {
+      "id": "q_162",
+      "type": "mcq",
+      "chapter": "ch3",
+      "section": "题库PDF",
+      "source": "通信电子线路题库.pdf",
+      "stem": "关于高频谐振功率放大器和高频谐振小信号放大器的异同点,下列表述错 误的是 。",
+      "options": [
+        "高频谐振功率放大器属于非线性电路,高频谐振小信号放大器属于线性电 路。",
+        "负载均为 LC 谐振回路",
+        "激励信号幅度大小不同",
+        "高频谐振功放管动态范围小,高频谐振小信号放大管动态范围大"
+      ],
+      "answer": "D",
+      "images": []
+    },
+    {
+      "id": "q_163",
+      "type": "mcq",
+      "chapter": "ch3",
+      "section": "题库PDF",
+      "source": "通信电子线路题库.pdf",
+      "stem": "高频谐振功率放大器的输入信号频率为 400MHz,其功放管集电极电流中可 能频率包括 。",
+      "options": [
+        "400MHz",
+        "1000MHz",
+        "200MHz",
+        "600MHz"
+      ],
+      "answer": "A",
+      "images": []
+    },
+    {
+      "id": "q_164",
+      "type": "mcq",
+      "chapter": "ch3",
+      "section": "题库PDF",
+      "source": "通信电子线路题库.pdf",
+      "stem": "在高频谐振功率放大器中,若输入是单频余弦信号,则 LC 并谐回路输出的 电压波形是 。",
+      "options": [
+        "同频正弦信号",
+        "同频余弦信号",
+        "倍频正弦信号",
+        "周期性的尖顶正弦脉冲序列"
+      ],
+      "answer": "B",
+      "images": []
+    },
+    {
+      "id": "q_165",
+      "type": "mcq",
+      "chapter": "ch3",
+      "section": "题库PDF",
+      "source": "通信电子线路题库.pdf",
+      "stem": "对于高频谐振功率放大器,以下措施中不能提高集电极效率的是 。",
+      "options": [
+        "减小导通角",
+        "增大导通角",
+        "降低集电极耗散功率",
+        "使 LC 并谐回路谐振于工作频率"
+      ],
+      "answer": "B",
+      "images": []
+    },
+    {
+      "id": "q_166",
+      "type": "mcq",
+      "chapter": "ch3",
+      "section": "题库PDF",
+      "source": "通信电子线路题库.pdf",
+      "stem": "功率放大电路与电压放大电路的区别是 ( )",
+      "options": [
+        "前者比后者电源电压高",
+        "前者比后者电压放大倍数大",
+        "前者比后者效率高",
+        "前者比后者失真小"
+      ],
+      "answer": "C",
+      "images": []
+    },
+    {
+      "id": "q_167",
+      "type": "mcq",
+      "chapter": "ch3",
+      "section": "题库PDF",
+      "source": "通信电子线路题库.pdf",
+      "stem": "有关谐振功率放大器的通角、工作状态和功率、效率的关系,以下说法错 误的是( )。",
+      "options": [
+        "通角越大,功率越大",
+        "通角越大,效率越高",
+        "同一通角下,临界状态的功率最大",
+        "同一通角下,临界状态的效率最高"
+      ],
+      "answer": "B",
+      "images": []
+    },
+    {
+      "id": "q_168",
+      "type": "mcq",
+      "chapter": "ch3",
+      "section": "题库PDF",
+      "source": "通信电子线路题库.pdf",
+      "stem": "以下参数中,不能调整谐振功率放大器工作状态的参数是 。",
+      "options": [
+        "谐振电阻 Re",
+        "电压源电压 UCC 和直流偏置电压 UBB",
+        "交流输入电压 ub 的振幅 Ubm",
+        "交流输入电压 ub 的频率ω"
+      ],
+      "answer": "D",
+      "images": []
+    },
+    {
+      "id": "q_169",
+      "type": "mcq",
+      "chapter": "ch3",
+      "section": "题库PDF",
+      "source": "通信电子线路题库.pdf",
+      "stem": "谐振功率放大器工作在过压状态,为了将其调整到临界状态,以下措施正确 的是 。",
+      "options": [
+        "减小电压源电压 UCC",
+        "增大直流偏置电压 UBB",
+        "减小谐振电阻 Re",
+        "增大交流输入电压 ub 的振幅 Ubm"
+      ],
+      "answer": "C",
+      "images": []
+    },
+    {
+      "id": "q_170",
+      "type": "mcq",
+      "chapter": "ch3",
+      "section": "题库PDF",
+      "source": "通信电子线路题库.pdf",
+      "stem": "某高频谐振功放处于临界状态,当参量 VCC、Ubm、VBB 不变时,若减少谐振电 阻,则电路的工作状态将变为 ,动态性的斜率 将 。",
+      "options": [
+        "欠压;变平缓",
+        "过压;变陡峭",
+        "过压;变平缓",
+        "欠压;变陡峭"
+      ],
+      "answer": "D",
+      "images": []
+    },
+    {
+      "id": "q_171",
+      "type": "mcq",
+      "chapter": "ch3",
+      "section": "题库PDF",
+      "source": "通信电子线路题库.pdf",
+      "stem": "某高频谐振功放处于临界状态,若仅增加 VCC,其它参数不变,则功放工作状 态变为 。",
+      "options": [
+        "无变化",
+        "欠压",
+        "过压",
+        "不能判断"
+      ],
+      "answer": "B",
+      "images": []
+    },
+    {
+      "id": "q_172",
+      "type": "mcq",
+      "chapter": "ch3",
+      "section": "题库PDF",
+      "source": "通信电子线路题库.pdf",
+      "stem": "某高频谐振功放处于临界状态,若仅增加 Ubm,其它参数不变,则功放工作状 态变为 。",
+      "options": [
+        "过压",
+        "欠压",
+        "无变化",
+        "不能判断"
+      ],
+      "answer": "A",
+      "images": []
+    },
+    {
+      "id": "q_173",
+      "type": "mcq",
+      "chapter": "ch3",
+      "section": "题库PDF",
+      "source": "通信电子线路题库.pdf",
+      "stem": "丙类高频谐振功放管集电极电流 ic 的基波分量的振幅最大,二次谐波次 之,谐波次数越高,其振幅也越小。若作为基波放大时,负载谐振回路需要滤除 ______;若作为丙类二倍频器时,需要滤除______。",
+      "options": [
+        "高次谐波分量;低次谐波分量",
+        "高次谐波分量;奇次谐波分量",
+        "高次谐波分量;基波和高次谐波分量",
+        "偶次谐波分量;低次谐波分量"
+      ],
+      "answer": "C",
+      "images": []
+    },
+    {
+      "id": "q_174",
+      "type": "mcq",
+      "chapter": "ch3",
+      "section": "题库PDF",
+      "source": "通信电子线路题库.pdf",
+      "stem": "高频谐振功率放大电路如图,该电路的集电极和基极馈电方式分别为( )",
+      "options": [
+        "集电极为并联馈电方式,基极为串联馈电方式",
+        "集电极为串联馈电方式,基极为并联馈电方式",
+        "集电极为并联馈电方式,基极为自给反向偏置方式",
+        "集电极为串联馈电方式,基极为串联馈电方式"
+      ],
+      "answer": "B",
+      "images": []
+    },
+    {
+      "id": "q_175",
+      "type": "mcq",
+      "chapter": "ch3",
+      "section": "题库PDF",
+      "source": "通信电子线路题库.pdf",
+      "stem": "谐振功率放大器与调谐小信号放大器的区别是 。",
+      "options": [
+        "谐振功率放大器输入信号小,调谐放大器输入信号大",
+        "前者比后者失真小",
+        "谐振功率放大器工作在丙类,调谐放大器工作在甲类",
+        "前者比后者电源电压高"
+      ],
+      "answer": "C",
+      "images": []
+    },
+    {
+      "id": "q_176",
+      "type": "mcq",
+      "chapter": "ch3",
+      "section": "题库PDF",
+      "source": "通信电子线路题库.pdf",
+      "stem": "根据高功放的负载特性,由于 RL 增大时,当高功放从临界状态向弱过压变 化时 。",
+      "options": [
+        "输出功率和集电极效率均减小",
+        "输出功率和集电极效率均增大",
+        "输出功率减小,集电极效率增大",
+        "输出功率增大,集电极效率减小"
+      ],
+      "answer": "C",
+      "images": []
+    },
+    {
+      "id": "q_177",
+      "type": "mcq",
+      "chapter": "ch3",
+      "section": "题库PDF",
+      "source": "通信电子线路题库.pdf",
+      "stem": "关于通角θ的说法正确的是 。",
+      "options": [
+        "θ是指一个信号周期内集电极电流导通角度的三倍",
+        "θ是指一个信号周期内集电极电流导通角度",
+        "θ是指一个信号周期内集电极电流导通角度的两倍",
+        "θ是指一个信号周期内集电极电流导通角度的一半"
+      ],
+      "answer": "D",
+      "images": []
+    },
+    {
+      "id": "q_178",
+      "type": "mcq",
+      "chapter": "ch3",
+      "section": "题库PDF",
+      "source": "通信电子线路题库.pdf",
+      "stem": "在高频谐振功率放大其中,集电极电路采用串联馈电的优势为 。",
+      "options": [
+        "高频扼流圈处于直流高电位,对地分布电容大",
+        "谐振回路电容上有直流高压,需注意耐压",
+        "谐振回路电容上有交流高压,需注意耐压",
+        "高频扼流圈处于高频零电位,对地分布电容对谐振回路影响小"
+      ],
+      "answer": "D",
+      "images": []
+    },
+    {
+      "id": "q_179",
+      "type": "mcq",
+      "chapter": "ch3",
+      "section": "题库PDF",
+      "source": "通信电子线路题库.pdf",
+      "stem": "在实际高频谐振功放电路中,为有效放大信号并在负载上获得最大功率输 出,常在晶体管和负载之间加接输出四端网络,其作用不包括 。",
+      "options": [
+        "隔离",
+        "匹配",
+        "滤波",
+        "馈电"
+      ],
+      "answer": "D",
+      "images": []
+    },
+    {
+      "id": "q_180",
+      "type": "tf",
+      "chapter": "ch3",
+      "section": "3-1",
+      "source": "高频电子线路客观题.docx",
+      "stem": "用万用表测得功放晶体管be之间直流电压为零，该晶体管不能正常工作。",
+      "options": [
+        "对",
+        "错"
+      ],
+      "answer": "错",
+      "images": []
+    },
+    {
+      "id": "q_181",
+      "type": "tf",
+      "chapter": "ch3",
+      "section": "3-1",
+      "source": "高频电子线路客观题.docx",
+      "stem": "高频功率放大器是非线性放大器。",
+      "options": [
+        "对",
+        "错"
+      ],
+      "answer": "对",
+      "images": []
+    },
+    {
+      "id": "q_182",
+      "type": "tf",
+      "chapter": "ch3",
+      "section": "3-1",
+      "source": "高频电子线路客观题.docx",
+      "stem": "高频功放的集电极电流分解中，谐波次数越高，电流幅值越大。",
+      "options": [
+        "对",
+        "错"
+      ],
+      "answer": "错",
+      "images": []
+    },
+    {
+      "id": "q_183",
+      "type": "tf",
+      "chapter": "ch3",
+      "section": "3-1",
+      "source": "高频电子线路客观题.docx",
+      "stem": "功放输出功率最大时，效率也达到最高值。",
+      "options": [
+        "对",
+        "错"
+      ],
+      "answer": "错",
+      "images": []
+    },
+    {
+      "id": "q_184",
+      "type": "tf",
+      "chapter": "ch3",
+      "section": "3-1",
+      "source": "高频电子线路客观题.docx",
+      "stem": "丙类高频功放能不失真的放大输入信号功率。",
+      "options": [
+        "对",
+        "错"
+      ],
+      "answer": "对",
+      "images": []
+    },
+    {
+      "id": "q_185",
+      "type": "tf",
+      "chapter": "ch3",
+      "section": "3-2",
+      "source": "高频电子线路客观题.docx",
+      "stem": "功放的直流电源馈电电路中电感和电源并联。",
+      "options": [
+        "对",
+        "错"
+      ],
+      "answer": "错",
+      "images": []
+    },
+    {
+      "id": "q_186",
+      "type": "tf",
+      "chapter": "ch3",
+      "section": "3-2",
+      "source": "高频电子线路客观题.docx",
+      "stem": "功放常用的滤波匹配有L、T、I三种类型。",
+      "options": [
+        "对",
+        "错"
+      ],
+      "answer": "错",
+      "images": []
+    },
+    {
+      "id": "q_187",
+      "type": "tf",
+      "chapter": "ch3",
+      "section": "3-2",
+      "source": "高频电子线路客观题.docx",
+      "stem": "功放中基极和集电极都需要滤波匹配网络。",
+      "options": [
+        "对",
+        "错"
+      ],
+      "answer": "对",
+      "images": []
+    },
+    {
+      "id": "q_188",
+      "type": "tf",
+      "chapter": "ch3",
+      "section": "题库PDF",
+      "source": "通信电子线路题库.pdf",
+      "stem": "发送设备和接收设备的末级一般都采用功率放大器。",
+      "options": [
+        "对",
+        "错"
+      ],
+      "answer": "对",
+      "images": []
+    },
+    {
+      "id": "q_189",
+      "type": "tf",
+      "chapter": "ch3",
+      "section": "题库PDF",
+      "source": "通信电子线路题库.pdf",
+      "stem": "丙类谐振功率放大器中,集电极外加的直流电压越大越容易工作在过压状 态 。",
+      "options": [
+        "对",
+        "错"
+      ],
+      "answer": "错",
+      "images": []
+    },
+    {
+      "id": "q_190",
+      "type": "tf",
+      "chapter": "ch3",
+      "section": "题库PDF",
+      "source": "通信电子线路题库.pdf",
+      "stem": "丙类谐振功率放大器中，失谐后管耗显著增大，有可能损害功率管",
+      "options": [
+        "对",
+        "错"
+      ],
+      "answer": "对",
+      "images": []
+    },
+    {
+      "id": "q_191",
+      "type": "tf",
+      "chapter": "ch3",
+      "section": "题库PDF",
+      "source": "通信电子线路题库.pdf",
+      "stem": "功率放大器是大信号放大器，要求在不失真的条件下能够得到足够大的输 出功率",
+      "options": [
+        "对",
+        "错"
+      ],
+      "answer": "对",
+      "images": []
+    },
+    {
+      "id": "q_192",
+      "type": "tf",
+      "chapter": "ch3",
+      "section": "题库PDF",
+      "source": "通信电子线路题库.pdf",
+      "stem": "高频功率放大器主要用来放大高频信号，为了提高效率，一般工作在丙 类状态。",
+      "options": [
+        "对",
+        "错"
+      ],
+      "answer": "对",
+      "images": []
+    },
+    {
+      "id": "q_193",
+      "type": "tf",
+      "chapter": "ch3",
+      "section": "题库PDF",
+      "source": "通信电子线路题库.pdf",
+      "stem": "调谐功率放大器是采用折线近似分析法。",
+      "options": [
+        "对",
+        "错"
+      ],
+      "answer": "对",
+      "images": []
+    },
+    {
+      "id": "q_194",
+      "type": "tf",
+      "chapter": "ch3",
+      "section": "题库PDF",
+      "source": "通信电子线路题库.pdf",
+      "stem": "高频谐振功率放大器放大的时大信号，在不失真的条件下尽量高效输出 大功率。",
+      "options": [
+        "对",
+        "错"
+      ],
+      "answer": "对",
+      "images": []
+    },
+    {
+      "id": "q_195",
+      "type": "tf",
+      "chapter": "ch3",
+      "section": "题库PDF",
+      "source": "通信电子线路题库.pdf",
+      "stem": "直流馈电分为串馈和并馈两种。",
+      "options": [
+        "对",
+        "错"
+      ],
+      "answer": "对",
+      "images": []
+    },
+    {
+      "id": "q_196",
+      "type": "tf",
+      "chapter": "ch3",
+      "section": "题库PDF",
+      "source": "通信电子线路题库.pdf",
+      "stem": "串联馈电是指三极管、直流电源、谐振回路三者串联的馈电电路。",
+      "options": [
+        "对",
+        "错"
+      ],
+      "answer": "对",
+      "images": []
+    },
+    {
+      "id": "q_197",
+      "type": "tf",
+      "chapter": "ch3",
+      "section": "题库PDF",
+      "source": "通信电子线路题库.pdf",
+      "stem": "直流电源、晶体管和负载三者串联连接是并馈。",
+      "options": [
+        "对",
+        "错"
+      ],
+      "answer": "错",
+      "images": []
+    },
+    {
+      "id": "q_198",
+      "type": "tf",
+      "chapter": "ch3",
+      "section": "题库PDF",
+      "source": "通信电子线路题库.pdf",
+      "stem": "调谐功率放大器电路包括直流馈电电路、偏置电路、输出和输入匹配电 路。",
+      "options": [
+        "对",
+        "错"
+      ],
+      "answer": "对",
+      "images": []
+    },
+    {
+      "id": "q_199",
+      "type": "tf",
+      "chapter": "ch3",
+      "section": "题库PDF",
+      "source": "通信电子线路题库.pdf",
+      "stem": "输出匹配电路的作用是将负载变换为放大器所需的最佳负载电阻,以保证 放大器输出功率最大。",
+      "options": [
+        "对",
+        "错"
+      ],
+      "answer": "对",
+      "images": []
+    },
+    {
+      "id": "q_200",
+      "type": "mcq",
+      "chapter": "ch4",
+      "section": "4-1",
+      "source": "高频电子线路客观题.docx",
+      "stem": "（请看下图作答）",
+      "options": [
+        "能振荡，应是电容三点式振荡器",
+        "电路不能振荡",
+        "能振荡，是互感耦合型振荡器",
+        "能振荡，应是电感三点式振荡器"
+      ],
+      "answer": "A",
+      "images": [
+        "assets/quiz_imgs/image11.png"
+      ]
+    },
+    {
+      "id": "q_201",
+      "type": "mcq",
+      "chapter": "ch4",
+      "section": "4-1",
+      "source": "高频电子线路客观题.docx",
+      "stem": "（请看下图作答）",
+      "options": [
+        "互感耦合型振荡器，同名端应为3",
+        "电感三点式振荡器",
+        "互感耦合型振荡器，同名端应是1",
+        "电容三点式振荡器"
+      ],
+      "answer": "C",
+      "images": [
+        "assets/quiz_imgs/image12.png"
+      ]
+    },
+    {
+      "id": "q_202",
+      "type": "mcq",
+      "chapter": "ch4",
+      "section": "4-1",
+      "source": "高频电子线路客观题.docx",
+      "stem": "（请看下图作答）",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "answer": "D",
+      "images": [
+        "assets/quiz_imgs/image13.png"
+      ]
+    },
+    {
+      "id": "q_203",
+      "type": "mcq",
+      "chapter": "ch4",
+      "section": "4-1",
+      "source": "高频电子线路客观题.docx",
+      "stem": "（请看下图作答）",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "answer": "C",
+      "images": [
+        "assets/quiz_imgs/image14.png"
+      ]
+    },
+    {
+      "id": "q_204",
+      "type": "mcq",
+      "chapter": "ch4",
+      "section": "4-1",
+      "source": "高频电子线路客观题.docx",
+      "stem": "反馈型振荡器的相位，应满足的条件是:(          )。",
+      "options": [
+        "振荡器的相移是360的整数倍",
+        "反馈网络相移是180的整数倍",
+        "振荡器的相移是180的整数倍",
+        "反馈网络相移是360的整数倍"
+      ],
+      "answer": "A",
+      "images": [
+        "assets/quiz_imgs/image15.png"
+      ]
+    },
+    {
+      "id": "q_205",
+      "type": "mcq",
+      "chapter": "ch4",
+      "section": "4-1",
+      "source": "高频电子线路客观题.docx",
+      "stem": "（请看下图作答）",
+      "options": [
+        "该电路不能产生正弦波振荡，原因在于相位平衡条件不能满足",
+        "该电路不能产生正弦波振荡，原因在于振幅平衡条件不能满足",
+        "该电路可以产生正弦波振荡",
+        "该电路不能产生正弦波振荡，原因在于振幅平衡、相位平衡条件均不能满足"
+      ],
+      "answer": "A",
+      "images": [
+        "assets/quiz_imgs/image16.png"
+      ]
+    },
+    {
+      "id": "q_206",
+      "type": "mcq",
+      "chapter": "ch4",
+      "section": "4-2",
+      "source": "高频电子线路客观题.docx",
+      "stem": "频率稳定度最高的电路是（     ）。",
+      "options": [
+        "互感耦合型振荡器",
+        "电容三点式振荡器",
+        "西勒振荡器",
+        "石英晶体振荡器"
+      ],
+      "answer": "D",
+      "images": []
+    },
+    {
+      "id": "q_207",
+      "type": "mcq",
+      "chapter": "ch4",
+      "section": "4-2",
+      "source": "高频电子线路客观题.docx",
+      "stem": "（请看下图作答）",
+      "options": [
+        "电路中石英晶体相当于短路",
+        "电路中石英晶体相当于电容",
+        "电路中石英晶体相当于电感",
+        "电路是电容三点式振荡器"
+      ],
+      "answer": "C",
+      "images": [
+        "assets/quiz_imgs/image17.png"
+      ]
+    },
+    {
+      "id": "q_208",
+      "type": "mcq",
+      "chapter": "ch4",
+      "section": "4-2",
+      "source": "高频电子线路客观题.docx",
+      "stem": "（请看下图作答）",
+      "options": [
+        "电路是西勒振荡器",
+        "谐振回路总电容近似等于C3",
+        "C3远小于C1",
+        "电路是改进型电容三点式振荡器"
+      ],
+      "answer": "A",
+      "images": [
+        "assets/quiz_imgs/image18.png"
+      ]
+    },
+    {
+      "id": "q_209",
+      "type": "mcq",
+      "chapter": "ch4",
+      "section": "4-2",
+      "source": "高频电子线路客观题.docx",
+      "stem": "（请看下图作答）",
+      "options": [
+        "晶体在电路中相当于短路",
+        "电路是并联型晶体振荡器",
+        "晶体在电路中相当于电容",
+        "电路是电容三点式振荡器"
+      ],
+      "answer": "B",
+      "images": [
+        "assets/quiz_imgs/image19.png"
+      ]
+    },
+    {
+      "id": "q_210",
+      "type": "mcq",
+      "chapter": "ch4",
+      "section": "题库PDF",
+      "source": "通信电子线路题库.pdf",
+      "stem": "下列表述正确的是 。",
+      "options": [
+        "高频功率放大器只能位于接收系统中",
+        "高频振荡器只能位于接收系统中",
+        "调制器只能位于发送系统中",
+        "解调器只能位于发送系统中"
+      ],
+      "answer": "C",
+      "images": []
+    },
+    {
+      "id": "q_211",
+      "type": "mcq",
+      "chapter": "ch4",
+      "section": "题库PDF",
+      "source": "通信电子线路题库.pdf",
+      "stem": "关于石英晶体滤波器,以下表述错误的是 。",
+      "options": [
+        "具有非常小的接入系数,故受外部电路的影响很小",
+        "串联谐振频率大于并联谐振频率",
+        "具有很高的品质因数",
+        "串联谐振频率和并联谐振频率很接近,感性区域很小"
+      ],
+      "answer": "B",
+      "images": []
+    },
+    {
+      "id": "q_212",
+      "type": "mcq",
+      "chapter": "ch4",
+      "section": "题库PDF",
+      "source": "通信电子线路题库.pdf",
+      "stem": "三端式振荡器如图所示，f01 是 LC 串联谐振回路的谐振频率，方框 I 中的 元件类型和振荡频率 fg 的范围是 。",
+      "options": [
+        "电感，fg > f01",
+        "电感，fg < f01",
+        "电容，fg > f01",
+        "电容，fg < f01"
+      ],
+      "answer": "A",
+      "images": []
+    },
+    {
+      "id": "q_213",
+      "type": "mcq",
+      "chapter": "ch4",
+      "section": "题库PDF",
+      "source": "通信电子线路题库.pdf",
+      "stem": "电容三点式 LC 正弦波振荡器与电感三点式 LC 正弦波振荡器比较，优点 是 。",
+      "options": [
+        "电路组成简单",
+        "输出波形好",
+        "容易调节振荡频率",
+        "频率稳定度高"
+      ],
+      "answer": "B",
+      "images": []
+    },
+    {
+      "id": "q_214",
+      "type": "mcq",
+      "chapter": "ch4",
+      "section": "题库PDF",
+      "source": "通信电子线路题库.pdf",
+      "stem": "三端式振荡器如图所示，有关该电路的结构，以下说法错误的是",
+      "options": [
+        "该电路是一个共基组态电容三端式振荡器",
+        "电感 L、电容 C1 和 C2 与晶体管的连接关系满足“射同基反”原则",
+        "L、C1 和 C2 构成了 LC 并联谐振回路的主体部分",
+        "只用 L、C1 和 C2 就可以精确计算振荡频率"
+      ],
+      "answer": "D",
+      "images": []
+    },
+    {
+      "id": "q_215",
+      "type": "mcq",
+      "chapter": "ch4",
+      "section": "题库PDF",
+      "source": "通信电子线路题库.pdf",
+      "stem": "在克拉泼振荡器中，下列描述中不正确的是 。",
+      "options": [
+        "减小 C3 可以提高振荡频率",
+        "减小 C3 可以提高频率稳定度",
+        "减小 C3 易于起振",
+        "调节 C3 可使振荡器输出幅度变化 判断题"
+      ],
+      "answer": "C",
+      "images": []
+    },
+    {
+      "id": "q_216",
+      "type": "mcq",
+      "chapter": "ch4",
+      "section": "题库PDF",
+      "source": "通信电子线路题库.pdf",
+      "stem": "由变容二极管构成振荡器，主要是利用二极管的 。",
+      "options": [
+        "单向导电性",
+        "频率特性",
+        "非线性结电容随反偏电压大小可变的特性",
+        "反馈型 LC 振荡器是依靠晶体管本身的非线性稳定振幅的。"
+      ],
+      "answer": "C",
+      "images": []
+    },
+    {
+      "id": "q_217",
+      "type": "mcq",
+      "chapter": "ch4",
+      "section": "题库PDF",
+      "source": "通信电子线路题库.pdf",
+      "stem": "与 LC 正弦波振荡器频率稳定度有关的参数不包括 。",
+      "options": [
+        "LC 并联谐振回路的谐振频率ω0",
+        "晶体管的相移φE",
+        "反馈网络的反馈系数 F",
+        "LC 并联谐振回路的品质因数 Qe"
+      ],
+      "answer": "C",
+      "images": []
+    },
+    {
+      "id": "q_218",
+      "type": "mcq",
+      "chapter": "ch4",
+      "section": "题库PDF",
+      "source": "通信电子线路题库.pdf",
+      "stem": "为了提高 LC 正弦波振荡器的频率稳定度，可以采取的措施不包 括 。",
+      "options": [
+        "增大反馈系数 F",
+        "增大 LC 并联谐振回路的品质因数 Qe",
+        "减小晶体管的相移φE",
+        "采用克拉拨振荡器或西勒振荡器的电路设计"
+      ],
+      "answer": "A",
+      "images": []
+    },
+    {
+      "id": "q_219",
+      "type": "mcq",
+      "chapter": "ch4",
+      "section": "题库PDF",
+      "source": "通信电子线路题库.pdf",
+      "stem": "下面振荡器中的频率稳定度最高的是 。",
+      "options": [
+        "石英晶体",
+        "西勒电路",
+        "互感反馈",
+        "克拉泼电路"
+      ],
+      "answer": "A",
+      "images": []
+    },
+    {
+      "id": "q_220",
+      "type": "mcq",
+      "chapter": "ch4",
+      "section": "题库PDF",
+      "source": "通信电子线路题库.pdf",
+      "stem": "晶体振荡器具有较高的频率稳定度，但它不能直接作为收音机的本地振 荡器，原因是 。",
+      "options": [
+        "频率稳定度太高",
+        "输出频率不可调",
+        "振荡频率太低",
+        "振荡频率太高"
+      ],
+      "answer": "B",
+      "images": []
+    },
+    {
+      "id": "q_221",
+      "type": "mcq",
+      "chapter": "ch4",
+      "section": "题库PDF",
+      "source": "通信电子线路题库.pdf",
+      "stem": "在自激振荡电路中，下列哪种说法是正确的 。",
+      "options": [
+        "石英晶体振荡器不能产生正弦波",
+        "电感三点式振荡器产生的正弦波失真较大",
+        "LC 振荡器、RC 振荡器一定产生正弦波",
+        "电容三点式振荡器的振荡频率做不高"
+      ],
+      "answer": "B",
+      "images": []
+    },
+    {
+      "id": "q_222",
+      "type": "mcq",
+      "chapter": "ch4",
+      "section": "题库PDF",
+      "source": "通信电子线路题库.pdf",
+      "stem": "石英晶体的串联谐振频率为 fs，并联为 fp，利用石英晶体的电抗频率特 性构成的振荡器是 。",
+      "options": [
+        "fs<f<fp 时，石英晶体呈感性，可构成串联型晶体振荡器",
+        "f=fs 时，石英晶体呈阻性，可构成串联型晶体振荡器",
+        "fs<f<fp 时，石英晶体呈阻性，可构成串联型晶体振荡器",
+        "f=fs 时，石英晶体呈感性，可构成串联型晶体振荡器"
+      ],
+      "answer": "B",
+      "images": []
+    },
+    {
+      "id": "q_223",
+      "type": "mcq",
+      "chapter": "ch4",
+      "section": "题库PDF",
+      "source": "通信电子线路题库.pdf",
+      "stem": "有关石英晶体振荡器，以下说法错误的是 。",
+      "options": [
+        "石英晶体振荡器利用石英谐振器提高振荡频率的精度和稳定度",
+        "石英谐振器通过压电效应表现出电谐振特性",
+        "等于并联型石英晶体振荡器的振荡频率为并联谐振频率",
+        "串联型石英晶体振荡器的振荡频率为串联谐振频率"
+      ],
+      "answer": "C",
+      "images": []
+    },
+    {
+      "id": "q_224",
+      "type": "mcq",
+      "chapter": "ch4",
+      "section": "题库PDF",
+      "source": "通信电子线路题库.pdf",
+      "stem": "石英晶体振荡器及其简化交流通路如图，该电路的类型和石英谐振器的 功能是 。",
+      "options": [
+        "并联型石英晶体振荡器，石英谐振器等效为电感",
+        "并联型石英晶体振荡器，石英谐振器等效为选频短路线",
+        "串联型石英晶体振荡器，石英谐振器等效为电感",
+        "串联型石英晶体振荡器，石英谐振器等效为选频短路线"
+      ],
+      "answer": "A",
+      "images": []
+    },
+    {
+      "id": "q_225",
+      "type": "mcq",
+      "chapter": "ch4",
+      "section": "题库PDF",
+      "source": "通信电子线路题库.pdf",
+      "stem": "石英晶体振荡器及其简化交流通路如图所示，石英谐振器的基音为 2 MHz，该电路的振荡频率为 。",
+      "options": [
+        "2 MHz",
+        "4 MHz",
+        "6 MHz",
+        "8 MHz"
+      ],
+      "answer": "C",
+      "images": []
+    },
+    {
+      "id": "q_226",
+      "type": "mcq",
+      "chapter": "ch4",
+      "section": "题库PDF",
+      "source": "通信电子线路题库.pdf",
+      "stem": "石英晶体振荡器及其简化交流通路如图所示，石英谐振器的基音为 5MHz，该电路的振荡频率为 。",
+      "options": [
+        "10 MHz",
+        "15 MHz",
+        "20 MHz",
+        "25 MHz"
+      ],
+      "answer": "B",
+      "images": []
+    },
+    {
+      "id": "q_227",
+      "type": "mcq",
+      "chapter": "ch4",
+      "section": "题库PDF",
+      "source": "通信电子线路题库.pdf",
+      "stem": "振荡器与放大器的区别是（ ）。",
+      "options": [
+        "振荡器比放大器电源电压高",
+        "振荡器比放大器失真小",
+        "振荡器无需外加激励信号，放大器需要外加激励信号",
+        "振荡器需要外加激励信号，放大器无需外加激励信号"
+      ],
+      "answer": "C",
+      "images": []
+    },
+    {
+      "id": "q_228",
+      "type": "mcq",
+      "chapter": "ch4",
+      "section": "题库PDF",
+      "source": "通信电子线路题库.pdf",
+      "stem": "如图所示电路，以下说法正确的是（ ）。",
+      "options": [
+        "该电路由于放大器不能正常工作，不能产生正弦波振荡",
+        "该电路由于无选频网络，不能产生正弦波振荡",
+        "该电路由于不满足相位平衡条件，不能产生正弦波振荡",
+        "该电路满足相位平衡条件，可能产生正弦波振荡"
+      ],
+      "answer": "C",
+      "images": []
+    },
+    {
+      "id": "q_229",
+      "type": "mcq",
+      "chapter": "ch4",
+      "section": "第二部分",
+      "source": "高频电子线路学习通题整理.pdf",
+      "stem": "反馈型振荡器的相位应满足的条件是（）。",
+      "options": [
+        "反馈网络相移是 300 的整数倍",
+        "振荡器的相移是 180 的整数倍",
+        "反馈网络相移是 180 的整数倍",
+        "振荡器的相移是 300 的整数倍"
+      ],
+      "answer": "D",
+      "images": []
+    },
+    {
+      "id": "q_230",
+      "type": "mcq",
+      "chapter": "ch4",
+      "section": "第二部分",
+      "source": "高频电子线路学习通题整理.pdf",
+      "stem": "关于下图振荡器描述正确的是（）。",
+      "options": [
+        "电路不能振荡",
+        "能振荡，应是电感三点式振荡器",
+        "能振荡，应是电容三点式振荡器",
+        "能振荡，是互感耦合型振荡器"
+      ],
+      "answer": "C",
+      "images": []
+    },
+    {
+      "id": "q_231",
+      "type": "tf",
+      "chapter": "ch4",
+      "section": "4-1",
+      "source": "高频电子线路客观题.docx",
+      "stem": "振荡器不需要输入交流信号。",
+      "options": [
+        "对",
+        "错"
+      ],
+      "answer": "对",
+      "images": []
+    },
+    {
+      "id": "q_232",
+      "type": "tf",
+      "chapter": "ch4",
+      "section": "4-1",
+      "source": "高频电子线路客观题.docx",
+      "stem": "振荡电路中，选频回路总的电抗之和为零。",
+      "options": [
+        "对",
+        "错"
+      ],
+      "answer": "对",
+      "images": []
+    },
+    {
+      "id": "q_233",
+      "type": "tf",
+      "chapter": "ch4",
+      "section": "4-1",
+      "source": "高频电子线路客观题.docx",
+      "stem": "振荡器在接收设备中用来产生中频信号。",
+      "options": [
+        "对",
+        "错"
+      ],
+      "answer": "错",
+      "images": []
+    },
+    {
+      "id": "q_234",
+      "type": "tf",
+      "chapter": "ch4",
+      "section": "4-1",
+      "source": "高频电子线路客观题.docx",
+      "stem": "在接收设备中，振荡器主要提供载波信号。",
+      "options": [
+        "对",
+        "错"
+      ],
+      "answer": "错",
+      "images": []
+    },
+    {
+      "id": "q_235",
+      "type": "tf",
+      "chapter": "ch4",
+      "section": "4-1",
+      "source": "高频电子线路客观题.docx",
+      "stem": "与放大器一样，振荡器是一种能量转换器。",
+      "options": [
+        "对",
+        "错"
+      ],
+      "answer": "对",
+      "images": []
+    },
+    {
+      "id": "q_236",
+      "type": "tf",
+      "chapter": "ch4",
+      "section": "4-2",
+      "source": "高频电子线路客观题.docx",
+      "stem": "克拉波振荡器不能用于多波段振荡电路。",
+      "options": [
+        "对",
+        "错"
+      ],
+      "answer": "对",
+      "images": []
+    },
+    {
+      "id": "q_237",
+      "type": "tf",
+      "chapter": "ch4",
+      "section": "4-2",
+      "source": "高频电子线路客观题.docx",
+      "stem": "石英晶体在振荡电路中可以做短路元件。",
+      "options": [
+        "对",
+        "错"
+      ],
+      "answer": "对",
+      "images": []
+    },
+    {
+      "id": "q_238",
+      "type": "tf",
+      "chapter": "ch4",
+      "section": "题库PDF",
+      "source": "通信电子线路题库.pdf",
+      "stem": "泛音晶体振荡器的振荡频率比晶体振荡器的振荡频率高。",
+      "options": [
+        "对",
+        "错"
+      ],
+      "answer": "对",
+      "images": []
+    },
+    {
+      "id": "q_239",
+      "type": "tf",
+      "chapter": "ch4",
+      "section": "题库PDF",
+      "source": "通信电子线路题库.pdf",
+      "stem": "一般采用泛音晶体，其泛音次数通常选为 3～7 次泛音，泛音次数太高， 晶体的性能也将显著下降。",
+      "options": [
+        "对",
+        "错"
+      ],
+      "answer": "对",
+      "images": []
+    },
+    {
+      "id": "q_240",
+      "type": "tf",
+      "chapter": "ch4",
+      "section": "题库PDF",
+      "source": "通信电子线路题库.pdf",
+      "stem": "放大器必须同时满足相位平衡条件和振幅条件才能产生自激振荡。",
+      "options": [
+        "对",
+        "错"
+      ],
+      "answer": "对",
+      "images": []
+    },
+    {
+      "id": "q_241",
+      "type": "mcq",
+      "chapter": "ch5",
+      "section": "5-1",
+      "source": "高频电子线路客观题.docx",
+      "stem": "（请看下图作答）",
+      "options": [
+        "调制信号频率为107Hz",
+        "载波振幅为7V",
+        "调制信号为正弦波",
+        "调制度为0.4"
+      ],
+      "answer": "D",
+      "images": [
+        "assets/quiz_imgs/image20.png"
+      ]
+    },
+    {
+      "id": "q_242",
+      "type": "mcq",
+      "chapter": "ch5",
+      "section": "5-1",
+      "source": "高频电子线路客观题.docx",
+      "stem": "已调波：(5+3cos2π*4000t)cos2π*105tV,下列正确的是(  )。",
+      "options": [
+        "调制度为3",
+        "载波频率为4kHz",
+        "载波振幅为5V",
+        "带宽为4kHz"
+      ],
+      "answer": "C",
+      "images": []
+    },
+    {
+      "id": "q_243",
+      "type": "mcq",
+      "chapter": "ch5",
+      "section": "5-1",
+      "source": "高频电子线路客观题.docx",
+      "stem": "频谱的线性搬移电路是指(  )。",
+      "options": [
+        "由线性器件实现",
+        "频谱的相对大小和位置不变",
+        "频谱不变",
+        "波形不变"
+      ],
+      "answer": "B",
+      "images": []
+    },
+    {
+      "id": "q_244",
+      "type": "mcq",
+      "chapter": "ch5",
+      "section": "5-1",
+      "source": "高频电子线路客观题.docx",
+      "stem": "有关普通调幅波的调制度描述正确的是(   )。",
+      "options": [
+        "大于1",
+        "增加载波幅度可以增加调制度",
+        "调制度越大，表示载波受低频信号控制越明显",
+        "减小调制信号振幅可以增加调制度"
+      ],
+      "answer": "C",
+      "images": []
+    },
+    {
+      "id": "q_245",
+      "type": "mcq",
+      "chapter": "ch5",
+      "section": "5-1",
+      "source": "高频电子线路客观题.docx",
+      "stem": "已知调制信号的频率范围为300-3400Hz,进行普通调幅后，调幅波的带宽为(  )Hz。",
+      "options": [
+        "600",
+        "6800",
+        "3400",
+        "300"
+      ],
+      "answer": "B",
+      "images": []
+    },
+    {
+      "id": "q_246",
+      "type": "mcq",
+      "chapter": "ch5",
+      "section": "5-1",
+      "source": "高频电子线路客观题.docx",
+      "stem": "AM已调波是（     ）频信号，其包络线是（     ）频信号。",
+      "options": [
+        "高；低",
+        "低；高",
+        "高；高",
+        "低；低"
+      ],
+      "answer": "A",
+      "images": []
+    },
+    {
+      "id": "q_247",
+      "type": "mcq",
+      "chapter": "ch5",
+      "section": "5-2",
+      "source": "高频电子线路客观题.docx",
+      "stem": "（请看下图作答）",
+      "options": [
+        "调制，低",
+        "高频，带",
+        "高频，低",
+        "调制，带"
+      ],
+      "answer": "D",
+      "images": [
+        "assets/quiz_imgs/image21.png",
+        "assets/quiz_imgs/image22.png"
+      ]
+    },
+    {
+      "id": "q_248",
+      "type": "mcq",
+      "chapter": "ch5",
+      "section": "5-2",
+      "source": "高频电子线路客观题.docx",
+      "stem": "低频信号频率1KHz,载波频率100KHz,已调波信号频谱只包含101KHz和99KHz。该调制波是(   )。",
+      "options": [
+        "FM",
+        "DSB",
+        "SSB",
+        "AM"
+      ],
+      "answer": "B",
+      "images": [
+        "assets/quiz_imgs/image23.png"
+      ]
+    },
+    {
+      "id": "q_249",
+      "type": "mcq",
+      "chapter": "ch5",
+      "section": "5-2",
+      "source": "高频电子线路客观题.docx",
+      "stem": "根据傅里叶变换的频移特性，(   )可以实现频谱线性搬移。",
+      "options": [
+        "相乘电路",
+        "线性电路",
+        "相加器",
+        "谐振回路"
+      ],
+      "answer": "A",
+      "images": []
+    },
+    {
+      "id": "q_250",
+      "type": "mcq",
+      "chapter": "ch5",
+      "section": "5-2",
+      "source": "高频电子线路客观题.docx",
+      "stem": "AM、DSB和SSB三种信号有一个共项：（   ）。",
+      "options": [
+        "载波信号",
+        "调制信号与载波信号的相加项",
+        "调制信号与载波信号的乘积项",
+        "调制信号"
+      ],
+      "answer": "C",
+      "images": []
+    },
+    {
+      "id": "q_251",
+      "type": "mcq",
+      "chapter": "ch5",
+      "section": "5-3",
+      "source": "高频电子线路客观题.docx",
+      "stem": "单向开关函数的傅里叶展开式中，不包含（  ）.",
+      "options": [
+        "二次谐波",
+        "直流",
+        "三次谐波",
+        "一次谐波"
+      ],
+      "answer": "A",
+      "images": []
+    },
+    {
+      "id": "q_252",
+      "type": "mcq",
+      "chapter": "ch5",
+      "section": "5-3",
+      "source": "高频电子线路客观题.docx",
+      "stem": "（请看下图作答）",
+      "options": [
+        "DSB,500",
+        "AM,500",
+        "DSB,499.7",
+        "AM,500.3"
+      ],
+      "answer": "A",
+      "images": [
+        "assets/quiz_imgs/image24.png"
+      ]
+    },
+    {
+      "id": "q_253",
+      "type": "mcq",
+      "chapter": "ch5",
+      "section": "5-3",
+      "source": "高频电子线路客观题.docx",
+      "stem": "极管调幅器件具有(   )功能。",
+      "options": [
+        "放大",
+        "选频",
+        "振荡",
+        "相乘"
+      ],
+      "answer": "D",
+      "images": []
+    },
+    {
+      "id": "q_254",
+      "type": "mcq",
+      "chapter": "ch5",
+      "section": "5-3",
+      "source": "高频电子线路客观题.docx",
+      "stem": "单二极管调幅电路中，二极管工作于受(   )信号控制的(   )状态",
+      "options": [
+        "载波，反向导通",
+        "载波，开关",
+        "调制，开关",
+        "调制，反向导通"
+      ],
+      "answer": "B",
+      "images": []
+    },
+    {
+      "id": "q_255",
+      "type": "mcq",
+      "chapter": "ch5",
+      "section": "5-3",
+      "source": "高频电子线路客观题.docx",
+      "stem": "单二极管调幅电路可以实现(    )。",
+      "options": [
+        "DSB",
+        "AM",
+        "SSB",
+        "FM"
+      ],
+      "answer": "B",
+      "images": []
+    },
+    {
+      "id": "q_256",
+      "type": "mcq",
+      "chapter": "ch5",
+      "section": "5-3",
+      "source": "高频电子线路客观题.docx",
+      "stem": "（请看下图作答）",
+      "options": [
+        "调制，DSB",
+        "载波，DSB",
+        "调制，AM",
+        "载波，AM"
+      ],
+      "answer": "D",
+      "images": [
+        "assets/quiz_imgs/image25.png"
+      ]
+    },
+    {
+      "id": "q_257",
+      "type": "mcq",
+      "chapter": "ch5",
+      "section": "5-4",
+      "source": "高频电子线路客观题.docx",
+      "stem": "（请看下图作答）",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "answer": "B",
+      "images": [
+        "assets/quiz_imgs/image26.png",
+        "assets/quiz_imgs/image27.png"
+      ]
+    },
+    {
+      "id": "q_258",
+      "type": "mcq",
+      "chapter": "ch5",
+      "section": "5-4",
+      "source": "高频电子线路客观题.docx",
+      "stem": "（请看下图作答）",
+      "options": [
+        "同步检波",
+        "调制",
+        "包络检波",
+        "混频"
+      ],
+      "answer": "C",
+      "images": [
+        "assets/quiz_imgs/image28.png",
+        "assets/quiz_imgs/image29.png"
+      ]
+    },
+    {
+      "id": "q_259",
+      "type": "mcq",
+      "chapter": "ch5",
+      "section": "5-4",
+      "source": "高频电子线路客观题.docx",
+      "stem": "双二极管平衡调幅器相比单二极管调幅器主要滤除了（   ）分量。",
+      "options": [
+        "载波",
+        "下边频",
+        "上边频",
+        "调制"
+      ],
+      "answer": "A",
+      "images": []
+    },
+    {
+      "id": "q_260",
+      "type": "mcq",
+      "chapter": "ch5",
+      "section": "5-4",
+      "source": "高频电子线路客观题.docx",
+      "stem": "（请看下图作答）",
+      "options": [
+        "输出直流信号和3KHz的低频信号",
+        "6KHz的低频信号",
+        "输出直流信号和6KHz的低频信号",
+        "3KHz的低频信号"
+      ],
+      "answer": "A",
+      "images": [
+        "assets/quiz_imgs/image30.png"
+      ]
+    },
+    {
+      "id": "q_261",
+      "type": "mcq",
+      "chapter": "ch5",
+      "section": "题库PDF",
+      "source": "通信电子线路题库.pdf",
+      "stem": "将输出信号的频率提高到输入信号频率整数倍的电路称为 。",
+      "options": [
+        "分频器",
+        "倍频器",
+        "调频率",
+        "混频器"
+      ],
+      "answer": "B",
+      "images": []
+    },
+    {
+      "id": "q_262",
+      "type": "mcq",
+      "chapter": "ch5",
+      "section": "题库PDF",
+      "source": "通信电子线路题库.pdf",
+      "stem": "关于采用倍频器的原因,下列说法错误的是( )。",
+      "options": [
+        "倍频器输入与输出频率不同,可降低前后级寄生耦合,有利稳定",
+        "石英晶振频率存在上限,为了获得更高频率需倍频",
+        "采用倍频器后,主振器的频率可以升高,对频率稳定指标有利",
+        "可加大调频信号的频偏或相偏,有利于加深调制度"
+      ],
+      "answer": "C",
+      "images": []
+    },
+    {
+      "id": "q_263",
+      "type": "mcq",
+      "chapter": "ch5",
+      "section": "题库PDF",
+      "source": "通信电子线路题库.pdf",
+      "stem": "二极管双平衡调幅器平衡的结果是 。",
+      "options": [
+        "获得很窄的频谱",
+        "抑制一个边带",
+        "使载波振幅按调制信号规律变化",
+        "抵消载波"
+      ],
+      "answer": "D",
+      "images": []
+    },
+    {
+      "id": "q_264",
+      "type": "mcq",
+      "chapter": "ch5",
+      "section": "题库PDF",
+      "source": "通信电子线路题库.pdf",
+      "stem": "在下列伏安特性器件中，具有理想混频特性的器件是 。 2 3",
+      "options": [
+        "i = au",
+        "i = au",
+        "i = au",
+        "i = a1u +a2u2"
+      ],
+      "answer": "B",
+      "images": []
+    },
+    {
+      "id": "q_265",
+      "type": "mcq",
+      "chapter": "ch5",
+      "section": "题库PDF",
+      "source": "通信电子线路题库.pdf",
+      "stem": "实现频谱线性搬移的核心部件为 。",
+      "options": [
+        "加法器",
+        "求和器",
+        "乘法器",
+        "反相器"
+      ],
+      "answer": "C",
+      "images": []
+    },
+    {
+      "id": "q_266",
+      "type": "mcq",
+      "chapter": "ch5",
+      "section": "题库PDF",
+      "source": "通信电子线路题库.pdf",
+      "stem": "下面 信号频谱不仅在频域上搬移，而且频谱结构也发生变化。",
+      "options": [
+        "SSB",
+        "DSB",
+        "AM",
+        "FM/PM"
+      ],
+      "answer": "D",
+      "images": []
+    },
+    {
+      "id": "q_267",
+      "type": "mcq",
+      "chapter": "ch5",
+      "section": "题库PDF",
+      "source": "通信电子线路题库.pdf",
+      "stem": "若载波 uC(t)=UCcosωCt,调制信号 uΩ(t)= UΩcosΩt，则普通调幅波的表 达式为 。",
+      "options": [
+        "uAM(t)=UCcos(ωCt+masinΩt)",
+        "uAM(t)=UCcos(ωCt+macosΩt)",
+        "uAM(t)=UC(1+macosΩt)cosωCt",
+        "uAM(t)=kUΩUCcosωCtcosΩt"
+      ],
+      "answer": "C",
+      "images": []
+    },
+    {
+      "id": "q_268",
+      "type": "mcq",
+      "chapter": "ch5",
+      "section": "题库PDF",
+      "source": "通信电子线路题库.pdf",
+      "stem": "用双踪示波器观察到下图所示的调幅波，根据所给的数值，它的调幅度 为 。",
+      "options": [
+        "0.2",
+        "0.8",
+        "0.67",
+        "0.1"
+      ],
+      "answer": "C",
+      "images": []
+    },
+    {
+      "id": "q_269",
+      "type": "mcq",
+      "chapter": "ch5",
+      "section": "题库PDF",
+      "source": "通信电子线路题库.pdf",
+      "stem": "下图所示框图能实现何种功能? 其中 us(t)= Uscosωst，uL(t)= ULcosΩt ( )",
+      "options": [
+        "调幅",
+        "包络检波",
+        "同步检波",
+        "鉴频"
+      ],
+      "answer": "A",
+      "images": []
+    },
+    {
+      "id": "q_270",
+      "type": "mcq",
+      "chapter": "ch5",
+      "section": "题库PDF",
+      "source": "通信电子线路题库.pdf",
+      "stem": "us(t)= UscosωctcosΩt， ur(t)= Urcosωct，下图所示框图能实现 的功能是 。",
+      "options": [
+        "振幅调制",
+        "检波",
+        "混频",
+        "鉴频"
+      ],
+      "answer": "B",
+      "images": []
+    },
+    {
+      "id": "q_271",
+      "type": "mcq",
+      "chapter": "ch5",
+      "section": "题库PDF",
+      "source": "通信电子线路题库.pdf",
+      "stem": "下列关于同步检波说法是正确的 。",
+      "options": [
+        "同步检波器要求接收端载波与发端载波频率相同、幅度相同",
+        "同步检波器要求接收端载波与发端载波相位相同、幅度相同",
+        "同步检波器要求接收端载波与发端载波频率相同、相位相同",
+        "同步检波器要求接收端载波与发端载波频率相同、相位相同、幅度相同"
+      ],
+      "answer": "C",
+      "images": []
+    },
+    {
+      "id": "q_272",
+      "type": "mcq",
+      "chapter": "ch5",
+      "section": "题库PDF",
+      "source": "通信电子线路题库.pdf",
+      "stem": "模拟乘法器的应用很广泛，下面不能用模拟乘法器实现的电路是 。",
+      "options": [
+        "振幅调制",
+        "调幅波的解调",
+        "频率调制",
+        "混频"
+      ],
+      "answer": "C",
+      "images": []
+    },
+    {
+      "id": "q_273",
+      "type": "mcq",
+      "chapter": "ch5",
+      "section": "题库PDF",
+      "source": "通信电子线路题库.pdf",
+      "stem": "大信号包络检波器只适用于解调 。",
+      "options": [
+        "VSB 信号",
+        "SSB 信号",
+        "DSB 信号",
+        "AM 信号"
+      ],
+      "answer": "D",
+      "images": []
+    },
+    {
+      "id": "q_274",
+      "type": "mcq",
+      "chapter": "ch5",
+      "section": "题库PDF",
+      "source": "通信电子线路题库.pdf",
+      "stem": "检波并经隔直电容后的信号成份有 。",
+      "options": [
+        "调幅波、低频、直流",
+        "等幅载波和上下边频",
+        "等幅载波、低频、直流",
+        "低频信号"
+      ],
+      "answer": "D",
+      "images": []
+    },
+    {
+      "id": "q_275",
+      "type": "mcq",
+      "chapter": "ch5",
+      "section": "题库PDF",
+      "source": "通信电子线路题库.pdf",
+      "stem": "用双踪示波器观察到下图所示的波形，此波形是哪种类型的调幅 波 。",
+      "options": [
+        "VSB",
+        "SSB",
+        "DSB",
+        "AM"
+      ],
+      "answer": "D",
+      "images": []
+    },
+    {
+      "id": "q_276",
+      "type": "mcq",
+      "chapter": "ch5",
+      "section": "题库PDF",
+      "source": "通信电子线路题库.pdf",
+      "stem": "当调制信号为单频信号时，DSB 信号的频谱为 。",
+      "options": [
+        "上、下两个边频",
+        "载频和无数对边频",
+        "无数对边频",
+        "载频和上、下两个边频"
+      ],
+      "answer": "A",
+      "images": []
+    },
+    {
+      "id": "q_277",
+      "type": "mcq",
+      "chapter": "ch5",
+      "section": "题库PDF",
+      "source": "通信电子线路题库.pdf",
+      "stem": "若 AM 调幅波允许占用的带宽为 8kHz，则调制信号的最高频率不能超 过 。",
+      "options": [
+        "2kHz",
+        "4kHz",
+        "8kHz",
+        "16kHz"
+      ],
+      "answer": "B",
+      "images": []
+    },
+    {
+      "id": "q_278",
+      "type": "mcq",
+      "chapter": "ch5",
+      "section": "题库PDF",
+      "source": "通信电子线路题库.pdf",
+      "stem": "在电视信号发射中，为了压缩图像带宽又用普通的接收机接收，采 用 调制。",
+      "options": [
+        "AM",
+        "DSB",
+        "SSB",
+        "VSB"
+      ],
+      "answer": "D",
+      "images": []
+    },
+    {
+      "id": "q_279",
+      "type": "mcq",
+      "chapter": "ch5",
+      "section": "题库PDF",
+      "source": "通信电子线路题库.pdf",
+      "stem": "在二极管峰值包络检波器中，假设 的滑动端置中央，则下列表达式正确 的是 。",
+      "options": [
+        "直流电阻",
+        "交流电阻",
+        "直流电阻",
+        "交流电阻"
+      ],
+      "answer": "B",
+      "images": []
+    },
+    {
+      "id": "q_280",
+      "type": "mcq",
+      "chapter": "ch5",
+      "section": "题库PDF",
+      "source": "通信电子线路题库.pdf",
+      "stem": "二极管峰值包络检波器中，若其交、直流负载电阻相差越小，则",
+      "options": [
+        "越不容易出现惰性失真",
+        "越容易出现惰性失真",
+        "越容易出现底部切割失真",
+        "越不容易出现底部切割失真"
+      ],
+      "answer": "D",
+      "images": []
+    },
+    {
+      "id": "q_281",
+      "type": "mcq",
+      "chapter": "ch5",
+      "section": "题库PDF",
+      "source": "通信电子线路题库.pdf",
+      "stem": "在二极管峰值包络检波器中，若它的交、直流负载电阻相差越大， 则 。",
+      "options": [
+        "底部切割失真",
+        "惰性失真",
+        "A+B",
+        "不能确定其失真"
+      ],
+      "answer": "A",
+      "images": []
+    },
+    {
+      "id": "q_282",
+      "type": "mcq",
+      "chapter": "ch5",
+      "section": "题库PDF",
+      "source": "通信电子线路题库.pdf",
+      "stem": "混频前后改变的是 。",
+      "options": [
+        "信号载频",
+        "调制规律",
+        "调制信号的频率",
+        "信号载频和调制规律"
+      ],
+      "answer": "A",
+      "images": []
+    },
+    {
+      "id": "q_283",
+      "type": "mcq",
+      "chapter": "ch5",
+      "section": "题库PDF",
+      "source": "通信电子线路题库.pdf",
+      "stem": "实现变频的核心部件是 。",
+      "options": [
+        "线性元器件",
+        "非线性元器件",
+        "功率放大器",
+        "振荡器"
+      ],
+      "answer": "B",
+      "images": []
+    },
+    {
+      "id": "q_284",
+      "type": "mcq",
+      "chapter": "ch5",
+      "section": "题库PDF",
+      "source": "通信电子线路题库.pdf",
+      "stem": "提高混频器前端电路的选择性对抑制 效果不明显。",
+      "options": [
+        "组合频率干扰",
+        "副波道干扰",
+        "互调干扰",
+        "交调干扰"
+      ],
+      "answer": "A",
+      "images": []
+    },
+    {
+      "id": "q_285",
+      "type": "mcq",
+      "chapter": "ch5",
+      "section": "题库PDF",
+      "source": "通信电子线路题库.pdf",
+      "stem": "广播接收机中频为 465kHz，当接收载频 560kHz 信号时，其镜像干扰频率 为 。",
+      "options": [
+        "1025 kHz",
+        "1490 kHz",
+        "1585 kHz",
+        "1955 kHz"
+      ],
+      "answer": "B",
+      "images": []
+    },
+    {
+      "id": "q_286",
+      "type": "mcq",
+      "chapter": "ch5",
+      "section": "题库PDF",
+      "source": "通信电子线路题库.pdf",
+      "stem": "混频时取出中频信号的滤波器应采用 。",
+      "options": [
+        "带阻滤波器",
+        "高通滤波器",
+        "低通滤波器",
+        "带通滤波器"
+      ],
+      "answer": "D",
+      "images": []
+    },
+    {
+      "id": "q_287",
+      "type": "mcq",
+      "chapter": "ch5",
+      "section": "题库PDF",
+      "source": "通信电子线路题库.pdf",
+      "stem": "有关混频，以下说法错误的是 。",
+      "options": [
+        "普通调幅信号经过混频，包络线不变，波形的振荡频率变化",
+        "混频只适用于振幅调制信号，不能应用于调频、调相信号",
+        "无线电接收机通过下混频降低已调波的频率",
+        "混频不改变已调波携带的调制信号的信息"
+      ],
+      "answer": "B",
+      "images": []
+    },
+    {
+      "id": "q_288",
+      "type": "mcq",
+      "chapter": "ch5",
+      "section": "题库PDF",
+      "source": "通信电子线路题库.pdf",
+      "stem": "无线电接收机接收 1130 kHz 的高频已调波，经过下混频，检波前的中频 已调波频率是 465 kHz，本振信号频率为 。",
+      "options": [
+        "965 kHz",
+        "1205 kHz",
+        "745 kHz",
+        "1595 kHz"
+      ],
+      "answer": "D",
+      "images": []
+    },
+    {
+      "id": "q_289",
+      "type": "mcq",
+      "chapter": "ch5",
+      "section": "题库PDF",
+      "source": "通信电子线路题库.pdf",
+      "stem": "以下不属于混频器主要性能指标的是 。",
+      "options": [
+        "混频增益",
+        "3dB 压缩电平",
+        "信噪比、选择性",
+        "功率隔离度"
+      ],
+      "answer": "D",
+      "images": []
+    },
+    {
+      "id": "q_290",
+      "type": "mcq",
+      "chapter": "ch5",
+      "section": "题库PDF",
+      "source": "通信电子线路题库.pdf",
+      "stem": "有关无线电接收机下混频时的干扰，以下说法错误的是 。",
+      "options": [
+        "本振信号和干扰信号相互作用形成的干扰称为寄生通道干扰",
+        "如果没有干扰信号，就不会有任何混频干扰",
+        "已调波和干扰信号相互作用形成的干扰称为交叉调制干扰",
+        "两个干扰信号相互作用形成的干扰称为互调干扰"
+      ],
+      "answer": "B",
+      "images": []
+    },
+    {
+      "id": "q_291",
+      "type": "mcq",
+      "chapter": "ch5",
+      "section": "题库PDF",
+      "source": "通信电子线路题库.pdf",
+      "stem": "接收机下混频的中频频率 fi = 500 kHz，接收频率 fs = 1500 kHz 的已 调波时受到干扰，此时没有其它干扰信号，此类干扰为 。",
+      "options": [
+        "寄生通道干扰",
+        "互调干扰",
+        "组合频率干扰",
+        "交叉调制干扰"
+      ],
+      "answer": "C",
+      "images": []
+    },
+    {
+      "id": "q_292",
+      "type": "mcq",
+      "chapter": "ch5",
+      "section": "题库PDF",
+      "source": "通信电子线路题库.pdf",
+      "stem": "接收机下混频的中频频率 fi = 465 kHz，接收频率 fs = 550 kHz 的已调 波时，也收到了频率 fn = 1480 kHz 的干扰信号，此类干扰为 。",
+      "options": [
+        "镜像干扰",
+        "中频干扰",
+        "组合频率干扰",
+        "交叉调制干扰"
+      ],
+      "answer": "A",
+      "images": []
+    },
+    {
+      "id": "q_293",
+      "type": "mcq",
+      "chapter": "ch5",
+      "section": "题库PDF",
+      "source": "通信电子线路题库.pdf",
+      "stem": "设混频器的 fL > fC，即 fL =fC+fI ，若有干扰信号 fn = fL+fI ，则可能产 生的干扰称为 。",
+      "options": [
+        "互调干扰",
+        "交调干扰",
+        "镜像干扰",
+        "中频干扰"
+      ],
+      "answer": "C",
+      "images": []
+    },
+    {
+      "id": "q_294",
+      "type": "mcq",
+      "chapter": "ch5",
+      "section": "题库PDF",
+      "source": "通信电子线路题库.pdf",
+      "stem": "在混频器的干扰中，组合副波道干扰是由于 造成的。",
+      "options": [
+        "两个或多个干扰信号同时作用",
+        "外来干扰信号与本振信号的组合",
+        "有用信号与本振信号的组合",
+        "有用信号与干扰信号同时作用"
+      ],
+      "answer": "B",
+      "images": []
+    },
+    {
+      "id": "q_295",
+      "type": "mcq",
+      "chapter": "ch5",
+      "section": "第二部分",
+      "source": "高频电子线路学习通题整理.pdf",
+      "stem": "通信电子线路题库（1-41 题） 1. [单选题] 有关普通调幅波的调制度描述正确的是（ ）。",
+      "options": [
+        "调制度越大，表示载波受低频信号控制越明显",
+        "增加载波幅度可以增加调制度",
+        "减小调制信号振幅可以增加调制度",
+        "大于 1"
+      ],
+      "answer": "A",
+      "images": []
+    },
+    {
+      "id": "q_296",
+      "type": "mcq",
+      "chapter": "ch5",
+      "section": "第二部分",
+      "source": "高频电子线路学习通题整理.pdf",
+      "stem": "[单选题] 已知调制信号的频率范围为 300-3400Hz，进行普通调幅后，调幅波的带宽为（ ）Hz。",
+      "options": [
+        "300",
+        "3400",
+        "600",
+        "6800"
+      ],
+      "answer": "D",
+      "images": []
+    },
+    {
+      "id": "q_297",
+      "type": "mcq",
+      "chapter": "ch5",
+      "section": "第二部分",
+      "source": "高频电子线路学习通题整理.pdf",
+      "stem": "[单选题] AM 已调波是（ ）频信号，其包络线是（ ）频信号。",
+      "options": [
+        "高；高",
+        "低；低",
+        "低；低",
+        "低；高"
+      ],
+      "answer": "B",
+      "images": []
+    },
+    {
+      "id": "q_298",
+      "type": "mcq",
+      "chapter": "ch5",
+      "section": "第二部分",
+      "source": "高频电子线路学习通题整理.pdf",
+      "stem": "[单选题] 低频信号频率 1KHz, 载波频率 100KHz，已调波信号频谱只包含 101KHz 和 99KHz。该调制波 是（ ）。",
+      "options": [
+        "AM",
+        "DSB",
+        "SSB",
+        "FM"
+      ],
+      "answer": "B",
+      "images": []
+    },
+    {
+      "id": "q_299",
+      "type": "mcq",
+      "chapter": "ch5",
+      "section": "第二部分",
+      "source": "高频电子线路学习通题整理.pdf",
+      "stem": "[单选题] AM、DSB 和 SSB 三种信号有一个共项：（ ）。",
+      "options": [
+        "调制信号与载波信号的乘积项",
+        "调制信号",
+        "载波信号",
+        "调制信号与载波信号的相加项"
+      ],
+      "answer": "A",
+      "images": []
+    },
+    {
+      "id": "q_300",
+      "type": "mcq",
+      "chapter": "ch5",
+      "section": "第二部分",
+      "source": "高频电子线路学习通题整理.pdf",
+      "stem": "[单选题] 单一极管调幅电路可以实现（ ）。",
+      "options": [
+        "AM",
+        "DSB",
+        "SSB",
+        "FM"
+      ],
+      "answer": "A",
+      "images": []
+    },
+    {
+      "id": "q_301",
+      "type": "mcq",
+      "chapter": "ch5",
+      "section": "第二部分",
+      "source": "高频电子线路学习通题整理.pdf",
+      "stem": "[单选题] 单一极管调幅电路中，二极管工作于受（ ）信号控制的（ ）状态。",
+      "options": [
+        "调制，开关",
+        "调制，反向导通",
+        "载波，开关",
+        "载波，反向导通"
+      ],
+      "answer": "C",
+      "images": []
+    },
+    {
+      "id": "q_302",
+      "type": "mcq",
+      "chapter": "ch5",
+      "section": "第二部分",
+      "source": "高频电子线路学习通题整理.pdf",
+      "stem": "[单选题] 单向开关函数的傅里叶展开式中，不包含（ ）。",
+      "options": [
+        "直流",
+        "一次谐波",
+        "二次谐波",
+        "三次谐波"
+      ],
+      "answer": "C",
+      "images": []
+    },
+    {
+      "id": "q_303",
+      "type": "mcq",
+      "chapter": "ch5",
+      "section": "第二部分",
+      "source": "高频电子线路学习通题整理.pdf",
+      "stem": "[单选题] 二极管调幅器件具有（ ）功能。",
+      "options": [
+        "放大",
+        "振荡",
+        "选频",
+        "相乘"
+      ],
+      "answer": "D",
+      "images": []
+    },
+    {
+      "id": "q_304",
+      "type": "mcq",
+      "chapter": "ch5",
+      "section": "第二部分",
+      "source": "高频电子线路学习通题整理.pdf",
+      "stem": "[单选题] 双二极管平衡调幅器相比单二极管调幅器主要滤除了（ ）分量。",
+      "options": [
+        "上边频",
+        "下边频",
+        "调制",
+        "载波"
+      ],
+      "answer": "D",
+      "images": []
+    },
+    {
+      "id": "q_305",
+      "type": "tf",
+      "chapter": "ch5",
+      "section": "5-1",
+      "source": "高频电子线路客观题.docx",
+      "stem": "低频分量频率越小，相对于载波的位置越近。",
+      "options": [
+        "对",
+        "错"
+      ],
+      "answer": "对",
+      "images": []
+    },
+    {
+      "id": "q_306",
+      "type": "tf",
+      "chapter": "ch5",
+      "section": "5-1",
+      "source": "高频电子线路客观题.docx",
+      "stem": "低频信号频率300-3400Hz，用AM调制，可以分配信道带宽为8KHz。",
+      "options": [
+        "对",
+        "错"
+      ],
+      "answer": "对",
+      "images": []
+    },
+    {
+      "id": "q_307",
+      "type": "tf",
+      "chapter": "ch5",
+      "section": "5-1",
+      "source": "高频电子线路客观题.docx",
+      "stem": "调制解调混频等电路是发送设备的主要组成部分。",
+      "options": [
+        "对",
+        "错"
+      ],
+      "answer": "错",
+      "images": []
+    },
+    {
+      "id": "q_308",
+      "type": "tf",
+      "chapter": "ch5",
+      "section": "5-1",
+      "source": "高频电子线路客观题.docx",
+      "stem": "当音频信号的Ω比较大时，AM已调波的下变频分量可能是低频信号。",
+      "options": [
+        "对",
+        "错"
+      ],
+      "answer": "错",
+      "images": []
+    },
+    {
+      "id": "q_309",
+      "type": "tf",
+      "chapter": "ch5",
+      "section": "5-1",
+      "source": "高频电子线路客观题.docx",
+      "stem": "AM已调波包含三个频谱分量。",
+      "options": [
+        "对",
+        "错"
+      ],
+      "answer": "错",
+      "images": []
+    },
+    {
+      "id": "q_310",
+      "type": "tf",
+      "chapter": "ch5",
+      "section": "5-1",
+      "source": "高频电子线路客观题.docx",
+      "stem": "AM调幅波的包络线和低频信号变化相同。",
+      "options": [
+        "对",
+        "错"
+      ],
+      "answer": "对",
+      "images": []
+    },
+    {
+      "id": "q_311",
+      "type": "tf",
+      "chapter": "ch5",
+      "section": "5-1",
+      "source": "高频电子线路客观题.docx",
+      "stem": "调制解调都是非线性电子线路。",
+      "options": [
+        "对",
+        "错"
+      ],
+      "answer": "对",
+      "images": []
+    },
+    {
+      "id": "q_312",
+      "type": "tf",
+      "chapter": "ch5",
+      "section": "5-1",
+      "source": "高频电子线路客观题.docx",
+      "stem": "调制解调是频谱的线性搬移电路。",
+      "options": [
+        "对",
+        "错"
+      ],
+      "answer": "错",
+      "images": []
+    },
+    {
+      "id": "q_313",
+      "type": "tf",
+      "chapter": "ch5",
+      "section": "5-2",
+      "source": "高频电子线路客观题.docx",
+      "stem": "SSB比DSB的频带利用率高。",
+      "options": [
+        "对",
+        "错"
+      ],
+      "answer": "对",
+      "images": []
+    },
+    {
+      "id": "q_314",
+      "type": "tf",
+      "chapter": "ch5",
+      "section": "5-2",
+      "source": "高频电子线路客观题.docx",
+      "stem": "DSB信号的包络线和低频信号是线性关系，是调幅波。",
+      "options": [
+        "对",
+        "错"
+      ],
+      "answer": "错",
+      "images": []
+    },
+    {
+      "id": "q_315",
+      "type": "tf",
+      "chapter": "ch5",
+      "section": "5-2",
+      "source": "高频电子线路客观题.docx",
+      "stem": "功放具有相乘作用，可以实现AM调制。",
+      "options": [
+        "对",
+        "错"
+      ],
+      "answer": "错",
+      "images": []
+    },
+    {
+      "id": "q_316",
+      "type": "tf",
+      "chapter": "ch5",
+      "section": "5-2",
+      "source": "高频电子线路客观题.docx",
+      "stem": "单边带信号幅度不变，所以不属于调幅波。",
+      "options": [
+        "对",
+        "错"
+      ],
+      "answer": "错",
+      "images": []
+    },
+    {
+      "id": "q_317",
+      "type": "tf",
+      "chapter": "ch5",
+      "section": "5-2",
+      "source": "高频电子线路客观题.docx",
+      "stem": "DSB比AM的频带利用率高。",
+      "options": [
+        "对",
+        "错"
+      ],
+      "answer": "错",
+      "images": []
+    },
+    {
+      "id": "q_318",
+      "type": "tf",
+      "chapter": "ch5",
+      "section": "5-3",
+      "source": "高频电子线路客观题.docx",
+      "stem": "极管调幅电路中，二极管工作于开关状态，是非线性状态。",
+      "options": [
+        "对",
+        "错"
+      ],
+      "answer": "对",
+      "images": []
+    },
+    {
+      "id": "q_319",
+      "type": "tf",
+      "chapter": "ch5",
+      "section": "5-3",
+      "source": "高频电子线路客观题.docx",
+      "stem": "单边带调幅波是由双边带滤掉一个边带后获得，滤波后会丢失一部分调制信号信息。",
+      "options": [
+        "对",
+        "错"
+      ],
+      "answer": "错",
+      "images": []
+    },
+    {
+      "id": "q_320",
+      "type": "tf",
+      "chapter": "ch5",
+      "section": "5-3",
+      "source": "高频电子线路客观题.docx",
+      "stem": "乘法器调幅电路，只能产生DSB信号",
+      "options": [
+        "对",
+        "错"
+      ],
+      "answer": "错",
+      "images": []
+    },
+    {
+      "id": "q_321",
+      "type": "tf",
+      "chapter": "ch5",
+      "section": "5-4",
+      "source": "高频电子线路客观题.docx",
+      "stem": "工作于开关状态的二极管，可以实现调制、解调和混频电路。",
+      "options": [
+        "对",
+        "错"
+      ],
+      "answer": "对",
+      "images": []
+    },
+    {
+      "id": "q_322",
+      "type": "tf",
+      "chapter": "ch5",
+      "section": "5-4",
+      "source": "高频电子线路客观题.docx",
+      "stem": "包络检波器检波调制度越大时的AM波，越容易产生惰性失真。",
+      "options": [
+        "对",
+        "错"
+      ],
+      "answer": "对",
+      "images": []
+    },
+    {
+      "id": "q_323",
+      "type": "tf",
+      "chapter": "ch5",
+      "section": "题库PDF",
+      "source": "通信电子线路题库.pdf",
+      "stem": "超外差式接收机的优点是变频后的频率为一固定中频。",
+      "options": [
+        "对",
+        "错"
+      ],
+      "answer": "对",
+      "images": []
+    },
+    {
+      "id": "q_324",
+      "type": "tf",
+      "chapter": "ch5",
+      "section": "题库PDF",
+      "source": "通信电子线路题库.pdf",
+      "stem": "二极管平衡电路和二极管环形电路可以产生 DSB 信号。",
+      "options": [
+        "对",
+        "错"
+      ],
+      "answer": "对",
+      "images": []
+    },
+    {
+      "id": "q_325",
+      "type": "tf",
+      "chapter": "ch5",
+      "section": "题库PDF",
+      "source": "通信电子线路题库.pdf",
+      "stem": "单二极管电路只能产生 AM 信号，不能产生 DSB 信号。",
+      "options": [
+        "对",
+        "错"
+      ],
+      "answer": "对",
+      "images": []
+    }
+  ],
+  "short_questions": [
+    {
+      "id": "s_001",
+      "chapter": "ch1",
+      "source": "通信电子线路题库.pdf",
+      "stem": "试画出无线通信系统和发射机和超外差式接收机的组成框图。",
+      "answer": "（原 PDF 答案以图片/框图形式给出，可在「15条考纲」或「纸质原图」中对照）"
+    },
+    {
+      "id": "s_002",
+      "chapter": "ch1",
+      "source": "通信电子线路题库.pdf",
+      "stem": "试画出无线通信系统和发射机和超外差式接收机的组成框图。",
+      "answer": "无线通信系统发射机是虚线上面部分,超外差式接收机是虚线下面部分。"
+    },
+    {
+      "id": "s_003",
+      "chapter": "ch1",
+      "source": "通信电子线路题库.pdf",
+      "stem": "输出匹配网络常用的 LC 网络 、____,LC 匹配网络形式又分别为____、 ____和 Π型三种,其中 L 型分为____、L-II 串联型两种。",
+      "answer": "L 型；T 型；L-I 并联型；"
+    },
+    {
+      "id": "s_004",
+      "chapter": "ch2",
+      "source": "通信电子线路题库.pdf",
+      "stem": "电容分压耦合连接方式可通过改变____的数值来实现阻抗变换。电感分压 耦合连接方式可通过改变____的数值来实现阻抗变换。",
+      "answer": "电容分压；电感分压；"
+    },
+    {
+      "id": "s_005",
+      "chapter": "ch2",
+      "source": "通信电子线路题库.pdf",
+      "stem": "串联谐振回路的谐振频率为 f0 ,外加的信号频率为 f ；当 f >f0 时,回路 显示____性;当 f =f0 时,回路显示____性；",
+      "answer": "感； 纯阻；"
+    },
+    {
+      "id": "s_006",
+      "chapter": "ch2",
+      "source": "通信电子线路题库.pdf",
+      "stem": "并联谐振回路的谐振频率为 f0 ,外加的信号频率为 f ；当 f >f0 时,回路显 示____性；当 f = f0 时,回路显示____性,此时回路的电阻________。",
+      "answer": "容；纯阻；最大；"
+    },
+    {
+      "id": "s_007",
+      "chapter": "ch2",
+      "source": "通信电子线路题库.pdf",
+      "stem": "对于收音机的中频放大器,其中心频率 f0=465 kHz.B0.707=8kHz,回路电容 C=200 PF,试计算回路电感和 QL 值。若电感线圈的 QO=100,问在回路上应并联 多大的电阻才能满足要求？",
+      "answer": "设回路上并联电阻为 RL , 空载时的谐振电阻为 R0 , 并联后的总电阻 为 RL∥R0 , 则根据并联谐振电阻与品质因数的关系得 空载电阻:"
+    },
+    {
+      "id": "s_008",
+      "chapter": "ch2",
+      "source": "通信电子线路题库.pdf",
+      "stem": "LC选频网络的电路形式分别是 、 、 。",
+      "answer": "串联谐振； 并联谐振； 耦合回路 ；"
+    },
+    {
+      "id": "s_009",
+      "chapter": "ch2",
+      "source": "通信电子线路题库.pdf",
+      "stem": "LC 并联谐振回路谐振时谐振电阻=____,当频率高于谐振频率时,谐振阻抗 变____,回路呈现____性。",
+      "answer": "L/Cr； 小； 容；"
+    },
+    {
+      "id": "s_010",
+      "chapter": "ch2",
+      "source": "通信电子线路题库.pdf",
+      "stem": "常用的小信号谐振放大器以____ 作为负载,它具有____ 、____作用。",
+      "answer": "选频回路；放大；滤波；"
+    },
+    {
+      "id": "s_011",
+      "chapter": "ch2",
+      "source": "通信电子线路题库.pdf",
+      "stem": "矩形系数 K0.1 是用来说明小信号选频放大器____ 好坏的性能指标,其值越 接近____ 放大器的选择性越好。单调谐放大器的 K0.1=____ 。",
+      "answer": "选择性；1；9.95；"
+    },
+    {
+      "id": "s_012",
+      "chapter": "ch2",
+      "source": "通信电子线路题库.pdf",
+      "stem": "给定串联谐振回路的谐振频率 f0=1.5MHz，C=100pF，谐振电阻 r = 5Ω， 试求 Q 和 L。若信号源电压振幅 US=1mV，求谐振回路的电流 I0 及回路上电感电 压振幅 ULm 和电容电压振幅 UCm。",
+      "answer": "（原 PDF 答案以图片/框图形式给出，可在「15条考纲」或「纸质原图」中对照）"
+    },
+    {
+      "id": "s_013",
+      "chapter": "ch2",
+      "source": "通信电子线路题库.pdf",
+      "stem": "单调谐放大器中,常采用抽头并联谐振做负载,其目的是完成____、____。",
+      "answer": "阻抗匹配；选频滤波；"
+    },
+    {
+      "id": "s_014",
+      "chapter": "ch2",
+      "source": "通信电子线路题库.pdf",
+      "stem": "高频谐振放大器中,造成工作不稳定的王要因素是什么?它有哪些不良影 响?为使放大器稳定工作,可以采取哪些措施?",
+      "answer": "集电结电容是主要引起不稳定的因素,它的反馈可能会是放大器自激振 荡;环境温度的改变会使晶体管参数发生变化,如 Coe、Cie、gie、goe、yfe、 引起频率和增益的不稳定。负载阻抗过大,增益过高也容易引起自激振荡。 一般采取提高稳定性的措施为: (1)选择 Cb’c 小的晶体管,采用外电路补偿的办法如采用中和法或失配法 (2)减少与外电路的耦合,即适当减小抽头系数、LC 回路并上负载电阻 (3)选用温度特性比较好的晶体管,或通过电路和其他措施,达到温度的自动补 偿。"
+    },
+    {
+      "id": "s_015",
+      "chapter": "ch3",
+      "source": "通信电子线路题库.pdf",
+      "stem": "什么叫做高频功率放大器?它的功用是什么?应对它提出哪些主要要求?为 什么高频 功放一般在 B 类、C 类状态下工作?为什么通常采用谐振回路作负载?",
+      "answer": "高频功率放大器是一种能将直流电源的能量转换为高频信号能量的放大 电路,其 主要功能是放大放大高频信号功率,具有比较高的输出功率和效率。对 它的基本要求是有选频作用、输出功率大、自身损耗小、效率高、所以为了提 高效率,一般选择在 B 或 C 类下工作,但此时的集电极电流是一个余弦脉冲,因此 必须用谐振电路做负载,才能得到所需频率的正弦高频信号。"
+    },
+    {
+      "id": "s_016",
+      "chapter": "ch3",
+      "source": "通信电子线路题库.pdf",
+      "stem": "谐振功率放大器输入激励为余弦波,放大器工作在临界状态时,集电极电流 为( ) A、 余弦波 B、 尖顶余弦脉冲波 C、 有凹陷余弦脉冲波",
+      "answer": "B"
+    },
+    {
+      "id": "s_017",
+      "chapter": "ch3",
+      "source": "通信电子线路题库.pdf",
+      "stem": "高频功放的欠压、临界、过压状态是如何区分的?各有什么特点?当 EC、 Eb、Ub、RL 四个外界因素只变化其中的一个时,高频功放的工作状态如何变化?",
+      "answer": "当晶体管工作在线性区时的工作状态叫欠压状态,此时集电极电流随激励而改 变,电压利用率相对较低。如果激励不变,则集电极电流基本不变,通过改变负载 电阻可以改变输出电压的大,输出功率随之改变;该状态输出功率和效率都比较 低。 当晶体管工作在饱和区时的工作状态叫过压状态,此时集电极电流脉冲出现平顶 凹陷,输出电压基本不发生变化,电压利用率较高。 过压和欠压状态分界点,及晶体管临界饱和时,叫临界状态。此时的输出功率和 效率都比较高。 当单独改变 RL 时,随着 RL 的增大,工作状态的变化是从欠压逐步变化到过压状 态。 当单独改变 Ec 时,随着 Ec 的增大,工作状态的变化是从过压逐步变化到欠压状 态。 当单独改变 Eb 时,随着 Eb 的负向增大,工作状态的变化是从过压逐步变化到欠压 状态。 当单独改变 Ub 时,随着 Ub 的增大,工作状态的变化是从欠压逐步变化到过压状。"
+    },
+    {
+      "id": "s_018",
+      "chapter": "ch3",
+      "source": "通信电子线路题库.pdf",
+      "stem": "已知高频功放工作在过压状态,现欲将它调整到临界状态,可以改变哪些外 界因素来实现,变化方向如何?在此过程中集电极输出功率如何变化?",
+      "answer": "减小激励 U b,集电极电流 I c1 和电压振幅 U c 基本不变,输出功率和效率 基本不变。 增大基极的负向偏置电压,集电极电流 I c1 和电压振幅 U c 基本不变,输出功率和 效率基本不变。 减小负载电阻 RL,集电极电流 Ic1 增大,I C0 也增大,但电压振幅 U c 减小不大,因 此输出功率上升。 增大集电极电源电压,Ic1、I c0 和 U c 增大,输出功率也随之增大,效率基本不 变。"
+    },
+    {
+      "id": "s_019",
+      "chapter": "ch3",
+      "source": "通信电子线路题库.pdf",
+      "stem": "高频功率放大器中提高集电极效率的主要意义是什么?",
+      "answer": "主要意义在于提高了电源的利用率,将直流功率的更多的转换为高频信 号功率,减小晶体管的功率损耗,可降低对晶体管的最大允许功耗 PCM 的要求,提 高安全可靠性。"
+    },
+    {
+      "id": "s_020",
+      "chapter": "ch3",
+      "source": "通信电子线路题库.pdf",
+      "stem": "高频功放的集电极直流馈电电路有____和 ____两种。",
+      "answer": "串联馈电；并联馈电；"
+    },
+    {
+      "id": "s_021",
+      "chapter": "ch3",
+      "source": "通信电子线路题库.pdf",
+      "stem": "高频功放的基极馈电的偏压供给方法有____、____和 ____三种。",
+      "answer": "固定偏压； 自给偏压； 零偏压；"
+    },
+    {
+      "id": "s_022",
+      "chapter": "ch3",
+      "source": "通信电子线路题库.pdf",
+      "stem": "某高频功率放大器工作在临界状态,已知其工作频率 f=520MHz,电源电压 Ec=25v, 集电极电压利用系数ξ=0.8,输入激励信号电压的幅度 Ubm =6v,回路谐振阻抗 Re=50Ω,放大器的效率ηc=75%。 求:Ucm、Ic1m、输出功率 Po、集电极直流能源 Pd 及集电极功耗 Pc",
+      "answer": "（原 PDF 答案以图片/框图形式给出，可在「15条考纲」或「纸质原图」中对照）"
+    },
+    {
+      "id": "s_023",
+      "chapter": "ch3",
+      "source": "通信电子线路题库.pdf",
+      "stem": "功率放大电路根据以下哪种说法可分为甲类、甲乙类、乙类、丙类等 ( ) A、 电路特点 B、 功率放大倍数 C、 电流大小 D、 功放管静态工作点选择",
+      "answer": "D 98 谐振功率放大器中，当导通角 θ 越小，效率越高，因此，在谐振功放中 θ 越 小越好。 答案： 错误"
+    },
+    {
+      "id": "s_024",
+      "chapter": "ch4",
+      "source": "通信电子线路题库.pdf",
+      "stem": "石英晶体谐振器在串联谐振频率与并联谐振频率之间显示____特性,在小 于串联谐振频率显示____特性。",
+      "answer": "感性；容性；"
+    },
+    {
+      "id": "s_025",
+      "chapter": "ch4",
+      "source": "通信电子线路题库.pdf",
+      "stem": "改进型电容三点式振荡器的主要优点是 。 A、 容易起振 B、 振幅稳定 C、 频率稳定度较高 D、 减小谐波分量",
+      "answer": "C 114 判断下图是哪一类振荡器 。 A、 考毕兹电路 B、 哈特莱电路 C、 西勒电路 D、 克拉泼电路 答案： C"
+    },
+    {
+      "id": "s_026",
+      "chapter": "ch4",
+      "source": "通信电子线路题库.pdf",
+      "stem": "电容三点式振荡器输出谐波成分比电感三点式振荡器大。",
+      "answer": "错误 119 正弦波振荡器中如果没有选频网络，就不能引起自激振荡。 答案：对 。"
+    },
+    {
+      "id": "s_027",
+      "chapter": "ch4",
+      "source": "通信电子线路题库.pdf",
+      "stem": "在如图所示的振荡电路中，C1=C2=500pF，C=50pF，L=1mH，问: (1)该电路属于何种类型的振荡电路? (2)画出交流通路并说出 Rb1、 Rb2 、Re、 Rc、 Cb、Ce、Cc 的作用； (3)计算反馈系数、计估算荡频率 f0 ; (4)若 C1=C2=600pF，此时振荡频率 f0 又为多少?从两次计算的频率中能得出什么 结论?",
+      "answer": "(1)该电路属于串联改进型电容三点式振荡器，即克拉波振荡器 (2)Rb1、 Rb2 、Re、 Rc 提供直流偏压，Cb、Cc 交流耦合电容 Ce 旁路电容 (3)回路总电容： 反馈系数 F=C1/C2 回路的振荡频率： (4)C1、C2 改变后回路的总电容 可见,当 C 远小于 C1 及 C2 时,振荡频率主要由小电容 C 决定"
+    },
+    {
+      "id": "s_028",
+      "chapter": "ch4",
+      "source": "通信电子线路题库.pdf",
+      "stem": "正弦波振荡器中正反馈网络的作用是（ ）。 A、 保证产生自激振荡的相位条件 B、 提高放大器的放大倍数，使输出信号足够大 C、 产生单一频率的正弦波",
+      "answer": "A"
+    },
+    {
+      "id": "s_029",
+      "chapter": "ch5",
+      "source": "通信电子线路题库.pdf",
+      "stem": "从两方面分析:不采取高频调制会出现什么问题?高频载波有何特点?并简述 调制中的三信号",
+      "answer": "(1)要传输的信息基本属于低频范围,根据信号的波长与波速关系知,频 率越底,波长越长,若将此信号辐射出去,需要的天线尺寸太大,辐射效率低,不易 实现;将低频信号调制到高频上去,辐射需要的天线尺寸小,容易实现。 (2)若不调制传输多个频率,在空间混合在一起,相互干扰,在接收端区分不开;若 将不通信息调制到不同的频率就能实现多路复用,提高频带利用率;频率越高,频 率越高,传播方式以天波为主,天波传输的距离越远。 调制中常用的三信号：调制信号、载波信号、已调信号"
+    },
+    {
+      "id": "s_030",
+      "chapter": "ch5",
+      "source": "通信电子线路题库.pdf",
+      "stem": "(1)利用功放进行振幅调制时，当调制的音频信号加在基极或集电极时、 应如何选择功放的工作状态？ (2)利用功放放大振幅调制信号时，应如何选择功放的工作状态？。 (3)利用功放放大等幅度的信号时，应如何选择功放的工作状态？",
+      "answer": "(1)利用功放进行振幅调制时，当调制的音频信号加在基极或集电极 时、功放应选在过压状态。 (2)利用功放放大振幅调制信号时，功放应选在欠压状态，并为乙类工 作。 (3)利用功放放大等幅度的信号时，功放应选在过压状态，此时有较大的输 出功率和效率。 也可以选择在过压状态，此时输出电压幅度比较稳定。"
+    },
+    {
+      "id": "s_031",
+      "chapter": "ch5",
+      "source": "通信电子线路题库.pdf",
+      "stem": "利用高频功率放大器的集电极调制特性完成功放和振幅调制，功率放大 器的工作状态应选 。 A、 欠压 B、 临界 C、 过压",
+      "answer": "C"
+    },
+    {
+      "id": "s_032",
+      "chapter": "ch5",
+      "source": "通信电子线路题库.pdf",
+      "stem": "调幅波的信息包含在它的 。 A、 频率变化之中 B、 幅度变化之中 C、 相位变化之中",
+      "answer": "B"
+    },
+    {
+      "id": "s_033",
+      "chapter": "ch5",
+      "source": "通信电子线路题库.pdf",
+      "stem": "关于调制的描述正确的时 。 A、 用载波信号去控制调制信号的某一个参数，使该参数按特定的规律发生变 化。 B、 用调制信号去控制载波信号的某一个参数，使该参数按特定的规律发生变 化。 C、 用调制信号去控制载波信号的某一个参数，使该参数随调制信号的规律发 生变化。",
+      "answer": "C"
+    },
+    {
+      "id": "s_034",
+      "chapter": "ch5",
+      "source": "通信电子线路题库.pdf",
+      "stem": "通常将携带有信息的电信号称为____，未调制的高频振荡信号称为 ____， 通过调制后的高频振荡信号称为____。",
+      "answer": "调制信号；载波信号；已调信号；"
+    },
+    {
+      "id": "s_035",
+      "chapter": "ch5",
+      "source": "通信电子线路题库.pdf",
+      "stem": "抑制调制信号的频率为Ω , 载波信号的频率为ωc , 则 AM 信号的带宽为 ____，SSB 信号的带宽____。",
+      "answer": "2Ω；Ω；"
+    },
+    {
+      "id": "s_036",
+      "chapter": "ch5",
+      "source": "通信电子线路题库.pdf",
+      "stem": "对角线失真和底部切割失真是下列哪种检波器特有的失真 。 A、 小信号平方律检波器 B、 大信号包络检波器 C、 同步检波器",
+      "answer": "B"
+    },
+    {
+      "id": "s_037",
+      "chapter": "ch5",
+      "source": "通信电子线路题库.pdf",
+      "stem": "在大信号包络检波器中，若电路参数选择不当会产生两种失真，一种是 ____，另一种是____;两种失真分别产生的原因是____和____。",
+      "answer": "惰性失真；负峰切割失真；RC 选的太大，放电慢，跟不上包络的变 化；检波器交、直流负载电阻不等造成的；"
+    },
+    {
+      "id": "s_038",
+      "chapter": "ch5",
+      "source": "通信电子线路题库.pdf",
+      "stem": "振幅调制与解调、混频、频率调制与解调等电路是通信系统的基本组成 电路。它们的共同特点是将输入信号进行____，以获得具有所需____的输出信 号，因此，这些电路都属于____搬移电路。",
+      "answer": "频率变换；新频率分量；频谱；"
+    },
+    {
+      "id": "s_039",
+      "chapter": "ch5",
+      "source": "通信电子线路题库.pdf",
+      "stem": "在二极管峰值包络检波器中，b 点处的波形是 。 A、 B、 C、 D、",
+      "answer": "D"
+    },
+    {
+      "id": "s_040",
+      "chapter": "ch5",
+      "source": "通信电子线路题库.pdf",
+      "stem": "正常工作的二极管峰值包络检波器，若调制信号频率 F 增大，则易产 生 。 A、 底部切割失真 B、 惰性失真 D、 不能确定其失真",
+      "answer": "B C、 A+B 均出现"
+    },
+    {
+      "id": "s_041",
+      "chapter": "ch5",
+      "source": "通信电子线路题库.pdf",
+      "stem": "常用的线性频谱搬移电路有振幅调制、解调、混频等。",
+      "answer": "正确 答案： C"
+    },
+    {
+      "id": "s_042",
+      "chapter": "ch5",
+      "source": "通信电子线路题库.pdf",
+      "stem": "已知 A 点电压为 A、 B、 ，则 B 点电压为（ C、 D、 ) . 正确",
+      "answer": "D 分析计算： 第 2 章 串并联谐振回路频率、带宽、谐振电阻等参数 第 3 章 功放的输入功率、输出功率、供给功率、转换效率、集电极电压利用系 数、波形系数 第 4 章 振荡器的类型判定、交流等效电路、图中器件的作用、反馈系数、震荡 频率 第 5 章 振幅调制类型判定、带宽、载波功率、变频功率、总功率、频谱图 二级管电路产生电驴频谱成分的分析，能不能产生 AM、DSB，若能对加载的信 号要求（单二极管、平衡二极管、环型二极管） AM 高电平调制电路完成调制对功放工作状态的要求、馈电形式的判定、若功放 的工作状态不对如何调节，输出谐振回路的频率要求。"
+    }
+  ],
+  "galleries": {
+    "short_answers": [
+      "assets/short_answers/short_01.png",
+      "assets/short_answers/short_02.png",
+      "assets/short_answers/short_03.png",
+      "assets/short_answers/short_04.png",
+      "assets/short_answers/short_05.png",
+      "assets/short_answers/short_06.png",
+      "assets/short_answers/short_07.png",
+      "assets/short_answers/short_08.png",
+      "assets/short_answers/short_09.png",
+      "assets/short_answers/short_10.png",
+      "assets/short_answers/short_11.png",
+      "assets/short_answers/short_12.png"
+    ],
+    "hf_doc_imgs": [
+      "assets/hf_doc_imgs/hf_page_01.png",
+      "assets/hf_doc_imgs/hf_page_02.png",
+      "assets/hf_doc_imgs/hf_page_03.png",
+      "assets/hf_doc_imgs/hf_page_04.png",
+      "assets/hf_doc_imgs/hf_page_05.png",
+      "assets/hf_doc_imgs/hf_page_06.png",
+      "assets/hf_doc_imgs/hf_page_07.png",
+      "assets/hf_doc_imgs/hf_page_08.png",
+      "assets/hf_doc_imgs/hf_page_09.png",
+      "assets/hf_doc_imgs/hf_page_10.png",
+      "assets/hf_doc_imgs/hf_page_11.png",
+      "assets/hf_doc_imgs/hf_page_12.png",
+      "assets/hf_doc_imgs/hf_page_13.png",
+      "assets/hf_doc_imgs/hf_page_14.png",
+      "assets/hf_doc_imgs/hf_page_15.png",
+      "assets/hf_doc_imgs/hf_page_16.png",
+      "assets/hf_doc_imgs/hf_page_17.png",
+      "assets/hf_doc_imgs/hf_page_18.png",
+      "assets/hf_doc_imgs/hf_page_19.png",
+      "assets/hf_doc_imgs/hf_page_20.png",
+      "assets/hf_doc_imgs/hf_page_21.png",
+      "assets/hf_doc_imgs/hf_page_22.png",
+      "assets/hf_doc_imgs/hf_page_23.png",
+      "assets/hf_doc_imgs/hf_page_24.png",
+      "assets/hf_doc_imgs/hf_page_25.png",
+      "assets/hf_doc_imgs/hf_page_26.png",
+      "assets/hf_doc_imgs/hf_page_27.png",
+      "assets/hf_doc_imgs/hf_page_28.png",
+      "assets/hf_doc_imgs/hf_page_29.png",
+      "assets/hf_doc_imgs/hf_page_30.png",
+      "assets/hf_doc_imgs/hf_page_31.png",
+      "assets/hf_doc_imgs/hf_page_32.png",
+      "assets/hf_doc_imgs/hf_page_33.png",
+      "assets/hf_doc_imgs/hf_page_34.png",
+      "assets/hf_doc_imgs/hf_page_35.png",
+      "assets/hf_doc_imgs/hf_page_36.png",
+      "assets/hf_doc_imgs/hf_page_37.png",
+      "assets/hf_doc_imgs/hf_page_38.png",
+      "assets/hf_doc_imgs/hf_page_39.png",
+      "assets/hf_doc_imgs/hf_page_40.png",
+      "assets/hf_doc_imgs/hf_page_41.png",
+      "assets/hf_doc_imgs/hf_page_42.png",
+      "assets/hf_doc_imgs/hf_page_43.png",
+      "assets/hf_doc_imgs/hf_page_44.png",
+      "assets/hf_doc_imgs/hf_page_45.png",
+      "assets/hf_doc_imgs/hf_page_46.png",
+      "assets/hf_doc_imgs/hf_page_47.png",
+      "assets/hf_doc_imgs/hf_page_48.png",
+      "assets/hf_doc_imgs/hf_page_49.png",
+      "assets/hf_doc_imgs/hf_page_50.png",
+      "assets/hf_doc_imgs/hf_page_51.png",
+      "assets/hf_doc_imgs/hf_page_52.png",
+      "assets/hf_doc_imgs/hf_page_53.png",
+      "assets/hf_doc_imgs/hf_page_54.png",
+      "assets/hf_doc_imgs/hf_page_55.png",
+      "assets/hf_doc_imgs/hf_page_56.png",
+      "assets/hf_doc_imgs/hf_page_57.png",
+      "assets/hf_doc_imgs/hf_page_58.png",
+      "assets/hf_doc_imgs/hf_page_59.png",
+      "assets/hf_doc_imgs/hf_page_60.png",
+      "assets/hf_doc_imgs/hf_page_61.png",
+      "assets/hf_doc_imgs/hf_page_62.png",
+      "assets/hf_doc_imgs/hf_page_63.png",
+      "assets/hf_doc_imgs/hf_page_64.png"
+    ],
+    "update_pages": [
+      "assets/extra_pages/update-1.png",
+      "assets/extra_pages/update-2.png",
+      "assets/extra_pages/update-3.png",
+      "assets/extra_pages/update-4.png"
+    ],
+    "pptqb_pages": [
+      "assets/extra_pages/pptqb-1.png",
+      "assets/extra_pages/pptqb-2.png",
+      "assets/extra_pages/pptqb-3.png",
+      "assets/extra_pages/pptqb-4.png"
+    ]
+  }
+}

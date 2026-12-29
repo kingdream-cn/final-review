@@ -1,0 +1,1411 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <title>期末五科复习总站</title>
+  <meta name="description" content="通信原理、高频电子线路、计算机网络、习概、毛概五科复习总入口与进度汇总">
+  <meta name="theme-color" content="#2563eb" id="meta-theme-color">
+  <link rel="icon" type="image/svg+xml" href="./icon.svg">
+  <link rel="apple-touch-icon" href="./icon.svg">
+  <link rel="manifest" href="./manifest.json">
+  <style>
+    :root {
+      --bg: #f4f6fa;
+      --bg-grad-a: #e0edff;
+      --bg-grad-b: #e6f7f2;
+      --surface: #ffffff;
+      --surface-soft: #f8fafc;
+      --text: #0f172a;
+      --muted: #5b6b80;
+      --line: #e2e8f0;
+      --line-strong: #cbd5e1;
+      --primary: #2563eb;
+      --primary-hover: #1d4ed8;
+      --primary-soft: #eff6ff;
+      --danger: #dc2626;
+      --danger-soft: #fef2f2;
+      --warn: #d97706;
+      --warn-soft: #fffbeb;
+      --ok: #059669;
+      --ok-soft: #ecfdf5;
+      --shadow: 0 10px 28px rgba(15, 23, 42, 0.06);
+      --shadow-hover: 0 16px 36px rgba(15, 23, 42, 0.11);
+      --radius: 18px;
+    }
+
+    html[data-theme="eyecare"] {
+      --bg: #eef2e6;
+      --bg-grad-a: #e4ecd7;
+      --bg-grad-b: #efe9d8;
+      --surface: #f7f9f2;
+      --surface-soft: #edf1e4;
+      --text: #223026;
+      --muted: #536657;
+      --line: #d4dec7;
+      --line-strong: #bdcaa9;
+      --primary: #2f6f4e;
+      --primary-hover: #24573d;
+      --primary-soft: #e0ede4;
+      --danger: #b43c3c;
+      --danger-soft: #f6e6e4;
+      --warn: #a66914;
+      --warn-soft: #f5ecd8;
+      --ok: #2f7a4d;
+      --ok-soft: #e1efe5;
+      --shadow: 0 10px 26px rgba(34, 48, 38, 0.07);
+      --shadow-hover: 0 16px 34px rgba(34, 48, 38, 0.12);
+    }
+
+    html[data-theme="dark"] {
+      --bg: #0b1120;
+      --bg-grad-a: rgba(37, 99, 235, 0.18);
+      --bg-grad-b: rgba(13, 148, 136, 0.14);
+      --surface: #131c31;
+      --surface-soft: #1a2640;
+      --text: #f1f5f9;
+      --muted: #94a3b8;
+      --line: #24324d;
+      --line-strong: #334569;
+      --primary: #60a5fa;
+      --primary-hover: #3b82f6;
+      --primary-soft: rgba(59, 130, 246, 0.16);
+      --danger: #f87171;
+      --danger-soft: rgba(248, 113, 113, 0.15);
+      --warn: #fbbf24;
+      --warn-soft: rgba(251, 191, 36, 0.14);
+      --ok: #34d399;
+      --ok-soft: rgba(52, 211, 153, 0.14);
+      --shadow: 0 12px 30px rgba(0, 0, 0, 0.36);
+      --shadow-hover: 0 18px 40px rgba(0, 0, 0, 0.48);
+    }
+
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      min-height: 100vh;
+      background-color: var(--bg);
+      background-image:
+        radial-gradient(640px 320px at 8% 0%, var(--bg-grad-a), transparent 70%),
+        radial-gradient(600px 320px at 94% 4%, var(--bg-grad-b), transparent 70%);
+      color: var(--text);
+      font-family: system-ui, -apple-system, "Segoe UI", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+      -webkit-font-smoothing: antialiased;
+      line-height: 1.5;
+    }
+
+    .wrap {
+      max-width: 1080px;
+      margin: 0 auto;
+      padding: 20px 16px 48px;
+    }
+
+    /* Top Header */
+    .topbar {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 14px;
+      margin-bottom: 18px;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      min-width: 0;
+    }
+
+    .brand img {
+      width: 44px;
+      height: 44px;
+      border-radius: 12px;
+      box-shadow: 0 6px 16px rgba(37, 99, 235, 0.22);
+      flex-shrink: 0;
+    }
+
+    .brand h1 {
+      margin: 0;
+      font-size: 22px;
+      font-weight: 800;
+      letter-spacing: -0.02em;
+      line-height: 1.2;
+    }
+
+    .brand .sub {
+      margin: 2px 0 0;
+      color: var(--muted);
+      font-size: 13px;
+    }
+
+    .top-actions {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .theme-group {
+      display: inline-flex;
+      padding: 3px;
+      background: var(--surface);
+      border: 1px solid var(--line);
+      border-radius: 12px;
+      box-shadow: 0 2px 8px rgba(15, 23, 42, 0.04);
+    }
+
+    .theme-btn {
+      appearance: none;
+      border: 0;
+      background: transparent;
+      color: var(--muted);
+      font-size: 12.5px;
+      font-weight: 600;
+      padding: 6px 10px;
+      border-radius: 9px;
+      cursor: pointer;
+      transition: background 0.15s ease, color 0.15s ease;
+    }
+
+    .theme-btn[aria-pressed="true"] {
+      background: var(--primary-soft);
+      color: var(--primary);
+    }
+
+    .icon-btn {
+      appearance: none;
+      border: 1px solid var(--line);
+      background: var(--surface);
+      color: var(--text);
+      font-size: 12.5px;
+      font-weight: 600;
+      padding: 7px 12px;
+      border-radius: 11px;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      transition: border-color 0.15s ease, background 0.15s ease, transform 0.15s ease;
+    }
+
+    .icon-btn:hover {
+      border-color: var(--line-strong);
+      background: var(--surface-soft);
+      transform: translateY(-1px);
+    }
+
+    /* Overview KPI Strip */
+    .overview {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 12px;
+      margin-bottom: 16px;
+    }
+
+    .kpi {
+      background: var(--surface);
+      border: 1px solid var(--line);
+      border-radius: 15px;
+      padding: 13px 15px;
+      box-shadow: var(--shadow);
+    }
+
+    .kpi-label {
+      font-size: 12px;
+      color: var(--muted);
+      font-weight: 600;
+      margin-bottom: 4px;
+    }
+
+    .kpi-val {
+      font-size: 22px;
+      font-weight: 800;
+      letter-spacing: -0.02em;
+      line-height: 1.2;
+    }
+
+    .kpi-val small {
+      font-size: 12.5px;
+      font-weight: 600;
+      color: var(--muted);
+      margin-left: 3px;
+    }
+
+    .kpi-val.danger { color: var(--danger); }
+    .kpi-val.ok { color: var(--ok); }
+    .kpi-val.warn { color: var(--warn); }
+
+    /* Continue Banner */
+    .resume-banner {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      background: linear-gradient(120deg, var(--primary), #0284c7 65%, #0d9488);
+      color: #fff;
+      padding: 14px 18px;
+      border-radius: 16px;
+      margin-bottom: 18px;
+      box-shadow: 0 12px 26px rgba(37, 99, 235, 0.22);
+      text-decoration: none;
+      transition: transform 0.16s ease, box-shadow 0.16s ease;
+    }
+
+    .resume-banner:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 16px 32px rgba(37, 99, 235, 0.28);
+    }
+
+    .resume-banner[hidden] { display: none; }
+
+    .resume-meta {
+      display: flex;
+      flex-direction: column;
+      gap: 2px;
+    }
+
+    .resume-eyebrow {
+      font-size: 11.5px;
+      font-weight: 700;
+      opacity: 0.88;
+      letter-spacing: 0.04em;
+    }
+
+    .resume-title {
+      font-size: 16px;
+      font-weight: 800;
+    }
+
+    .resume-cta {
+      padding: 7px 14px;
+      border-radius: 999px;
+      background: rgba(255, 255, 255, 0.2);
+      border: 1px solid rgba(255, 255, 255, 0.28);
+      font-size: 13px;
+      font-weight: 700;
+      white-space: nowrap;
+    }
+
+    /* Course Grid */
+    .section-head {
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: 10px;
+      margin: 6px 2px 12px;
+    }
+
+    .section-head h2 {
+      margin: 0;
+      font-size: 15px;
+      font-weight: 800;
+      color: var(--text);
+    }
+
+    .section-head span {
+      font-size: 12px;
+      color: var(--muted);
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 14px;
+    }
+
+    .card {
+      position: relative;
+      display: flex;
+      flex-direction: column;
+      background: var(--surface);
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+      padding: 18px;
+      box-shadow: var(--shadow);
+      transition: transform 0.16s ease, box-shadow 0.16s ease, border-color 0.16s ease;
+      overflow: hidden;
+    }
+
+    .card::before {
+      content: "";
+      position: absolute;
+      inset: 0 0 auto 0;
+      height: 4px;
+      background: var(--card-accent, var(--primary));
+    }
+
+    .card:hover {
+      transform: translateY(-2px);
+      box-shadow: var(--shadow-hover);
+      border-color: var(--line-strong);
+    }
+
+    .card.is-pending {
+      opacity: 0.92;
+    }
+
+    .card-top {
+      display: flex;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: 10px;
+      margin-bottom: 10px;
+    }
+
+    .course-id {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      min-width: 0;
+    }
+
+    .course-icon {
+      width: 38px;
+      height: 38px;
+      border-radius: 11px;
+      display: grid;
+      place-items: center;
+      font-size: 18px;
+      background: var(--card-soft, var(--primary-soft));
+      color: var(--card-accent, var(--primary));
+      flex-shrink: 0;
+      font-weight: 800;
+    }
+
+    .course-title {
+      margin: 0;
+      font-size: 18px;
+      font-weight: 800;
+      letter-spacing: -0.01em;
+      line-height: 1.25;
+    }
+
+    .course-fullname {
+      font-size: 11.5px;
+      color: var(--muted);
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+      max-width: 190px;
+    }
+
+    .badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+      padding: 3px 9px;
+      border-radius: 999px;
+      font-size: 11.5px;
+      font-weight: 700;
+      white-space: nowrap;
+      flex-shrink: 0;
+    }
+
+    .badge.ready { background: var(--ok-soft); color: var(--ok); }
+    .badge.pending { background: var(--warn-soft); color: var(--warn); }
+
+    .course-desc {
+      margin: 0 0 14px;
+      color: var(--muted);
+      font-size: 13px;
+      line-height: 1.5;
+      min-height: 39px;
+    }
+
+    /* Progress Block */
+    .progress-box {
+      background: var(--surface-soft);
+      border: 1px solid var(--line);
+      border-radius: 12px;
+      padding: 10px 12px;
+      margin-bottom: 14px;
+    }
+
+    .progress-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      font-size: 12.5px;
+      margin-bottom: 7px;
+    }
+
+    .progress-main { font-weight: 700; color: var(--text); }
+    .progress-sub { color: var(--muted); font-size: 12px; }
+    .progress-sub strong.wrong { color: var(--danger); }
+
+    .bar {
+      height: 7px;
+      border-radius: 999px;
+      background: var(--line);
+      overflow: hidden;
+    }
+
+    .bar > i {
+      display: block;
+      height: 100%;
+      width: 0%;
+      border-radius: 999px;
+      background: var(--card-accent, var(--primary));
+      transition: width 0.35s ease;
+    }
+
+    .progress-extra {
+      margin-top: 6px;
+      font-size: 11.5px;
+      color: var(--muted);
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px 10px;
+    }
+
+    /* Exam Countdown Row */
+    .exam-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      margin-bottom: 14px;
+      font-size: 12px;
+    }
+
+    .exam-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      padding: 4px 9px;
+      border-radius: 999px;
+      background: var(--surface-soft);
+      border: 1px solid var(--line);
+      color: var(--muted);
+      font-weight: 600;
+    }
+
+    .exam-pill.urgent {
+      background: var(--danger-soft);
+      border-color: rgba(220, 38, 38, 0.25);
+      color: var(--danger);
+      font-weight: 700;
+    }
+
+    .exam-pill.soon {
+      background: var(--warn-soft);
+      border-color: rgba(217, 119, 6, 0.25);
+      color: var(--warn);
+      font-weight: 700;
+    }
+
+    .exam-pill.done {
+      background: var(--ok-soft);
+      border-color: rgba(5, 150, 105, 0.2);
+      color: var(--ok);
+    }
+
+    .date-trigger {
+      appearance: none;
+      border: 0;
+      background: transparent;
+      color: var(--primary);
+      font-size: 12px;
+      font-weight: 600;
+      cursor: pointer;
+      padding: 3px 6px;
+      border-radius: 7px;
+    }
+
+    .date-trigger:hover { background: var(--primary-soft); }
+
+    /* Actions */
+    .card-actions {
+      margin-top: auto;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+      width: 100%;
+      padding: 10px 14px;
+      border-radius: 12px;
+      font-size: 13.5px;
+      font-weight: 700;
+      text-decoration: none;
+      border: 1px solid transparent;
+      cursor: pointer;
+      transition: background 0.15s ease, opacity 0.15s ease, transform 0.12s ease, border-color 0.15s ease;
+    }
+
+    .btn:active { transform: scale(0.99); }
+
+    .btn-primary {
+      background: var(--card-accent, var(--primary));
+      color: #fff;
+    }
+
+    .btn-primary:hover { opacity: 0.92; }
+
+    .btn-secondary {
+      background: var(--surface-soft);
+      color: var(--text);
+      border-color: var(--line);
+      font-size: 13px;
+      padding: 8px 12px;
+    }
+
+    .btn-secondary:hover {
+      border-color: var(--line-strong);
+      background: var(--primary-soft);
+      color: var(--primary);
+    }
+
+    .btn-muted {
+      background: var(--warn-soft);
+      color: var(--warn);
+      border-color: rgba(217, 119, 6, 0.25);
+    }
+
+    .btn-muted:hover { opacity: 0.9; }
+
+    /* Backup Footer Card */
+    .footer-panel {
+      margin-top: 22px;
+      background: var(--surface);
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+      padding: 16px 18px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 14px;
+      box-shadow: var(--shadow);
+    }
+
+    .footer-info h3 {
+      margin: 0 0 3px;
+      font-size: 14.5px;
+      font-weight: 800;
+    }
+
+    .footer-info p {
+      margin: 0;
+      font-size: 12.5px;
+      color: var(--muted);
+    }
+
+    .footer-btns {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    .tiny-footer {
+      margin-top: 16px;
+      text-align: center;
+      color: var(--muted);
+      font-size: 12px;
+    }
+
+    /* Date Dialog */
+    dialog {
+      border: 1px solid var(--line);
+      border-radius: 18px;
+      background: var(--surface);
+      color: var(--text);
+      padding: 20px;
+      width: min(360px, calc(100vw - 32px));
+      box-shadow: 0 24px 60px rgba(15, 23, 42, 0.28);
+    }
+
+    dialog::backdrop {
+      background: rgba(15, 23, 42, 0.45);
+      backdrop-filter: blur(2px);
+    }
+
+    dialog h3 {
+      margin: 0 0 6px;
+      font-size: 17px;
+      font-weight: 800;
+    }
+
+    dialog p {
+      margin: 0 0 14px;
+      font-size: 13px;
+      color: var(--muted);
+    }
+
+    dialog input[type="date"] {
+      width: 100%;
+      padding: 10px 12px;
+      border-radius: 10px;
+      border: 1px solid var(--line-strong);
+      background: var(--surface-soft);
+      color: var(--text);
+      font-size: 15px;
+      margin-bottom: 16px;
+    }
+
+    .dialog-actions {
+      display: flex;
+      justify-content: flex-end;
+      gap: 8px;
+    }
+
+    .dialog-actions .btn {
+      width: auto;
+      padding: 8px 14px;
+    }
+
+    /* Toast */
+    .toast {
+      position: fixed;
+      left: 50%;
+      bottom: 24px;
+      transform: translateX(-50%) translateY(16px);
+      background: rgba(15, 23, 42, 0.92);
+      color: #f8fafc;
+      padding: 10px 16px;
+      border-radius: 999px;
+      font-size: 13px;
+      font-weight: 600;
+      box-shadow: 0 12px 28px rgba(0, 0, 0, 0.24);
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity 0.2s ease, transform 0.2s ease;
+      z-index: 9999;
+      max-width: calc(100vw - 32px);
+      text-align: center;
+    }
+
+    .toast.show {
+      opacity: 1;
+      transform: translateX(-50%) translateY(0);
+    }
+
+    /* Responsive */
+    @media (max-width: 920px) {
+      .grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      .overview { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    }
+
+    @media (max-width: 580px) {
+      .wrap { padding: 14px 12px 36px; }
+      .grid { grid-template-columns: 1fr; }
+      .brand h1 { font-size: 19px; }
+      .overview { gap: 9px; }
+      .kpi { padding: 11px 12px; }
+      .kpi-val { font-size: 19px; }
+      .course-desc { min-height: 0; }
+      .footer-panel { padding: 14px; }
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header class="topbar">
+      <div class="brand">
+        <img src="./icon.svg" alt="期末五科复习总站图标">
+        <div>
+          <h1>期末五科复习总站</h1>
+          <p class="sub" id="sync-info">纯静态离线可用 · 同域自动汇总进度</p>
+        </div>
+      </div>
+
+      <div class="top-actions">
+        <div class="theme-group" role="group" aria-label="主题切换">
+          <button type="button" class="theme-btn" data-theme-set="light" aria-pressed="true">明亮</button>
+          <button type="button" class="theme-btn" data-theme-set="eyecare" aria-pressed="false">护眼</button>
+          <button type="button" class="theme-btn" data-theme-set="dark" aria-pressed="false">深色</button>
+        </div>
+        <button type="button" class="icon-btn" id="btn-export-top" title="一键导出五科全部进度">📤 导出进度</button>
+        <button type="button" class="icon-btn" id="btn-import-top" title="从 JSON 备份恢复五科进度">📥 导入进度</button>
+      </div>
+    </header>
+
+    <section class="overview" aria-label="复习总览">
+      <div class="kpi">
+        <div class="kpi-label">已上线科目</div>
+        <div class="kpi-val ok" id="kpi-ready">4<small>/ 5 科</small></div>
+      </div>
+      <div class="kpi">
+        <div class="kpi-label">累计已刷题</div>
+        <div class="kpi-val" id="kpi-done">0<small>题</small></div>
+      </div>
+      <div class="kpi">
+        <div class="kpi-label">待攻克错题</div>
+        <div class="kpi-val danger" id="kpi-wrong">0<small>题</small></div>
+      </div>
+      <div class="kpi">
+        <div class="kpi-label">最近考试</div>
+        <div class="kpi-val warn" id="kpi-next-exam">未设置</div>
+      </div>
+    </section>
+
+    <a href="#" class="resume-banner" id="resume-banner" hidden>
+      <div class="resume-meta">
+        <span class="resume-eyebrow">继续上次复习</span>
+        <span class="resume-title" id="resume-title">—</span>
+      </div>
+      <span class="resume-cta">立刻进入 →</span>
+    </a>
+
+    <div class="section-head">
+      <h2>五科入口</h2>
+      <span>可添加到手机主屏幕 · 点击卡片右上角“设考试日”开启倒计时</span>
+    </div>
+
+    <main class="grid" id="course-grid" aria-live="polite"></main>
+
+    <section class="footer-panel" aria-label="跨设备进度迁移">
+      <div class="footer-info">
+        <h3>跨设备进度迁移（电脑 ⇄ 手机 / 平板）</h3>
+        <p>所有刷题记录存在当前浏览器 localStorage 中，不上传服务器。换设备时一键导出 JSON，在新设备导入即可无缝接续。</p>
+      </div>
+      <div class="footer-btns">
+        <button type="button" class="icon-btn" id="btn-export-bot">📤 导出五科全部进度</button>
+        <button type="button" class="icon-btn" id="btn-import-bot">📥 导入恢复进度</button>
+      </div>
+    </section>
+
+    <p class="tiny-footer">
+      期末五科复习总站 · 仅同步纯静态网页（已隔离原始 PDF/PPT/Word 资料）
+    </p>
+  </div>
+
+  <input type="file" id="import-file" accept=".json,application/json" hidden>
+
+  <dialog id="date-dialog">
+    <h3 id="date-dialog-title">设置考试日期</h3>
+    <p>保存在本机浏览器中，用于显示距考倒计时与紧迫提醒。</p>
+    <input type="date" id="date-input">
+    <div class="dialog-actions">
+      <button type="button" class="btn btn-secondary" id="date-clear">清除</button>
+      <button type="button" class="btn btn-secondary" id="date-cancel">取消</button>
+      <button type="button" class="btn btn-primary" id="date-save" style="background:var(--primary)">保存</button>
+    </div>
+  </dialog>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="./courses/status.js"></script>
+  <script>
+    (() => {
+      "use strict";
+
+      const PREFS_KEY = "review_hub_prefs_v1";
+      const BACKUP_KEYS = [
+        "gt_tiku_v2",
+        "gt_tiku_v1",
+        "cn_quiz_v1",
+        "cn_quiz_theme_v1",
+        "cn-study-room-read-v1",
+        "cn-study-room-answers-v1",
+        "cn-study-room-theme",
+        "hf_review_state_v1",
+        "hf_review_theme_v1",
+        "xigai_study_state_v1",
+        "maogai_2023_study_v1",
+        PREFS_KEY
+      ];
+
+      const HUB_STATUS = window.REVIEW_HUB_STATUS || {
+        syncedAt: "",
+        courses: {
+          tongxin: { ready: true, entry: "./courses/tongxin/index.html" },
+          gaopin: { ready: false, entry: "./courses/gaopin/index.html", detectedKeys: [] },
+          jiwang: { ready: true, entry: "./courses/jiwang/study.html", quizEntry: "./courses/jiwang/quiz.html" },
+          xigai: { ready: true, entry: "./courses/xigai/index.html" },
+          maogai: { ready: true, entry: "./courses/maogai/index.html" }
+        }
+      };
+
+      const COURSE_DEFS = [
+        {
+          slug: "tongxin",
+          title: "通信原理",
+          fullName: "Communication Principles",
+          icon: "📡",
+          accent: "#2563eb",
+          soft: "rgba(37, 99, 235, 0.12)",
+          desc: "507 题 · 10 章重点笔记 · 计算与设计大题",
+          baseTotal: 507
+        },
+        {
+          slug: "gaopin",
+          title: "高频电子线路",
+          fullName: "High-Frequency Electronics",
+          icon: "⚡",
+          accent: "#0284c7",
+          soft: "rgba(2, 132, 199, 0.12)",
+          desc: "325 道客观题 · 42 道简答 · 考纲与电路图解",
+          baseTotal: 325
+        },
+        {
+          slug: "jiwang",
+          title: "计算机网络",
+          fullName: "Computer Networks",
+          icon: "🌐",
+          accent: "#0d9488",
+          soft: "rgba(13, 148, 136, 0.12)",
+          desc: "图解 6 章+附录 · 6 大推演实验室 · 488 题库",
+          baseTotal: 389
+        },
+        {
+          slug: "xigai",
+          title: "习概",
+          fullName: "习近平新时代中国特色社会主义思想概论",
+          icon: "📘",
+          accent: "#dc2626",
+          soft: "rgba(220, 38, 38, 0.11)",
+          desc: "18 章 · 227 道客观题 + 6 道论述背诵 + 模拟卷",
+          baseTotal: 227
+        },
+        {
+          slug: "maogai",
+          title: "毛概",
+          fullName: "毛泽东思想和中国特色社会主义理论体系概论",
+          icon: "📕",
+          accent: "#b91c1c",
+          soft: "rgba(185, 28, 28, 0.12)",
+          desc: "2023 版 · 440 道单选/多选/判断 · 背题与模拟考",
+          baseTotal: 440
+        }
+      ];
+
+      function safeReadJSON(key) {
+        try {
+          const raw = localStorage.getItem(key);
+          if (!raw) return null;
+          const parsed = JSON.parse(raw);
+          return parsed && typeof parsed === "object" ? parsed : null;
+        } catch {
+          return null;
+        }
+      }
+
+      function loadPrefs() {
+        const saved = safeReadJSON(PREFS_KEY) || {};
+        return {
+          theme: ["light", "eyecare", "dark"].includes(saved.theme) ? saved.theme : "light",
+          examDates: saved.examDates && typeof saved.examDates === "object" ? saved.examDates : {},
+          lastCourse: saved.lastCourse && typeof saved.lastCourse === "object" ? saved.lastCourse : null
+        };
+      }
+
+      let prefs = loadPrefs();
+
+      function savePrefs() {
+        try {
+          localStorage.setItem(PREFS_KEY, JSON.stringify(prefs));
+        } catch {}
+      }
+
+      function applyTheme(theme) {
+        const valid = ["light", "eyecare", "dark"].includes(theme) ? theme : "light";
+        document.documentElement.setAttribute("data-theme", valid);
+        document.querySelectorAll("[data-theme-set]").forEach((btn) => {
+          btn.setAttribute("aria-pressed", String(btn.dataset.themeSet === valid));
+        });
+        const meta = document.getElementById("meta-theme-color");
+        if (meta) {
+          meta.content = valid === "dark" ? "#0b1120" : valid === "eyecare" ? "#2f6f4e" : "#2563eb";
+        }
+      }
+
+      function showToast(msg) {
+        const el = document.getElementById("toast");
+        if (!el) return;
+        el.textContent = msg;
+        el.classList.add("show");
+        clearTimeout(showToast._t);
+        showToast._t = setTimeout(() => el.classList.remove("show"), 2600);
+      }
+
+      function esc(s) {
+        return String(s == null ? "" : s).replace(/[&<>"']/g, (c) => ({
+          "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;"
+        }[c]));
+      }
+
+      function formatRelative(ts) {
+        if (!ts || !Number.isFinite(ts)) return "";
+        const diffSec = Math.max(0, Math.floor((Date.now() - ts) / 1000));
+        if (diffSec < 60) return "刚刚";
+        if (diffSec < 3600) return `${Math.floor(diffSec / 60)} 分钟前`;
+        if (diffSec < 86400) return `${Math.floor(diffSec / 3600)} 小时前`;
+        return `${Math.floor(diffSec / 86400)} 天前`;
+      }
+
+      function daysUntil(dateStr) {
+        if (!dateStr || !/^\d{4}-\d{2}-\d{2}$/.test(dateStr)) return null;
+        const [y, m, d] = dateStr.split("-").map(Number);
+        const target = new Date(y, m - 1, d);
+        const now = new Date();
+        const today = new Date(now.getFullYear(), now.getMonth(), now.getDate());
+        return Math.round((target - today) / 86400000);
+      }
+
+      /* -------- Course progress parsers -------- */
+      function parseTongxin() {
+        const data = safeReadJSON("gt_tiku_v2") || safeReadJSON("gt_tiku_v1");
+        const records = data && data.records && typeof data.records === "object" ? data.records : {};
+        const vals = Object.values(records);
+        const done = vals.filter((r) => r && (r.r || r.level)).length;
+        const wrong = vals.filter((r) => r && (r.r === "wrong" || r.level === 1)).length;
+        return {
+          done,
+          wrong,
+          total: 507,
+          pct: Math.min(100, Math.round((done / 507) * 100)),
+          mainText: `已刷 ${done} / 507 题`,
+          extra: wrong > 0 ? [`待强化 / 错题 ${wrong}`] : []
+        };
+      }
+
+      function parseGaopin() {
+        const info = (HUB_STATUS.courses && HUB_STATUS.courses.gaopin) || { ready: false, detectedKeys: [] };
+        if (!info.ready) {
+          return {
+            done: 0,
+            wrong: 0,
+            total: 0,
+            pct: 0,
+            mainText: "等待网页同步接入",
+            extra: ["完成后运行 ./deploy.sh 自动点亮"]
+          };
+        }
+        const hfData = safeReadJSON("hf_review_state_v1");
+        if (hfData && (hfData.doneMap || hfData.wrongIds || hfData.masteredSyllabus)) {
+          const doneMap = hfData.doneMap && typeof hfData.doneMap === "object" ? hfData.doneMap : {};
+          const done = Object.keys(doneMap).length;
+          const wrong = Array.isArray(hfData.wrongIds) ? hfData.wrongIds.length : 0;
+          const mastered = Array.isArray(hfData.masteredSyllabus) ? hfData.masteredSyllabus.length : 0;
+          return {
+            done,
+            wrong,
+            total: 325,
+            pct: Math.min(100, Math.round((done / 325) * 100)),
+            mainText: `已刷 ${done} / 325 题`,
+            extra: mastered > 0 ? [`考纲已掌握 ${mastered} 项`] : []
+          };
+        }
+        const candidates = new Set(Array.isArray(info.detectedKeys) ? info.detectedKeys : []);
+        try {
+          for (let i = 0; i < localStorage.length; i++) {
+            const k = localStorage.key(i);
+            if (k && /^(gaopin|hf_review)/i.test(k)) candidates.add(k);
+          }
+        } catch {}
+
+        let done = 0;
+        let wrong = 0;
+        for (const k of candidates) {
+          const data = safeReadJSON(k);
+          if (!data) continue;
+          const map = data.records || data.progress || data.objective || data.doneMap || null;
+          if (map && typeof map === "object") {
+            const vals = Object.values(map);
+            done = Math.max(
+              done,
+              vals.filter((v) => v && (v.r || v.level || v.choice || (v.attempts || 0) > 0 || (v.correctCount || 0) + (v.wrongCount || 0) > 0 || v.a > 0)).length
+            );
+            wrong = Math.max(
+              wrong,
+              vals.filter((v) => v && (v.r === "wrong" || v.level === 1 || v.inWrongBook || v.w || v.ok === false)).length
+            );
+          }
+        }
+        return {
+          done,
+          wrong,
+          total: 325,
+          pct: Math.min(100, Math.round((done / 325) * 100)),
+          mainText: done > 0 ? `已刷 ${done} / 325 题` : "已刷 0 / 325 题",
+          extra: wrong > 0 ? [`错题 ${wrong}`] : []
+        };
+      }
+
+      function parseJiwang() {
+        const readObj = safeReadJSON("cn-study-room-read-v1") || {};
+        const readCount = Object.values(readObj).filter(Boolean).length;
+
+        const ansObj = safeReadJSON("cn-study-room-answers-v1") || {};
+        const studyAnswered = Object.keys(ansObj).length;
+        const studyWrong = Object.values(ansObj).filter((v) => v && v.ok === false).length;
+
+        const quizData = safeReadJSON("cn_quiz_v1") || {};
+        const quizObj = quizData.progress && typeof quizData.progress === "object" ? quizData.progress : {};
+        const quizAnswered = Object.values(quizObj).filter((p) => p && p.a > 0).length;
+        const quizWrong = Object.values(quizObj).filter((p) => p && p.w).length;
+
+        const done = Math.max(studyAnswered, quizAnswered);
+        const wrong = studyWrong + quizWrong;
+        const pct = Math.min(100, Math.round((done / 389) * 100));
+        return {
+          done,
+          wrong,
+          total: 389,
+          pct,
+          mainText: `已刷 ${done} / 389+ 题`,
+          extra: [`章节已读 ${readCount} / 11`]
+        };
+      }
+
+      function parseXigai() {
+        const data = safeReadJSON("xigai_study_state_v1") || {};
+        const obj = data.objective && typeof data.objective === "object" ? data.objective : {};
+        const essays = data.essays && typeof data.essays === "object" ? data.essays : {};
+        const objVals = Object.values(obj);
+        const done = objVals.filter((o) => o && ((o.correctCount || 0) + (o.wrongCount || 0) > 0)).length;
+        const wrong = objVals.filter((o) => o && o.inWrongBook).length;
+        const essayDone = Object.values(essays).filter((e) => e && e.status && e.status !== "new").length;
+        return {
+          done,
+          wrong,
+          total: 227,
+          pct: Math.min(100, Math.round((done / 227) * 100)),
+          mainText: `已刷 ${done} / 227 题`,
+          extra: [`论述进度 ${essayDone} / 6`]
+        };
+      }
+
+      function parseMaogai() {
+        const data = safeReadJSON("maogai_2023_study_v1") || {};
+        const prog = data.progress && typeof data.progress === "object" ? data.progress : {};
+        const vals = Object.values(prog);
+        const done = vals.filter((p) => p && ((p.attempts || 0) > 0 || (p.mastery || 0) > 0)).length;
+        const wrong = vals.filter((p) => p && p.inWrongBook).length;
+        return {
+          done,
+          wrong,
+          total: 440,
+          pct: Math.min(100, Math.round((done / 440) * 100)),
+          mainText: `已刷 ${done} / 440 题`,
+          extra: []
+        };
+      }
+
+      const PARSERS = {
+        tongxin: parseTongxin,
+        gaopin: parseGaopin,
+        jiwang: parseJiwang,
+        xigai: parseXigai,
+        maogai: parseMaogai
+      };
+
+      function recordLastVisit(slug, label, href) {
+        prefs.lastCourse = { slug, label, href, at: Date.now() };
+        savePrefs();
+      }
+
+      function render() {
+        const grid = document.getElementById("course-grid");
+        const syncInfo = document.getElementById("sync-info");
+        if (syncInfo && HUB_STATUS.syncedAt) {
+          syncInfo.textContent = `纯静态离线可用 · 最近同步 ${HUB_STATUS.syncedAt}`;
+        }
+
+        let readyCount = 0;
+        let totalDone = 0;
+        let totalWrong = 0;
+        let nearestExam = null;
+
+        const cardsHtml = COURSE_DEFS.map((def) => {
+          const st = (HUB_STATUS.courses && HUB_STATUS.courses[def.slug]) || { ready: false, entry: `./courses/${def.slug}/index.html` };
+          const isReady = Boolean(st.ready);
+          if (isReady) readyCount++;
+
+          const p = PARSERS[def.slug]();
+          totalDone += p.done;
+          totalWrong += p.wrong;
+
+          const examDate = prefs.examDates[def.slug] || "";
+          const diff = daysUntil(examDate);
+          let examPillHtml = `<span class="exam-pill">未设考试日</span>`;
+          if (diff !== null) {
+            if (diff > 0) {
+              const cls = diff <= 3 ? "urgent" : diff <= 7 ? "soon" : "";
+              examPillHtml = `<span class="exam-pill ${cls}">距考 ${diff} 天（${examDate.slice(5)}）</span>`;
+              if (!nearestExam || diff < nearestExam.diff) {
+                nearestExam = { diff, title: def.title };
+              }
+            } else if (diff === 0) {
+              examPillHtml = `<span class="exam-pill urgent">今日考试（${examDate.slice(5)}）</span>`;
+              if (!nearestExam || 0 < nearestExam.diff) {
+                nearestExam = { diff: 0, title: def.title };
+              }
+            } else {
+              examPillHtml = `<span class="exam-pill done">已考完（${examDate.slice(5)}）</span>`;
+            }
+          }
+
+          const rightSub = isReady
+            ? (p.wrong > 0 ? `<strong class="wrong">错题 ${p.wrong}</strong>` : (p.total > 0 ? `${p.pct}%` : "已就绪"))
+            : "筹备中";
+
+          const extraHtml = p.extra.length
+            ? `<div class="progress-extra">${p.extra.map((t) => `<span>${esc(t)}</span>`).join("")}</div>`
+            : "";
+
+          let actionsHtml = "";
+          if (!isReady) {
+            actionsHtml = `<a class="btn btn-muted" href="${esc(st.entry)}" data-course="${esc(def.slug)}" data-label="${esc(def.title)}">查看接入说明</a>`;
+          } else if (def.slug === "jiwang") {
+            const studyHref = st.entry || "./courses/jiwang/study.html";
+            const quizHref = st.quizEntry || "./courses/jiwang/quiz.html";
+            actionsHtml = `
+              <a class="btn btn-primary" href="${esc(studyHref)}" data-course="jiwang" data-label="计网 · 图解复习室">图解复习室 →</a>
+              <a class="btn btn-secondary" href="${esc(quizHref)}" data-course="jiwang" data-label="计网 · 独立刷题页">独立刷题页 (389题)</a>
+            `;
+          } else {
+            actionsHtml = `<a class="btn btn-primary" href="${esc(st.entry)}" data-course="${esc(def.slug)}" data-label="${esc(def.title)}">开始复习 →</a>`;
+          }
+
+          return `
+            <article class="card ${isReady ? "" : "is-pending"}" style="--card-accent:${def.accent};--card-soft:${def.soft}">
+              <div class="card-top">
+                <div class="course-id">
+                  <div class="course-icon" aria-hidden="true">${def.icon}</div>
+                  <div style="min-width:0">
+                    <h3 class="course-title">${esc(def.title)}</h3>
+                    <div class="course-fullname" title="${esc(def.fullName)}">${esc(def.fullName)}</div>
+                  </div>
+                </div>
+                <span class="badge ${isReady ? "ready" : "pending"}">${isReady ? "已上线" : "制作中 · 待同步"}</span>
+              </div>
+
+              <p class="course-desc">${esc(def.desc)}</p>
+
+              <div class="progress-box">
+                <div class="progress-row">
+                  <span class="progress-main">${esc(p.mainText)}</span>
+                  <span class="progress-sub">${rightSub}</span>
+                </div>
+                <div class="bar"><i style="width:${isReady ? p.pct : 0}%"></i></div>
+                ${extraHtml}
+              </div>
+
+              <div class="exam-row">
+                ${examPillHtml}
+                <button type="button" class="date-trigger" data-date-slug="${esc(def.slug)}" data-date-title="${esc(def.title)}">${examDate ? "修改日期" : "设考试日"}</button>
+              </div>
+
+              <div class="card-actions">${actionsHtml}</div>
+            </article>
+          `;
+        }).join("");
+
+        grid.innerHTML = cardsHtml;
+
+        // KPIs
+        document.getElementById("kpi-ready").innerHTML = `${readyCount}<small>/ 5 科</small>`;
+        document.getElementById("kpi-done").innerHTML = `${totalDone}<small>题</small>`;
+        document.getElementById("kpi-wrong").innerHTML = `${totalWrong}<small>题</small>`;
+        const examEl = document.getElementById("kpi-next-exam");
+        if (nearestExam) {
+          examEl.innerHTML = nearestExam.diff === 0
+            ? `今日<small>${esc(nearestExam.title)}</small>`
+            : `${nearestExam.diff}<small>天后 · ${esc(nearestExam.title)}</small>`;
+        } else {
+          examEl.textContent = "未设置";
+        }
+
+        // Resume banner
+        const banner = document.getElementById("resume-banner");
+        const last = prefs.lastCourse;
+        if (last && last.href && last.label) {
+          const rel = formatRelative(last.at);
+          document.getElementById("resume-title").textContent = `${last.label}${rel ? `（${rel}）` : ""}`;
+          banner.href = last.href;
+          banner.hidden = false;
+        } else {
+          banner.hidden = true;
+        }
+
+        // Bind course links
+        grid.querySelectorAll("a[data-course]").forEach((a) => {
+          a.addEventListener("click", () => {
+            recordLastVisit(a.dataset.course, a.dataset.label, a.getAttribute("href"));
+          });
+        });
+
+        // Bind date buttons
+        grid.querySelectorAll("[data-date-slug]").forEach((btn) => {
+          btn.addEventListener("click", () => openDateDialog(btn.dataset.dateSlug, btn.dataset.dateTitle));
+        });
+      }
+
+      /* -------- Exam date dialog -------- */
+      const dateDialog = document.getElementById("date-dialog");
+      const dateInput = document.getElementById("date-input");
+      let activeDateSlug = "";
+
+      function openDateDialog(slug, title) {
+        activeDateSlug = slug;
+        document.getElementById("date-dialog-title").textContent = `设置「${title}」考试日期`;
+        dateInput.value = prefs.examDates[slug] || "";
+        if (typeof dateDialog.showModal === "function") {
+          dateDialog.showModal();
+        } else {
+          const next = prompt(`输入「${title}」考试日期（YYYY-MM-DD，留空清除）：`, dateInput.value);
+          if (next === null) return;
+          const trimmed = next.trim();
+          if (!trimmed) delete prefs.examDates[slug];
+          else if (/^\d{4}-\d{2}-\d{2}$/.test(trimmed)) prefs.examDates[slug] = trimmed;
+          savePrefs();
+          render();
+        }
+      }
+
+      document.getElementById("date-cancel").addEventListener("click", () => dateDialog.close());
+      document.getElementById("date-clear").addEventListener("click", () => {
+        if (activeDateSlug) {
+          delete prefs.examDates[activeDateSlug];
+          savePrefs();
+          render();
+          showToast("已清除考试日期");
+        }
+        dateDialog.close();
+      });
+      document.getElementById("date-save").addEventListener("click", () => {
+        if (activeDateSlug) {
+          const val = dateInput.value.trim();
+          if (val) prefs.examDates[activeDateSlug] = val;
+          else delete prefs.examDates[activeDateSlug];
+          savePrefs();
+          render();
+          showToast(val ? `已保存考试日期：${val}` : "已清除考试日期");
+        }
+        dateDialog.close();
+      });
+
+      /* -------- Backup & Restore -------- */
+      function collectBackupData() {
+        const keys = new Set(BACKUP_KEYS);
+        const gaopinInfo = HUB_STATUS.courses && HUB_STATUS.courses.gaopin;
+        if (gaopinInfo && Array.isArray(gaopinInfo.detectedKeys)) {
+          gaopinInfo.detectedKeys.forEach((k) => keys.add(k));
+        }
+        try {
+          for (let i = 0; i < localStorage.length; i++) {
+            const k = localStorage.key(i);
+            if (k && /^(gaopin|hf_review)/i.test(k)) keys.add(k);
+          }
+        } catch {}
+
+        const data = {};
+        for (const k of keys) {
+          try {
+            const val = localStorage.getItem(k);
+            if (val !== null) data[k] = val;
+          } catch {}
+        }
+        return data;
+      }
+
+      function exportBackup() {
+        const data = collectBackupData();
+        const count = Object.keys(data).length;
+        const payload = {
+          app: "final-review-hub",
+          version: 1,
+          exportedAt: new Date().toISOString(),
+          data
+        };
+        const blob = new Blob([JSON.stringify(payload, null, 2)], { type: "application/json;charset=utf-8" });
+        const url = URL.createObjectURL(blob);
+        const d = new Date();
+        const stamp = `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, "0")}-${String(d.getDate()).padStart(2, "0")}`;
+        const a = document.createElement("a");
+        a.href = url;
+        a.download = `final-review-backup-${stamp}.json`;
+        document.body.appendChild(a);
+        a.click();
+        a.remove();
+        setTimeout(() => URL.revokeObjectURL(url), 1000);
+        showToast(`已导出 ${count} 项本地记录`);
+      }
+
+      const importInput = document.getElementById("import-file");
+      function triggerImport() {
+        importInput.value = "";
+        importInput.click();
+      }
+
+      importInput.addEventListener("change", () => {
+        const file = importInput.files && importInput.files[0];
+        if (!file) return;
+        const reader = new FileReader();
+        reader.onload = () => {
+          try {
+            const parsed = JSON.parse(String(reader.result || ""));
+            let map = null;
+            if (parsed && parsed.data && typeof parsed.data === "object" && !Array.isArray(parsed.data)) {
+              map = parsed.data;
+            } else if (parsed && typeof parsed === "object" && !Array.isArray(parsed)) {
+              map = parsed;
+            }
+            if (!map) throw new Error("格式无效");
+            const entries = Object.entries(map).filter(([k, v]) => typeof k === "string" && (typeof v === "string" || (v && typeof v === "object")));
+            if (!entries.length) throw new Error("备份文件中没有可恢复的数据");
+
+            const ok = confirm(`检测到 ${entries.length} 项备份记录。确定覆盖当前浏览器的对应进度吗？`);
+            if (!ok) return;
+
+            for (const [k, v] of entries) {
+              localStorage.setItem(k, typeof v === "string" ? v : JSON.stringify(v));
+            }
+            prefs = loadPrefs();
+            applyTheme(prefs.theme);
+            render();
+            showToast(`成功恢复 ${entries.length} 项进度记录`);
+          } catch (err) {
+            alert(`导入失败：${err.message || "JSON 格式不正确"}`);
+          }
+        };
+        reader.readAsText(file, "utf-8");
+      });
+
+      document.getElementById("btn-export-top").addEventListener("click", exportBackup);
+      document.getElementById("btn-export-bot").addEventListener("click", exportBackup);
+      document.getElementById("btn-import-top").addEventListener("click", triggerImport);
+      document.getElementById("btn-import-bot").addEventListener("click", triggerImport);
+
+      document.querySelectorAll("[data-theme-set]").forEach((btn) => {
+        btn.addEventListener("click", () => {
+          prefs.theme = btn.dataset.themeSet;
+          savePrefs();
+          applyTheme(prefs.theme);
+        });
+      });
+
+      document.getElementById("resume-banner").addEventListener("click", () => {
+        if (prefs.lastCourse) {
+          prefs.lastCourse.at = Date.now();
+          savePrefs();
+        }
+      });
+
+      // Init & live refresh
+      applyTheme(prefs.theme);
+      render();
+      window.addEventListener("pageshow", render);
+      window.addEventListener("storage", () => {
+        prefs = loadPrefs();
+        applyTheme(prefs.theme);
+        render();
+      });
+      document.addEventListener("visibilitychange", () => {
+        if (!document.hidden) render();
+      });
+    })();
+  </script>
+</body>
+</html>

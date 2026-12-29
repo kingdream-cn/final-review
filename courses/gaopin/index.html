@@ -1,0 +1,347 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0" />
+  <title>高频电子线路 · 期末快速复习站</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <div class="brand">
+        <span class="brand-badge">HF</span>
+        <div class="brand-text">
+          <h1>高频电子线路 期末复习站</h1>
+          <p class="brand-sub" id="sync-status">离线就绪 · 仅使用当前课程资料</p>
+        </div>
+      </div>
+
+      <div class="topbar-actions">
+        <div class="mini-stat" title="考纲掌握与刷题概览">
+          <span>考纲 <strong id="top-mastered">0/15</strong></span>
+          <span class="sep">·</span>
+          <span>错题 <strong id="top-wrong">0</strong></span>
+        </div>
+        <button class="icon-btn" id="btn-export" title="导出复习进度 JSON">导出</button>
+        <label class="icon-btn file-label" title="导入复习进度 JSON">
+          导入
+          <input type="file" id="input-import" accept="application/json" hidden />
+        </label>
+        <button class="icon-btn" id="btn-theme" title="切换亮/暗色主题">🌙</button>
+      </div>
+    </div>
+
+    <nav class="nav-tabs" role="tablist">
+      <button class="nav-tab active" data-tab="syllabus">🎯 15条考纲</button>
+      <button class="nav-tab" data-tab="quiz">✍️ 题库刷题</button>
+      <button class="nav-tab" data-tab="problems">📝 大题与计算</button>
+      <button class="nav-tab" data-tab="cheatsheet">⚡ 考前速记</button>
+      <button class="nav-tab" data-tab="gallery">🖼️ 原题图库</button>
+    </nav>
+  </header>
+
+  <main class="container">
+    <!-- TAB 1: 15条考纲 -->
+    <section id="tab-syllabus" class="tab-panel active">
+      <div class="hero-card">
+        <div class="hero-head">
+          <div>
+            <h2>信工高频电子线路 期末题型与分值</h2>
+            <p class="muted">单选 15×2=30分（约2题不在题库，务必填表） · 判断 10×1=10分 · 问答作图 6×5=30分 · 计算 3×10=30分</p>
+          </div>
+          <button class="btn btn-outline" id="btn-view-syllabus-img">查看考纲原图</button>
+        </div>
+        <div class="score-grid" id="exam-score-grid"></div>
+        <div class="progress-wrap">
+          <div class="progress-info">
+            <span>考纲掌握进度</span>
+            <strong id="syllabus-progress-text">0 / 15（0%）</strong>
+          </div>
+          <div class="progress-bar">
+            <div class="progress-fill" id="syllabus-progress-bar"></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="toolbar">
+        <div class="pill-group" id="syllabus-ch-filter">
+          <button class="pill active" data-ch="all">全部 (15)</button>
+          <button class="pill" data-ch="ch1">第1章</button>
+          <button class="pill" data-ch="ch2">第2章</button>
+          <button class="pill" data-ch="ch3">第3章</button>
+          <button class="pill" data-ch="ch4">第4章</button>
+          <button class="pill" data-ch="ch5">第5章</button>
+        </div>
+        <div class="toolbar-right">
+          <button class="btn btn-sm btn-ghost" id="btn-expand-all">全部展开</button>
+          <button class="btn btn-sm btn-ghost" id="btn-collapse-all">全部收起</button>
+        </div>
+      </div>
+
+      <div id="syllabus-list" class="card-stack"></div>
+    </section>
+
+    <!-- TAB 2: 题库刷题 -->
+    <section id="tab-quiz" class="tab-panel">
+      <div class="mode-bar">
+        <button class="mode-btn active" data-mode="practice">刷题模式</button>
+        <button class="mode-btn" data-mode="memorize">背题模式</button>
+        <button class="mode-btn" data-mode="wrong">错题本 <span class="badge" id="wrong-count-badge">0</span></button>
+        <button class="mode-btn accent" data-mode="exam">模拟考试 (15单+10判)</button>
+      </div>
+
+      <div class="quiz-filters" id="quiz-filters">
+        <select id="filter-chapter" aria-label="按章节筛选">
+          <option value="all">全部章节</option>
+          <option value="ch1">第1章 绪论</option>
+          <option value="ch2">第2章 高频小信号放大器</option>
+          <option value="ch3">第3章 高频功率放大器</option>
+          <option value="ch4">第4章 正弦波振荡器</option>
+          <option value="ch5">第5章 振幅调制、解调及混频</option>
+        </select>
+        <select id="filter-type" aria-label="按题型筛选">
+          <option value="all">全部题型</option>
+          <option value="mcq">仅单选题</option>
+          <option value="tf">仅判断题</option>
+          <option value="img">仅含配图题</option>
+        </select>
+        <select id="filter-source" aria-label="按来源筛选">
+          <option value="all">全部来源</option>
+          <option value="高频电子线路客观题.docx">客观题.docx</option>
+          <option value="通信电子线路题库.pdf">通信电子线路题库.pdf</option>
+          <option value="高频电子线路学习通题整理.pdf">学习通整理.pdf</option>
+        </select>
+        <input type="search" id="filter-search" placeholder="搜索题干/选项关键词…" />
+        <button class="btn btn-sm btn-ghost" id="btn-shuffle" title="打乱题目顺序">随机乱序</button>
+        <button class="btn btn-sm btn-ghost" id="btn-reset-done" title="清空当前已作答记录">重置记录</button>
+      </div>
+
+      <div id="exam-banner" class="exam-banner hidden">
+        <div class="exam-banner-info">
+          <strong>模拟考试进行中</strong>
+          <span>共 25 题（15 单选×2分 + 10 判断×1分 = 40 分） · 已答 <b id="exam-answered">0</b>/25</span>
+        </div>
+        <div class="exam-banner-actions">
+          <span class="exam-timer" id="exam-timer">00:00</span>
+          <button class="btn btn-sm btn-primary" id="btn-submit-exam">交卷评分</button>
+          <button class="btn btn-sm btn-ghost" id="btn-new-exam">重新抽题</button>
+        </div>
+      </div>
+
+      <div id="exam-result-card" class="exam-result-card hidden"></div>
+
+      <div class="quiz-layout">
+        <div class="quiz-main">
+          <div class="quiz-card" id="quiz-card">
+            <div class="empty-state">正在加载题库…</div>
+          </div>
+          <div class="quiz-nav">
+            <button class="btn btn-outline" id="btn-prev-q">← 上一题</button>
+            <span class="quiz-pos" id="quiz-pos">0 / 0</span>
+            <button class="btn btn-primary" id="btn-next-q">下一题 →</button>
+          </div>
+          <p class="shortcut-hint">电脑端快捷键：<code>1-4</code> 或 <code>A-D</code> 选择 · <code>← / →</code> 切换题目 · <code>Space</code> 显示/隐藏答案</p>
+        </div>
+
+        <aside class="quiz-aside">
+          <div class="aside-card">
+            <div class="aside-head">
+              <h3>答题卡</h3>
+              <span id="sheet-summary" class="muted">0 题</span>
+            </div>
+            <div class="sheet-stats" id="sheet-stats"></div>
+            <div class="answer-sheet" id="answer-sheet"></div>
+          </div>
+          <div class="aside-card hidden" id="exam-history-card">
+            <div class="aside-head"><h3>模拟考历史</h3></div>
+            <ul id="exam-history-list" class="history-list"></ul>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- TAB 3: 大题与计算 -->
+    <section id="tab-problems" class="tab-panel">
+      <div class="subtab-bar" id="problems-subtabs">
+        <button class="subtab active" data-sub="paper">纸质原图精解 (5)</button>
+        <button class="subtab" data-sub="calc">三大计算母题 + 验算器</button>
+        <button class="subtab" data-sub="short-text">题库简答/填空 (42)</button>
+        <button class="subtab" data-sub="short-img">简答题原图 (12)</button>
+      </div>
+
+      <div id="sub-paper" class="sub-panel active"></div>
+      <div id="sub-calc" class="sub-panel"></div>
+      <div id="sub-short-text" class="sub-panel">
+        <div class="toolbar">
+          <div class="pill-group" id="short-ch-filter">
+            <button class="pill active" data-ch="all">全部</button>
+            <button class="pill" data-ch="ch1">第1章</button>
+            <button class="pill" data-ch="ch2">第2章</button>
+            <button class="pill" data-ch="ch3">第3章</button>
+            <button class="pill" data-ch="ch4">第4章</button>
+            <button class="pill" data-ch="ch5">第5章</button>
+          </div>
+          <input type="search" id="short-search" placeholder="筛选简答/填空关键词…" class="inline-search" />
+        </div>
+        <div id="short-text-list" class="card-stack"></div>
+      </div>
+      <div id="sub-short-img" class="sub-panel">
+        <div id="short-img-grid" class="img-grid"></div>
+      </div>
+    </section>
+
+    <!-- TAB 4: 考前速记 -->
+    <section id="tab-cheatsheet" class="tab-panel">
+      <div class="toolbar">
+        <div class="pill-group" id="cs-ch-filter">
+          <button class="pill active" data-ch="all">全部速记</button>
+          <button class="pill" data-ch="ch2">第2章</button>
+          <button class="pill" data-ch="ch3">第3章</button>
+          <button class="pill" data-ch="ch4">第4章</button>
+          <button class="pill" data-ch="ch5">第5章</button>
+        </div>
+      </div>
+      <div id="cheatsheet-list" class="card-stack"></div>
+    </section>
+
+    <!-- TAB 5: 原题图库 -->
+    <section id="tab-gallery" class="tab-panel">
+      <div class="toolbar">
+        <div class="pill-group" id="gallery-source-tabs">
+          <button class="pill active" data-g="hf_doc_imgs">高频.docx (64图)</button>
+          <button class="pill" data-g="update_pages">学习通新更新问题 (4页)</button>
+          <button class="pill" data-g="pptqb_pages">PPT带题库 (4页)</button>
+          <button class="pill" data-g="bookmarked">⭐ 已收藏 (<span id="bm-count">0</span>)</button>
+        </div>
+        <div class="toolbar-right">
+          <span class="muted" id="gallery-pager-info"></span>
+        </div>
+      </div>
+      <div class="gallery-viewer" id="gallery-viewer">
+        <div class="gallery-toolbar">
+          <button class="btn btn-sm btn-outline" id="g-prev">← 上一张</button>
+          <div class="gallery-jump">
+            <span>第</span>
+            <input type="number" id="g-page-input" min="1" value="1" />
+            <span id="g-total">/ 0 张</span>
+          </div>
+          <button class="btn btn-sm btn-outline" id="g-next">下一张 →</button>
+          <button class="btn btn-sm btn-ghost" id="g-bookmark">☆ 收藏</button>
+          <button class="btn btn-sm btn-ghost" id="g-zoom">放大查看</button>
+        </div>
+        <div class="gallery-stage">
+          <img id="g-img" alt="原题图片" />
+        </div>
+      </div>
+      <div id="gallery-thumbs" class="thumb-strip"></div>
+    </section>
+  </main>
+
+  <!-- Lightbox Modal -->
+  <div id="lightbox" class="lightbox hidden" role="dialog" aria-modal="true">
+    <div class="lightbox-bar">
+      <span id="lb-caption">图片预览</span>
+      <div class="lb-actions">
+        <button class="btn btn-sm btn-ghost-light" id="lb-prev">←</button>
+        <button class="btn btn-sm btn-ghost-light" id="lb-rotate">↻ 旋转90°</button>
+        <button class="btn btn-sm btn-ghost-light" id="lb-zoom-in">＋</button>
+        <button class="btn btn-sm btn-ghost-light" id="lb-zoom-out">－</button>
+        <button class="btn btn-sm btn-ghost-light" id="lb-next">→</button>
+        <button class="btn btn-sm btn-ghost-light" id="lb-close">✕ 关闭</button>
+      </div>
+    </div>
+    <div class="lightbox-body" id="lb-body">
+      <img id="lb-img" alt="放大预览" />
+    </div>
+  </div>
+
+  <div id="toast" class="toast hidden"></div>
+
+  <script src="data/study_content.js"></script>
+  <script src="app.js"></script>
+
+<!-- REVIEW_HUB_FLOAT_START -->
+<style id="review-hub-float-style">
+  #review-hub-float {
+    position: fixed;
+    left: 12px;
+    bottom: 76px;
+    z-index: 99990;
+    display: inline-flex;
+    align-items: center;
+    gap: 2px;
+    padding: 3px 4px 3px 10px;
+    border-radius: 999px;
+    background: rgba(15, 23, 42, 0.82);
+    color: #f8fafc;
+    border: 1px solid rgba(255, 255, 255, 0.18);
+    box-shadow: 0 6px 18px rgba(15, 23, 42, 0.22);
+    backdrop-filter: blur(8px);
+    -webkit-backdrop-filter: blur(8px);
+    font-family: system-ui, -apple-system, "Segoe UI", "PingFang SC", "Microsoft YaHei", sans-serif;
+    font-size: 12px;
+    line-height: 1.2;
+    user-select: none;
+    transition: opacity 0.18s ease, transform 0.18s ease;
+  }
+  #review-hub-float:hover {
+    background: rgba(15, 23, 42, 0.94);
+    transform: translateY(-1px);
+  }
+  #review-hub-float a {
+    color: #f8fafc !important;
+    text-decoration: none !important;
+    font-weight: 600;
+    white-space: nowrap;
+    padding: 4px 4px 4px 0;
+  }
+  #review-hub-float button {
+    appearance: none;
+    border: 0;
+    background: transparent;
+    color: rgba(248, 250, 252, 0.72);
+    font-size: 14px;
+    line-height: 1;
+    width: 22px;
+    height: 22px;
+    border-radius: 999px;
+    cursor: pointer;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 0;
+  }
+  #review-hub-float button:hover {
+    background: rgba(255, 255, 255, 0.16);
+    color: #fff;
+  }
+  @media print {
+    #review-hub-float { display: none !important; }
+  }
+</style>
+<div id="review-hub-float" role="navigation" aria-label="返回复习总站">
+  <a href="../../index.html">🏠 总站</a>
+  <button type="button" id="review-hub-float-close" title="本次浏览隐藏悬浮按钮" aria-label="隐藏悬浮按钮">×</button>
+</div>
+<script>
+  (function () {
+    var el = document.getElementById('review-hub-float');
+    var btn = document.getElementById('review-hub-float-close');
+    if (!el) return;
+    try {
+      if (sessionStorage.getItem('hide_hub_float') === '1') {
+        el.style.display = 'none';
+      }
+    } catch (e) {}
+    if (btn) {
+      btn.addEventListener('click', function () {
+        el.style.display = 'none';
+        try { sessionStorage.setItem('hide_hub_float', '1'); } catch (e) {}
+      });
+    }
+  })();
+</script>
+<!-- REVIEW_HUB_FLOAT_END -->
+</body>
+</html>

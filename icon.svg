@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1d4ed8"/>
+      <stop offset="55%" stop-color="#0284c7"/>
+      <stop offset="100%" stop-color="#0d9488"/>
+    </linearGradient>
+    <linearGradient id="page" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="100%" stop-color="#e0f2fe"/>
+    </linearGradient>
+  </defs>
+  <rect width="128" height="128" rx="28" fill="url(#bg)"/>
+  <circle cx="102" cy="26" r="22" fill="#ffffff" fill-opacity="0.12"/>
+  <circle cx="24" cy="108" r="26" fill="#000000" fill-opacity="0.08"/>
+  <!-- Open book silhouette -->
+  <path d="M24 38c14-4 28-2 38 6v48c-10-6-24-8-38-4V38z" fill="url(#page)" fill-opacity="0.96"/>
+  <path d="M104 38c-14-4-28-2-38 6v48c10-6 24-8 38-4V38z" fill="url(#page)" fill-opacity="0.88"/>
+  <rect x="62" y="42" width="4" height="50" rx="2" fill="#1e40af" fill-opacity="0.35"/>
+  <!-- Subtle page lines -->
+  <path d="M33 52h18M33 62h16M33 72h12" stroke="#2563eb" stroke-width="3" stroke-linecap="round" stroke-opacity="0.45"/>
+  <!-- Lightning spark accent on right page -->
+  <path d="M86 50L75 68h9l-4 16 14-20h-9l5-14z" fill="#f59e0b" stroke="#ffffff" stroke-width="1.5" stroke-linejoin="round"/>
+</svg>

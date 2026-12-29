@@ -1,0 +1,17 @@
+{
+  "name": "期末五科复习总站",
+  "short_name": "期末复习",
+  "description": "通信原理、高频电子线路、计算机网络、习概、毛概五科复习入口与进度汇总",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#f6f8fa",
+  "theme_color": "#2563eb",
+  "icons": [
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
