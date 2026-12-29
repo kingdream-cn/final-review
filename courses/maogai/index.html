@@ -19,6 +19,7 @@
       </div>
 
       <nav class="mode-tabs" role="tablist" aria-label="学习模式">
+        <button class="mode-tab" data-mode="chapters" role="tab" aria-selected="false">章节总览</button>
         <button class="mode-tab active" data-mode="practice" role="tab" aria-selected="true">刷题</button>
         <button class="mode-tab" data-mode="recite" role="tab" aria-selected="false">背题·闪卡</button>
         <button class="mode-tab" data-mode="wrong" role="tab" aria-selected="false">
@@ -82,6 +83,15 @@
         <!-- 筛选栏（刷题与背题模式显示） -->
         <section class="filter-panel card" id="filterPanel" aria-label="筛选与搜索">
           <div class="filter-row">
+            <button class="ghost-btn" id="backToChaptersBtn" type="button" title="返回章节总览">← 章节总览</button>
+
+            <div class="filter-select-wrap">
+              <label for="chapterFilter" class="sr-only">按章节筛选</label>
+              <select id="chapterFilter" class="select-input" aria-label="按章节筛选">
+                <option value="all">全部章节（440题）</option>
+              </select>
+            </div>
+
             <div class="filter-group" id="typeFilterGroup" role="group" aria-label="题型筛选">
               <button class="chip active" data-type="all" type="button">全部</button>
               <button class="chip" data-type="single" type="button">单选</button>

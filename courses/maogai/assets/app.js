@@ -175,6 +175,8 @@
 
   const BANK = window.MAOGAI_BANK;
   const QUESTIONS = BANK.questions || [];
+  const CHAPTERS = Array.isArray(BANK.meta?.chapters) ? BANK.meta.chapters : [];
+  const CHAPTER_MAP = new Map(CHAPTERS.map((c) => [String(c.index), c]));
   const QUESTION_MAP = new Map(QUESTIONS.map((q) => [q.id, q]));
 
   /* -------------------- State & Persistence -------------------- */
@@ -224,12 +226,13 @@
   const persisted = loadPersistedState();
 
   const state = {
-    mode: persisted?.lastState?.mode || "practice", // practice | recite | wrong | exam
+    mode: persisted?.lastState?.mode || "chapters", // chapters | practice | recite | wrong | exam
     settings: { ...DEFAULT_SETTINGS, ...(persisted?.settings || {}) },
     progress: persisted?.progress && typeof persisted.progress === "object" ? persisted.progress : {},
     examHistory: Array.isArray(persisted?.examHistory) ? persisted.examHistory : [],
 
     filters: {
+      chapter: "all",
       type: "all",
       status: "all",
       pagePreset: "all",
@@ -406,10 +409,11 @@
   }
 
   function getFilteredQuestions() {
-    const { type, status, pagePreset, pageMin, pageMax, keyword } = state.filters;
+    const { chapter, type, status, pagePreset, pageMin, pageMax, keyword } = state.filters;
     const kw = keyword.trim().toLowerCase();
 
     return QUESTIONS.filter((q) => {
+      if (chapter !== "all" && String(q.chapterIndex) !== String(chapter)) return false;
       if (type !== "all" && q.type !== type) return false;
       if (!matchesPageFilter(q, pagePreset, pageMin, pageMax)) return false;
 
@@ -591,6 +595,7 @@
   function buildQuestionHeader(question, posLabel, { showActions = true, examFlag = false } = {}) {
     const rec = getRecord(question.id);
     const badges = el("div", { className: "q-badges" }, [
+      question.chapter ? el("span", { className: "badge badge-chapter", text: question.chapter }) : null,
       el("span", { className: `badge badge-${question.type}`, text: question.typeLabel }),
       el("span", { className: "badge badge-pos", text: `#${question.num}` }),
       question.page ? el("span", { className: "badge badge-page", text: question.page }) : el("span", { className: "badge badge-page", text: "无页码" }),
@@ -777,9 +782,199 @@
     return el("label", { className: "switch-pill" }, [input, label]);
   }
 
+  /* -------------------- Chapter Overview & Scope Helpers -------------------- */
+
+  function populateChapterFilter() {
+    const sel = $("chapterFilter");
+    if (!sel) return;
+    const cur = String(state.filters.chapter || "all");
+    clearEl(sel);
+    sel.appendChild(el("option", { value: "all", text: `全部章节（${QUESTIONS.length}题）` }));
+    for (const ch of CHAPTERS) {
+      const qs = QUESTIONS.filter((q) => q.chapterIndex === ch.index);
+      const done = qs.filter((q) => getRecord(q.id).attempts > 0).length;
+      sel.appendChild(
+        el("option", {
+          value: String(ch.index),
+          text: `${ch.name} · ${ch.title}（${done}/${ch.count}）`,
+        })
+      );
+    }
+    sel.value = cur;
+  }
+
+  function startChapterPractice(chapterIdx, mode = "practice") {
+    state.customQueue = null;
+    resetFiltersStateOnly();
+    state.filters.chapter = String(chapterIdx);
+    syncFilterControlsFromState();
+    state.mode = mode;
+    for (const btn of document.querySelectorAll(".mode-tab")) {
+      const isActive = btn.dataset.mode === mode;
+      btn.classList.toggle("active", isActive);
+      btn.setAttribute("aria-selected", String(isActive));
+    }
+    $("filterPanel").classList.toggle("hidden", mode !== "practice" && mode !== "recite");
+    rebuildQueue({ preserveCurrentId: false });
+    // Jump to first unseen question in this chapter if available
+    const firstUnseenIdx = state.queueIds.findIndex((id) => getRecord(id).attempts === 0);
+    state.currentIndex = firstUnseenIdx >= 0 ? firstUnseenIdx : 0;
+    saveState();
+    renderCurrentView();
+    renderSheet();
+  }
+
+  function startOverallPractice({ shuffle = false, status = "all", mode = "practice" } = {}) {
+    state.customQueue = null;
+    resetFiltersStateOnly();
+    state.filters.chapter = "all";
+    state.filters.status = status;
+    state.settings.shuffleQuestions = shuffle;
+    syncFilterControlsFromState();
+    state.mode = mode;
+    for (const btn of document.querySelectorAll(".mode-tab")) {
+      const isActive = btn.dataset.mode === mode;
+      btn.classList.toggle("active", isActive);
+      btn.setAttribute("aria-selected", String(isActive));
+    }
+    $("filterPanel").classList.toggle("hidden", mode !== "practice" && mode !== "recite");
+    rebuildQueue({ preserveCurrentId: false, forceReshuffle: shuffle });
+    state.currentIndex = 0;
+    saveState();
+    renderCurrentView();
+    renderSheet();
+  }
+
+  function buildScopeBanner() {
+    if (state.customQueue) return null;
+    const isAll = state.filters.chapter === "all";
+    const ch = isAll ? null : CHAPTER_MAP.get(String(state.filters.chapter));
+    const wrap = el("div", { className: "scope-banner" });
+    const left = el("div");
+    if (isAll) {
+      left.appendChild(el("span", { className: "scope-banner-tag", text: "整体模式" }));
+      left.appendChild(el("span", { text: `全书全部章节 · 当前筛选 ${state.queueIds.length} 题` }));
+    } else if (ch) {
+      left.appendChild(el("span", { className: "scope-banner-tag", text: ch.set }));
+      left.appendChild(el("strong", { text: `${ch.name} · ${ch.title}` }));
+      left.appendChild(el("span", { text: `（${ch.pageRange} · 共 ${ch.count} 题）` }));
+    }
+    const actions = el("div", { className: "scope-banner-actions" });
+    if (!isAll) {
+      actions.appendChild(
+        el("button", {
+          type: "button",
+          className: "ghost-btn",
+          text: `切换到整体（${QUESTIONS.length}题）`,
+          onClick: () => startOverallPractice({ mode: state.mode === "recite" ? "recite" : "practice" }),
+        })
+      );
+    }
+    actions.appendChild(
+      el("button", {
+        type: "button",
+        className: "ghost-btn",
+        text: "← 章节总览",
+        onClick: () => setMode("chapters"),
+      })
+    );
+    wrap.appendChild(left);
+    wrap.appendChild(actions);
+    return wrap;
+  }
+
+  function renderChaptersView(container) {
+    const wrap = el("div", { className: "chapters-view" });
+    const total = QUESTIONS.length;
+    let doneTotal = 0;
+    let okTotal = 0;
+    let wrongTotal = 0;
+    let attemptsSum = 0;
+    let correctSum = 0;
+    for (const q of QUESTIONS) {
+      const r = getRecord(q.id);
+      if (r.attempts > 0) doneTotal += 1;
+      if (r.lastCorrect === true) okTotal += 1;
+      if (r.inWrongBook) wrongTotal += 1;
+      attemptsSum += r.attempts || 0;
+      correctSum += r.correctCount || 0;
+    }
+    const pct = total ? Math.round((doneTotal / total) * 100) : 0;
+    const acc = attemptsSum ? `${Math.round((correctSum / attemptsSum) * 100)}%` : "—";
+
+    const hero = el("section", { className: "chapters-hero" }, [
+      el("div", { className: "chapters-hero-top" }, [
+        el("div", {}, [
+          el("div", { className: "chapters-eyebrow", text: `WHOLE BANK · ${CHAPTERS.length} CHAPTERS · ${total} QUESTIONS` }),
+          el("h2", { text: "毛概 2023 版 · 整体刷题与分章总览" }),
+          el("p", { className: "chapters-hero-sub", text: "可一键进入全书 440 题整体刷题，也可按 2023 版教材 9 章分章突破。你的进度保存在本机浏览器。" }),
+        ]),
+        el("div", { className: "chapters-hero-metrics" }, [
+          el("span", { className: "ch-metric" }, ["总进度", el("strong", { text: `${doneTotal}/${total}` })]),
+          el("span", { className: "ch-metric is-ok" }, ["正确率", el("strong", { text: acc })]),
+          el("span", { className: "ch-metric is-err" }, ["错题本", el("strong", { text: String(wrongTotal) })]),
+        ]),
+      ]),
+      el("div", { className: "ch-progress-track" }, [
+        el("div", { className: "ch-progress-fill", style: `width:${pct}%` }),
+      ]),
+      el("div", { className: "chapters-hero-actions" }, [
+        el("button", { type: "button", className: "btn btn-primary", text: `整体顺序刷（${total}题）→`, onClick: () => startOverallPractice({ shuffle: false, status: "all", mode: "practice" }) }),
+        el("button", { type: "button", className: "btn", text: "整体随机乱序刷", onClick: () => startOverallPractice({ shuffle: true, status: "all", mode: "practice" }) }),
+        el("button", { type: "button", className: "btn", text: "仅刷未做题", onClick: () => startOverallPractice({ shuffle: false, status: "unseen", mode: "practice" }) }),
+        el("button", { type: "button", className: "btn", text: "去背题·闪卡", onClick: () => startOverallPractice({ shuffle: false, status: "all", mode: "recite" }) }),
+      ]),
+    ]);
+    wrap.appendChild(hero);
+
+    wrap.appendChild(
+      el("div", { className: "chapters-section-head" }, [
+        el("h3", { text: "按章节刷（2023版教材页码归档）" }),
+        el("span", { text: `共 ${CHAPTERS.length} 章 · 点击任意卡片直达本章` }),
+      ])
+    );
+
+    const grid = el("div", { className: "chapter-grid" });
+    for (const ch of CHAPTERS) {
+      const qs = QUESTIONS.filter((q) => q.chapterIndex === ch.index);
+      const done = qs.filter((q) => getRecord(q.id).attempts > 0).length;
+      const ok = qs.filter((q) => getRecord(q.id).lastCorrect === true).length;
+      const chPct = qs.length ? Math.round((done / qs.length) * 100) : 0;
+      const statusText = done === 0 ? "未开始" : done >= qs.length ? "已刷完" : "进行中";
+      const statusCls = done === 0 ? "" : done >= qs.length ? "done" : "doing";
+      const isActive = String(state.filters.chapter) === String(ch.index);
+
+      const card = el("button", {
+        type: "button",
+        className: `chapter-card ${isActive ? "is-active" : ""}`,
+        onClick: () => startChapterPractice(ch.index, "practice"),
+      }, [
+        el("div", { className: "chapter-card-top" }, [
+          el("span", { className: "chapter-set", text: `${ch.set} · ${ch.pageRange}` }),
+          el("span", { className: `chapter-status ${statusCls}`, text: statusText }),
+        ]),
+        el("span", { className: "chapter-short", text: ch.name }),
+        el("h4", { className: "chapter-title", text: ch.title }),
+        el("p", { className: "chapter-sub", text: ch.subtitle }),
+        el("div", { className: "ch-progress-track" }, [
+          el("div", { className: "ch-progress-fill", style: `width:${chPct}%` }),
+        ]),
+        el("div", { className: "chapter-foot" }, [
+          el("span", {}, [el("strong", { text: `${done}/${qs.length}` }), " 题"]),
+          el("span", { className: "ch-ok", text: `对 ${ok}` }),
+        ]),
+      ]);
+      grid.appendChild(card);
+    }
+    wrap.appendChild(grid);
+    container.appendChild(wrap);
+  }
+
   /* -------------------- Practice View -------------------- */
 
   function renderPracticeView(container) {
+    const scopeBanner = buildScopeBanner();
+    if (scopeBanner) container.appendChild(scopeBanner);
     const banner = buildCustomQueueBanner();
     if (banner) container.appendChild(banner);
     container.appendChild(buildPracticeToolbar());
@@ -966,6 +1161,8 @@
   /* -------------------- Recite / Flashcard View -------------------- */
 
   function renderReciteView(container) {
+    const scopeBanner = buildScopeBanner();
+    if (scopeBanner) container.appendChild(scopeBanner);
     const banner = buildCustomQueueBanner();
     if (banner) container.appendChild(banner);
 
@@ -2028,12 +2225,16 @@
       return;
     }
 
-    $("sheetTitle").textContent = "全题库答题卡";
+    const isChapterScoped = state.filters.chapter !== "all" && CHAPTER_MAP.has(String(state.filters.chapter)) && (state.mode === "practice" || state.mode === "recite") && !state.customQueue;
+    const activeChapter = isChapterScoped ? CHAPTER_MAP.get(String(state.filters.chapter)) : null;
+    $("sheetTitle").textContent = activeChapter ? `${activeChapter.name} · 答题卡` : "全题库答题卡";
     const activeSet = new Set(state.queueIds);
     const currentId = state.queueIds[state.currentIndex] || null;
+    const sheetPool = activeChapter ? QUESTIONS.filter((q) => q.chapterIndex === activeChapter.index) : QUESTIONS;
 
     for (const type of TYPE_ORDER) {
-      const qs = QUESTIONS.filter((q) => q.type === type);
+      const qs = sheetPool.filter((q) => q.type === type);
+      if (qs.length === 0) continue;
       const doneCount = qs.filter((q) => getRecord(q.id).attempts > 0).length;
       const groupWrap = el("div");
       groupWrap.appendChild(
@@ -2161,6 +2362,7 @@
 
   function resetFiltersStateOnly() {
     state.filters = {
+      chapter: "all",
       type: "all",
       status: "all",
       pagePreset: "all",
@@ -2180,12 +2382,15 @@
   }
 
   function syncFilterControlsFromState() {
+    populateChapterFilter();
     for (const c of document.querySelectorAll("#typeFilterGroup .chip")) {
       c.classList.toggle("active", c.dataset.type === state.filters.type);
     }
     for (const c of document.querySelectorAll("#pagePresetGroup .chip")) {
       c.classList.toggle("active", c.dataset.range === state.filters.pagePreset);
     }
+    const chSel = $("chapterFilter");
+    if (chSel) chSel.value = String(state.filters.chapter || "all");
     $("statusFilter").value = state.filters.status;
     $("searchInput").value = state.filters.keyword;
     $("pageMinInput").value = state.filters.pageMin ?? "";
@@ -2193,9 +2398,11 @@
   }
 
   function renderCurrentView() {
+    populateChapterFilter();
     const container = $("viewContainer");
     clearEl(container);
-    if (state.mode === "practice") renderPracticeView(container);
+    if (state.mode === "chapters") renderChaptersView(container);
+    else if (state.mode === "practice") renderPracticeView(container);
     else if (state.mode === "recite") renderReciteView(container);
     else if (state.mode === "wrong") renderWrongView(container);
     else renderExamView(container);
@@ -2366,6 +2573,21 @@
     });
 
     // Filters
+    const backBtn = $("backToChaptersBtn");
+    if (backBtn) {
+      backBtn.addEventListener("click", () => setMode("chapters"));
+    }
+    const chSel = $("chapterFilter");
+    if (chSel) {
+      chSel.addEventListener("change", (e) => {
+        state.customQueue = null;
+        state.filters.chapter = e.target.value;
+        rebuildQueue({ preserveCurrentId: false });
+        renderCurrentView();
+        renderSheet();
+      });
+    }
+
     for (const chip of document.querySelectorAll("#typeFilterGroup .chip")) {
       chip.addEventListener("click", () => {
         state.customQueue = null;

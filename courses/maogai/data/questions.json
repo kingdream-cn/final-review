@@ -19,7 +19,91 @@
     "duplicateOptionIds": [
       "single-049"
     ],
-    "mismatches": 0
+    "mismatches": 0,
+    "chapters": [
+      {
+        "index": 0,
+        "set": "SET 01",
+        "name": "导论",
+        "title": "马克思主义中国化时代化",
+        "subtitle": "马克思主义中国化时代化的提出、内涵与理论成果",
+        "pageRange": "P1–P14",
+        "count": 39
+      },
+      {
+        "index": 1,
+        "set": "SET 02",
+        "name": "第一章",
+        "title": "毛泽东思想及其历史地位",
+        "subtitle": "毛泽东思想的形成发展、主要内容与历史地位",
+        "pageRange": "P15–P38",
+        "count": 59
+      },
+      {
+        "index": 2,
+        "set": "SET 03",
+        "name": "第二章",
+        "title": "新民主主义革命理论",
+        "subtitle": "新民主主义革命的总路线、基本纲领与道路经验",
+        "pageRange": "P39–P66",
+        "count": 72
+      },
+      {
+        "index": 3,
+        "set": "SET 04",
+        "name": "第三章",
+        "title": "社会主义改造理论",
+        "subtitle": "新民主主义社会、过渡时期总路线与三大改造",
+        "pageRange": "P67–P92",
+        "count": 58
+      },
+      {
+        "index": 4,
+        "set": "SET 05",
+        "name": "第四章",
+        "title": "社会主义建设道路初步探索",
+        "subtitle": "《论十大关系》、正确处理人民内部矛盾与经验教训",
+        "pageRange": "P93–P118",
+        "count": 50
+      },
+      {
+        "index": 5,
+        "set": "SET 06",
+        "name": "第五章",
+        "title": "中国特色社会主义理论体系形成发展",
+        "subtitle": "中国特色社会主义理论体系的形成条件与接续发展",
+        "pageRange": "P119–P134",
+        "count": 10
+      },
+      {
+        "index": 6,
+        "set": "SET 07",
+        "name": "第六章",
+        "title": "邓小平理论",
+        "subtitle": "社会主义本质、初级阶段、改革开放与市场经济",
+        "pageRange": "P135–P189",
+        "count": 67
+      },
+      {
+        "index": 7,
+        "set": "SET 08",
+        "name": "第七章",
+        "title": "“三个代表”重要思想",
+        "subtitle": "始终代表先进生产力、先进文化与最广大人民根本利益",
+        "pageRange": "P190–P226",
+        "count": 40
+      },
+      {
+        "index": 8,
+        "set": "SET 09",
+        "name": "第八章",
+        "title": "科学发展观",
+        "subtitle": "以人为本、全面协调可持续与统筹兼顾",
+        "pageRange": "P227–P260",
+        "count": 45
+      }
+    ],
+    "chapterCount": 9
   },
   "questions": [
     {
@@ -49,7 +133,10 @@
       "answer": "D",
       "page": "P2",
       "pageStart": 2,
-      "globalIndex": 1
+      "globalIndex": 1,
+      "chapterIndex": 0,
+      "chapter": "导论",
+      "chapterTitle": "马克思主义中国化时代化"
     },
     {
       "id": "single-002",
@@ -78,7 +165,10 @@
       "answer": "C",
       "page": "P2",
       "pageStart": 2,
-      "globalIndex": 2
+      "globalIndex": 2,
+      "chapterIndex": 0,
+      "chapter": "导论",
+      "chapterTitle": "马克思主义中国化时代化"
     },
     {
       "id": "single-003",
@@ -107,7 +197,10 @@
       "answer": "C",
       "page": "P3",
       "pageStart": 3,
-      "globalIndex": 3
+      "globalIndex": 3,
+      "chapterIndex": 0,
+      "chapter": "导论",
+      "chapterTitle": "马克思主义中国化时代化"
     },
     {
       "id": "single-004",
@@ -136,7 +229,10 @@
       "answer": "A",
       "page": "P2",
       "pageStart": 2,
-      "globalIndex": 4
+      "globalIndex": 4,
+      "chapterIndex": 0,
+      "chapter": "导论",
+      "chapterTitle": "马克思主义中国化时代化"
     },
     {
       "id": "single-005",
@@ -165,7 +261,10 @@
       "answer": "A",
       "page": "P7",
       "pageStart": 7,
-      "globalIndex": 5
+      "globalIndex": 5,
+      "chapterIndex": 0,
+      "chapter": "导论",
+      "chapterTitle": "马克思主义中国化时代化"
     },
     {
       "id": "single-006",
@@ -194,7 +293,10 @@
       "answer": "C",
       "page": "P7",
       "pageStart": 7,
-      "globalIndex": 6
+      "globalIndex": 6,
+      "chapterIndex": 0,
+      "chapter": "导论",
+      "chapterTitle": "马克思主义中国化时代化"
     },
     {
       "id": "single-007",
@@ -223,7 +325,10 @@
       "answer": "C",
       "page": "P7",
       "pageStart": 7,
-      "globalIndex": 7
+      "globalIndex": 7,
+      "chapterIndex": 0,
+      "chapter": "导论",
+      "chapterTitle": "马克思主义中国化时代化"
     },
     {
       "id": "single-008",
@@ -252,7 +357,10 @@
       "answer": "D",
       "page": "P10",
       "pageStart": 10,
-      "globalIndex": 8
+      "globalIndex": 8,
+      "chapterIndex": 0,
+      "chapter": "导论",
+      "chapterTitle": "马克思主义中国化时代化"
     },
     {
       "id": "single-009",
@@ -281,7 +389,10 @@
       "answer": "A",
       "page": "P10",
       "pageStart": 10,
-      "globalIndex": 9
+      "globalIndex": 9,
+      "chapterIndex": 0,
+      "chapter": "导论",
+      "chapterTitle": "马克思主义中国化时代化"
     },
     {
       "id": "single-010",
@@ -310,7 +421,10 @@
       "answer": "C",
       "page": "P11",
       "pageStart": 11,
-      "globalIndex": 10
+      "globalIndex": 10,
+      "chapterIndex": 0,
+      "chapter": "导论",
+      "chapterTitle": "马克思主义中国化时代化"
     },
     {
       "id": "single-011",
@@ -339,7 +453,10 @@
       "answer": "C",
       "page": "P15",
       "pageStart": 15,
-      "globalIndex": 11
+      "globalIndex": 11,
+      "chapterIndex": 1,
+      "chapter": "第一章",
+      "chapterTitle": "毛泽东思想及其历史地位"
     },
     {
       "id": "single-012",
@@ -368,7 +485,10 @@
       "answer": "C",
       "page": "P16",
       "pageStart": 16,
-      "globalIndex": 12
+      "globalIndex": 12,
+      "chapterIndex": 1,
+      "chapter": "第一章",
+      "chapterTitle": "毛泽东思想及其历史地位"
     },
     {
       "id": "single-013",
@@ -397,7 +517,10 @@
       "answer": "A",
       "page": "P17",
       "pageStart": 17,
-      "globalIndex": 13
+      "globalIndex": 13,
+      "chapterIndex": 1,
+      "chapter": "第一章",
+      "chapterTitle": "毛泽东思想及其历史地位"
     },
     {
       "id": "single-014",
@@ -426,7 +549,10 @@
       "answer": "B",
       "page": "P17",
       "pageStart": 17,
-      "globalIndex": 14
+      "globalIndex": 14,
+      "chapterIndex": 1,
+      "chapter": "第一章",
+      "chapterTitle": "毛泽东思想及其历史地位"
     },
     {
       "id": "single-015",
@@ -455,7 +581,10 @@
       "answer": "B",
       "page": "P17",
       "pageStart": 17,
-      "globalIndex": 15
+      "globalIndex": 15,
+      "chapterIndex": 1,
+      "chapter": "第一章",
+      "chapterTitle": "毛泽东思想及其历史地位"
     },
     {
       "id": "single-016",
@@ -484,7 +613,10 @@
       "answer": "C",
       "page": "P18",
       "pageStart": 18,
-      "globalIndex": 16
+      "globalIndex": 16,
+      "chapterIndex": 1,
+      "chapter": "第一章",
+      "chapterTitle": "毛泽东思想及其历史地位"
     },
     {
       "id": "single-017",
@@ -513,7 +645,10 @@
       "answer": "D",
       "page": "P21",
       "pageStart": 21,
-      "globalIndex": 17
+      "globalIndex": 17,
+      "chapterIndex": 1,
+      "chapter": "第一章",
+      "chapterTitle": "毛泽东思想及其历史地位"
     },
     {
       "id": "single-018",
@@ -542,7 +677,10 @@
       "answer": "A",
       "page": "P26",
       "pageStart": 26,
-      "globalIndex": 18
+      "globalIndex": 18,
+      "chapterIndex": 1,
+      "chapter": "第一章",
+      "chapterTitle": "毛泽东思想及其历史地位"
     },
     {
       "id": "single-019",
@@ -571,7 +709,10 @@
       "answer": "D",
       "page": "P25",
       "pageStart": 25,
-      "globalIndex": 19
+      "globalIndex": 19,
+      "chapterIndex": 1,
+      "chapter": "第一章",
+      "chapterTitle": "毛泽东思想及其历史地位"
     },
     {
       "id": "single-020",
@@ -600,7 +741,10 @@
       "answer": "A",
       "page": "P29",
       "pageStart": 29,
-      "globalIndex": 20
+      "globalIndex": 20,
+      "chapterIndex": 1,
+      "chapter": "第一章",
+      "chapterTitle": "毛泽东思想及其历史地位"
     },
     {
       "id": "single-021",
@@ -629,7 +773,10 @@
       "answer": "B",
       "page": "P27",
       "pageStart": 27,
-      "globalIndex": 21
+      "globalIndex": 21,
+      "chapterIndex": 1,
+      "chapter": "第一章",
+      "chapterTitle": "毛泽东思想及其历史地位"
     },
     {
       "id": "single-022",
@@ -658,7 +805,10 @@
       "answer": "B",
       "page": "P36",
       "pageStart": 36,
-      "globalIndex": 22
+      "globalIndex": 22,
+      "chapterIndex": 1,
+      "chapter": "第一章",
+      "chapterTitle": "毛泽东思想及其历史地位"
     },
     {
       "id": "single-023",
@@ -687,7 +837,10 @@
       "answer": "A",
       "page": "P18",
       "pageStart": 18,
-      "globalIndex": 23
+      "globalIndex": 23,
+      "chapterIndex": 1,
+      "chapter": "第一章",
+      "chapterTitle": "毛泽东思想及其历史地位"
     },
     {
       "id": "single-024",
@@ -716,7 +869,10 @@
       "answer": "A",
       "page": "P20",
       "pageStart": 20,
-      "globalIndex": 24
+      "globalIndex": 24,
+      "chapterIndex": 1,
+      "chapter": "第一章",
+      "chapterTitle": "毛泽东思想及其历史地位"
     },
     {
       "id": "single-025",
@@ -745,7 +901,10 @@
       "answer": "A",
       "page": "P23",
       "pageStart": 23,
-      "globalIndex": 25
+      "globalIndex": 25,
+      "chapterIndex": 1,
+      "chapter": "第一章",
+      "chapterTitle": "毛泽东思想及其历史地位"
     },
     {
       "id": "single-026",
@@ -774,7 +933,10 @@
       "answer": "C",
       "page": "P18",
       "pageStart": 18,
-      "globalIndex": 26
+      "globalIndex": 26,
+      "chapterIndex": 1,
+      "chapter": "第一章",
+      "chapterTitle": "毛泽东思想及其历史地位"
     },
     {
       "id": "single-027",
@@ -803,7 +965,10 @@
       "answer": "B",
       "page": "P39",
       "pageStart": 39,
-      "globalIndex": 27
+      "globalIndex": 27,
+      "chapterIndex": 2,
+      "chapter": "第二章",
+      "chapterTitle": "新民主主义革命理论"
     },
     {
       "id": "single-028",
@@ -832,7 +997,10 @@
       "answer": "B",
       "page": "P41",
       "pageStart": 41,
-      "globalIndex": 28
+      "globalIndex": 28,
+      "chapterIndex": 2,
+      "chapter": "第二章",
+      "chapterTitle": "新民主主义革命理论"
     },
     {
       "id": "single-029",
@@ -861,7 +1029,10 @@
       "answer": "A",
       "page": "P41",
       "pageStart": 41,
-      "globalIndex": 29
+      "globalIndex": 29,
+      "chapterIndex": 2,
+      "chapter": "第二章",
+      "chapterTitle": "新民主主义革命理论"
     },
     {
       "id": "single-030",
@@ -890,7 +1061,10 @@
       "answer": "D",
       "page": "P42",
       "pageStart": 42,
-      "globalIndex": 30
+      "globalIndex": 30,
+      "chapterIndex": 2,
+      "chapter": "第二章",
+      "chapterTitle": "新民主主义革命理论"
     },
     {
       "id": "single-031",
@@ -919,7 +1093,10 @@
       "answer": "C",
       "page": "P45",
       "pageStart": 45,
-      "globalIndex": 31
+      "globalIndex": 31,
+      "chapterIndex": 2,
+      "chapter": "第二章",
+      "chapterTitle": "新民主主义革命理论"
     },
     {
       "id": "single-032",
@@ -948,7 +1125,10 @@
       "answer": "A",
       "page": "P46",
       "pageStart": 46,
-      "globalIndex": 32
+      "globalIndex": 32,
+      "chapterIndex": 2,
+      "chapter": "第二章",
+      "chapterTitle": "新民主主义革命理论"
     },
     {
       "id": "single-033",
@@ -977,7 +1157,10 @@
       "answer": "C",
       "page": "P46",
       "pageStart": 46,
-      "globalIndex": 33
+      "globalIndex": 33,
+      "chapterIndex": 2,
+      "chapter": "第二章",
+      "chapterTitle": "新民主主义革命理论"
     },
     {
       "id": "single-034",
@@ -1006,7 +1189,10 @@
       "answer": "A",
       "page": "P47",
       "pageStart": 47,
-      "globalIndex": 34
+      "globalIndex": 34,
+      "chapterIndex": 2,
+      "chapter": "第二章",
+      "chapterTitle": "新民主主义革命理论"
     },
     {
       "id": "single-035",
@@ -1035,7 +1221,10 @@
       "answer": "D",
       "page": "P48",
       "pageStart": 48,
-      "globalIndex": 35
+      "globalIndex": 35,
+      "chapterIndex": 2,
+      "chapter": "第二章",
+      "chapterTitle": "新民主主义革命理论"
     },
     {
       "id": "single-036",
@@ -1064,7 +1253,10 @@
       "answer": "A",
       "page": "P49",
       "pageStart": 49,
-      "globalIndex": 36
+      "globalIndex": 36,
+      "chapterIndex": 2,
+      "chapter": "第二章",
+      "chapterTitle": "新民主主义革命理论"
     },
     {
       "id": "single-037",
@@ -1093,7 +1285,10 @@
       "answer": "C",
       "page": "P49",
       "pageStart": 49,
-      "globalIndex": 37
+      "globalIndex": 37,
+      "chapterIndex": 2,
+      "chapter": "第二章",
+      "chapterTitle": "新民主主义革命理论"
     },
     {
       "id": "single-038",
@@ -1122,7 +1317,10 @@
       "answer": "D",
       "page": "P51",
       "pageStart": 51,
-      "globalIndex": 38
+      "globalIndex": 38,
+      "chapterIndex": 2,
+      "chapter": "第二章",
+      "chapterTitle": "新民主主义革命理论"
     },
     {
       "id": "single-039",
@@ -1151,7 +1349,10 @@
       "answer": "C",
       "page": "P50",
       "pageStart": 50,
-      "globalIndex": 39
+      "globalIndex": 39,
+      "chapterIndex": 2,
+      "chapter": "第二章",
+      "chapterTitle": "新民主主义革命理论"
     },
     {
       "id": "single-040",
@@ -1180,7 +1381,10 @@
       "answer": "B",
       "page": "P51",
       "pageStart": 51,
-      "globalIndex": 40
+      "globalIndex": 40,
+      "chapterIndex": 2,
+      "chapter": "第二章",
+      "chapterTitle": "新民主主义革命理论"
     },
     {
       "id": "single-041",
@@ -1209,7 +1413,10 @@
       "answer": "D",
       "page": "P52",
       "pageStart": 52,
-      "globalIndex": 41
+      "globalIndex": 41,
+      "chapterIndex": 2,
+      "chapter": "第二章",
+      "chapterTitle": "新民主主义革命理论"
     },
     {
       "id": "single-042",
@@ -1238,7 +1445,10 @@
       "answer": "D",
       "page": "P53",
       "pageStart": 53,
-      "globalIndex": 42
+      "globalIndex": 42,
+      "chapterIndex": 2,
+      "chapter": "第二章",
+      "chapterTitle": "新民主主义革命理论"
     },
     {
       "id": "single-043",
@@ -1267,7 +1477,10 @@
       "answer": "B",
       "page": "P53",
       "pageStart": 53,
-      "globalIndex": 43
+      "globalIndex": 43,
+      "chapterIndex": 2,
+      "chapter": "第二章",
+      "chapterTitle": "新民主主义革命理论"
     },
     {
       "id": "single-044",
@@ -1296,7 +1509,10 @@
       "answer": "A",
       "page": "P54",
       "pageStart": 54,
-      "globalIndex": 44
+      "globalIndex": 44,
+      "chapterIndex": 2,
+      "chapter": "第二章",
+      "chapterTitle": "新民主主义革命理论"
     },
     {
       "id": "single-045",
@@ -1325,7 +1541,10 @@
       "answer": "B",
       "page": "P57",
       "pageStart": 57,
-      "globalIndex": 45
+      "globalIndex": 45,
+      "chapterIndex": 2,
+      "chapter": "第二章",
+      "chapterTitle": "新民主主义革命理论"
     },
     {
       "id": "single-046",
@@ -1354,7 +1573,10 @@
       "answer": "B",
       "page": "P58",
       "pageStart": 58,
-      "globalIndex": 46
+      "globalIndex": 46,
+      "chapterIndex": 2,
+      "chapter": "第二章",
+      "chapterTitle": "新民主主义革命理论"
     },
     {
       "id": "single-047",
@@ -1383,7 +1605,10 @@
       "answer": "C",
       "page": "P63",
       "pageStart": 63,
-      "globalIndex": 47
+      "globalIndex": 47,
+      "chapterIndex": 2,
+      "chapter": "第二章",
+      "chapterTitle": "新民主主义革命理论"
     },
     {
       "id": "single-048",
@@ -1412,7 +1637,10 @@
       "answer": "B",
       "page": "P60",
       "pageStart": 60,
-      "globalIndex": 48
+      "globalIndex": 48,
+      "chapterIndex": 2,
+      "chapter": "第二章",
+      "chapterTitle": "新民主主义革命理论"
     },
     {
       "id": "single-049",
@@ -1442,7 +1670,10 @@
       "page": "P64",
       "pageStart": 64,
       "globalIndex": 49,
-      "sourceNote": "原题库 C、D 选项文字重复，按原稿保留"
+      "sourceNote": "原题库 C、D 选项文字重复，按原稿保留",
+      "chapterIndex": 2,
+      "chapter": "第二章",
+      "chapterTitle": "新民主主义革命理论"
     },
     {
       "id": "single-050",
@@ -1471,7 +1702,10 @@
       "answer": "C",
       "page": "P65",
       "pageStart": 65,
-      "globalIndex": 50
+      "globalIndex": 50,
+      "chapterIndex": 2,
+      "chapter": "第二章",
+      "chapterTitle": "新民主主义革命理论"
     },
     {
       "id": "single-051",
@@ -1500,7 +1734,10 @@
       "answer": "B",
       "page": "P67",
       "pageStart": 67,
-      "globalIndex": 51
+      "globalIndex": 51,
+      "chapterIndex": 3,
+      "chapter": "第三章",
+      "chapterTitle": "社会主义改造理论"
     },
     {
       "id": "single-052",
@@ -1529,7 +1766,10 @@
       "answer": "A",
       "page": "P69",
       "pageStart": 69,
-      "globalIndex": 52
+      "globalIndex": 52,
+      "chapterIndex": 3,
+      "chapter": "第三章",
+      "chapterTitle": "社会主义改造理论"
     },
     {
       "id": "single-053",
@@ -1558,7 +1798,10 @@
       "answer": "B",
       "page": "P67",
       "pageStart": 67,
-      "globalIndex": 53
+      "globalIndex": 53,
+      "chapterIndex": 3,
+      "chapter": "第三章",
+      "chapterTitle": "社会主义改造理论"
     },
     {
       "id": "single-054",
@@ -1587,7 +1830,10 @@
       "answer": "A",
       "page": "P83",
       "pageStart": 83,
-      "globalIndex": 54
+      "globalIndex": 54,
+      "chapterIndex": 3,
+      "chapter": "第三章",
+      "chapterTitle": "社会主义改造理论"
     },
     {
       "id": "single-055",
@@ -1616,7 +1862,10 @@
       "answer": "A",
       "page": "P72",
       "pageStart": 72,
-      "globalIndex": 55
+      "globalIndex": 55,
+      "chapterIndex": 3,
+      "chapter": "第三章",
+      "chapterTitle": "社会主义改造理论"
     },
     {
       "id": "single-056",
@@ -1645,7 +1894,10 @@
       "answer": "D",
       "page": "P78",
       "pageStart": 78,
-      "globalIndex": 56
+      "globalIndex": 56,
+      "chapterIndex": 3,
+      "chapter": "第三章",
+      "chapterTitle": "社会主义改造理论"
     },
     {
       "id": "single-057",
@@ -1674,7 +1926,10 @@
       "answer": "A",
       "page": "P79",
       "pageStart": 79,
-      "globalIndex": 57
+      "globalIndex": 57,
+      "chapterIndex": 3,
+      "chapter": "第三章",
+      "chapterTitle": "社会主义改造理论"
     },
     {
       "id": "single-058",
@@ -1703,7 +1958,10 @@
       "answer": "A",
       "page": "P79",
       "pageStart": 79,
-      "globalIndex": 58
+      "globalIndex": 58,
+      "chapterIndex": 3,
+      "chapter": "第三章",
+      "chapterTitle": "社会主义改造理论"
     },
     {
       "id": "single-059",
@@ -1732,7 +1990,10 @@
       "answer": "B",
       "page": "P80",
       "pageStart": 80,
-      "globalIndex": 59
+      "globalIndex": 59,
+      "chapterIndex": 3,
+      "chapter": "第三章",
+      "chapterTitle": "社会主义改造理论"
     },
     {
       "id": "single-060",
@@ -1761,7 +2022,10 @@
       "answer": "C",
       "page": "P82",
       "pageStart": 82,
-      "globalIndex": 60
+      "globalIndex": 60,
+      "chapterIndex": 3,
+      "chapter": "第三章",
+      "chapterTitle": "社会主义改造理论"
     },
     {
       "id": "single-061",
@@ -1790,7 +2054,10 @@
       "answer": "B",
       "page": "P70",
       "pageStart": 70,
-      "globalIndex": 61
+      "globalIndex": 61,
+      "chapterIndex": 3,
+      "chapter": "第三章",
+      "chapterTitle": "社会主义改造理论"
     },
     {
       "id": "single-062",
@@ -1819,7 +2086,10 @@
       "answer": "A",
       "page": "P68",
       "pageStart": 68,
-      "globalIndex": 62
+      "globalIndex": 62,
+      "chapterIndex": 3,
+      "chapter": "第三章",
+      "chapterTitle": "社会主义改造理论"
     },
     {
       "id": "single-063",
@@ -1848,7 +2118,10 @@
       "answer": "D",
       "page": "P87",
       "pageStart": 87,
-      "globalIndex": 63
+      "globalIndex": 63,
+      "chapterIndex": 3,
+      "chapter": "第三章",
+      "chapterTitle": "社会主义改造理论"
     },
     {
       "id": "single-064",
@@ -1877,7 +2150,10 @@
       "answer": "D",
       "page": "P90",
       "pageStart": 90,
-      "globalIndex": 64
+      "globalIndex": 64,
+      "chapterIndex": 3,
+      "chapter": "第三章",
+      "chapterTitle": "社会主义改造理论"
     },
     {
       "id": "single-065",
@@ -1906,7 +2182,10 @@
       "answer": "D",
       "page": "P81",
       "pageStart": 81,
-      "globalIndex": 65
+      "globalIndex": 65,
+      "chapterIndex": 3,
+      "chapter": "第三章",
+      "chapterTitle": "社会主义改造理论"
     },
     {
       "id": "single-066",
@@ -1935,7 +2214,10 @@
       "answer": "C",
       "page": "P68",
       "pageStart": 68,
-      "globalIndex": 66
+      "globalIndex": 66,
+      "chapterIndex": 3,
+      "chapter": "第三章",
+      "chapterTitle": "社会主义改造理论"
     },
     {
       "id": "single-067",
@@ -1964,7 +2246,10 @@
       "answer": "A",
       "page": "P77",
       "pageStart": 77,
-      "globalIndex": 67
+      "globalIndex": 67,
+      "chapterIndex": 3,
+      "chapter": "第三章",
+      "chapterTitle": "社会主义改造理论"
     },
     {
       "id": "single-068",
@@ -1993,7 +2278,10 @@
       "answer": "A",
       "page": "P94",
       "pageStart": 94,
-      "globalIndex": 68
+      "globalIndex": 68,
+      "chapterIndex": 4,
+      "chapter": "第四章",
+      "chapterTitle": "社会主义建设道路初步探索"
     },
     {
       "id": "single-069",
@@ -2022,7 +2310,10 @@
       "answer": "D",
       "page": "P94",
       "pageStart": 94,
-      "globalIndex": 69
+      "globalIndex": 69,
+      "chapterIndex": 4,
+      "chapter": "第四章",
+      "chapterTitle": "社会主义建设道路初步探索"
     },
     {
       "id": "single-070",
@@ -2051,7 +2342,10 @@
       "answer": "B",
       "page": "P98",
       "pageStart": 98,
-      "globalIndex": 70
+      "globalIndex": 70,
+      "chapterIndex": 4,
+      "chapter": "第四章",
+      "chapterTitle": "社会主义建设道路初步探索"
     },
     {
       "id": "single-071",
@@ -2080,7 +2374,10 @@
       "answer": "B",
       "page": "P103",
       "pageStart": 103,
-      "globalIndex": 71
+      "globalIndex": 71,
+      "chapterIndex": 4,
+      "chapter": "第四章",
+      "chapterTitle": "社会主义建设道路初步探索"
     },
     {
       "id": "single-072",
@@ -2109,7 +2406,10 @@
       "answer": "A",
       "page": "P94",
       "pageStart": 94,
-      "globalIndex": 72
+      "globalIndex": 72,
+      "chapterIndex": 4,
+      "chapter": "第四章",
+      "chapterTitle": "社会主义建设道路初步探索"
     },
     {
       "id": "single-073",
@@ -2138,7 +2438,10 @@
       "answer": "A",
       "page": "P97",
       "pageStart": 97,
-      "globalIndex": 73
+      "globalIndex": 73,
+      "chapterIndex": 4,
+      "chapter": "第四章",
+      "chapterTitle": "社会主义建设道路初步探索"
     },
     {
       "id": "single-074",
@@ -2167,7 +2470,10 @@
       "answer": "C",
       "page": "P99",
       "pageStart": 99,
-      "globalIndex": 74
+      "globalIndex": 74,
+      "chapterIndex": 4,
+      "chapter": "第四章",
+      "chapterTitle": "社会主义建设道路初步探索"
     },
     {
       "id": "single-075",
@@ -2196,7 +2502,10 @@
       "answer": "D",
       "page": "P102",
       "pageStart": 102,
-      "globalIndex": 75
+      "globalIndex": 75,
+      "chapterIndex": 4,
+      "chapter": "第四章",
+      "chapterTitle": "社会主义建设道路初步探索"
     },
     {
       "id": "single-076",
@@ -2225,7 +2534,10 @@
       "answer": "C",
       "page": "P103",
       "pageStart": 103,
-      "globalIndex": 76
+      "globalIndex": 76,
+      "chapterIndex": 4,
+      "chapter": "第四章",
+      "chapterTitle": "社会主义建设道路初步探索"
     },
     {
       "id": "single-077",
@@ -2254,7 +2566,10 @@
       "answer": "D",
       "page": "P105",
       "pageStart": 105,
-      "globalIndex": 77
+      "globalIndex": 77,
+      "chapterIndex": 4,
+      "chapter": "第四章",
+      "chapterTitle": "社会主义建设道路初步探索"
     },
     {
       "id": "single-078",
@@ -2283,7 +2598,10 @@
       "answer": "B",
       "page": "P106",
       "pageStart": 106,
-      "globalIndex": 78
+      "globalIndex": 78,
+      "chapterIndex": 4,
+      "chapter": "第四章",
+      "chapterTitle": "社会主义建设道路初步探索"
     },
     {
       "id": "single-079",
@@ -2312,7 +2630,10 @@
       "answer": "B",
       "page": "P110",
       "pageStart": 110,
-      "globalIndex": 79
+      "globalIndex": 79,
+      "chapterIndex": 4,
+      "chapter": "第四章",
+      "chapterTitle": "社会主义建设道路初步探索"
     },
     {
       "id": "single-080",
@@ -2341,7 +2662,10 @@
       "answer": "B",
       "page": "P116",
       "pageStart": 116,
-      "globalIndex": 80
+      "globalIndex": 80,
+      "chapterIndex": 4,
+      "chapter": "第四章",
+      "chapterTitle": "社会主义建设道路初步探索"
     },
     {
       "id": "single-081",
@@ -2370,7 +2694,10 @@
       "answer": "A",
       "page": "P101",
       "pageStart": 101,
-      "globalIndex": 81
+      "globalIndex": 81,
+      "chapterIndex": 4,
+      "chapter": "第四章",
+      "chapterTitle": "社会主义建设道路初步探索"
     },
     {
       "id": "single-082",
@@ -2399,7 +2726,10 @@
       "answer": "B",
       "page": "P113",
       "pageStart": 113,
-      "globalIndex": 82
+      "globalIndex": 82,
+      "chapterIndex": 4,
+      "chapter": "第四章",
+      "chapterTitle": "社会主义建设道路初步探索"
     },
     {
       "id": "single-083",
@@ -2428,7 +2758,10 @@
       "answer": "C",
       "page": "P123",
       "pageStart": 123,
-      "globalIndex": 83
+      "globalIndex": 83,
+      "chapterIndex": 5,
+      "chapter": "第五章",
+      "chapterTitle": "中国特色社会主义理论体系形成发展"
     },
     {
       "id": "single-084",
@@ -2457,7 +2790,10 @@
       "answer": "A",
       "page": "P124",
       "pageStart": 124,
-      "globalIndex": 84
+      "globalIndex": 84,
+      "chapterIndex": 5,
+      "chapter": "第五章",
+      "chapterTitle": "中国特色社会主义理论体系形成发展"
     },
     {
       "id": "single-085",
@@ -2486,7 +2822,10 @@
       "answer": "C",
       "page": "P127",
       "pageStart": 127,
-      "globalIndex": 85
+      "globalIndex": 85,
+      "chapterIndex": 5,
+      "chapter": "第五章",
+      "chapterTitle": "中国特色社会主义理论体系形成发展"
     },
     {
       "id": "single-086",
@@ -2515,7 +2854,10 @@
       "answer": "B",
       "page": "P135",
       "pageStart": 135,
-      "globalIndex": 86
+      "globalIndex": 86,
+      "chapterIndex": 6,
+      "chapter": "第六章",
+      "chapterTitle": "邓小平理论"
     },
     {
       "id": "single-087",
@@ -2544,7 +2886,10 @@
       "answer": "C",
       "page": "P135",
       "pageStart": 135,
-      "globalIndex": 87
+      "globalIndex": 87,
+      "chapterIndex": 6,
+      "chapter": "第六章",
+      "chapterTitle": "邓小平理论"
     },
     {
       "id": "single-088",
@@ -2573,7 +2918,10 @@
       "answer": "B",
       "page": "P136",
       "pageStart": 136,
-      "globalIndex": 88
+      "globalIndex": 88,
+      "chapterIndex": 6,
+      "chapter": "第六章",
+      "chapterTitle": "邓小平理论"
     },
     {
       "id": "single-089",
@@ -2602,7 +2950,10 @@
       "answer": "B",
       "page": "P137",
       "pageStart": 137,
-      "globalIndex": 89
+      "globalIndex": 89,
+      "chapterIndex": 6,
+      "chapter": "第六章",
+      "chapterTitle": "邓小平理论"
     },
     {
       "id": "single-090",
@@ -2631,7 +2982,10 @@
       "answer": "C",
       "page": "P140",
       "pageStart": 140,
-      "globalIndex": 90
+      "globalIndex": 90,
+      "chapterIndex": 6,
+      "chapter": "第六章",
+      "chapterTitle": "邓小平理论"
     },
     {
       "id": "single-091",
@@ -2660,7 +3014,10 @@
       "answer": "B",
       "page": "P141",
       "pageStart": 141,
-      "globalIndex": 91
+      "globalIndex": 91,
+      "chapterIndex": 6,
+      "chapter": "第六章",
+      "chapterTitle": "邓小平理论"
     },
     {
       "id": "single-092",
@@ -2689,7 +3046,10 @@
       "answer": "C",
       "page": "P147",
       "pageStart": 147,
-      "globalIndex": 92
+      "globalIndex": 92,
+      "chapterIndex": 6,
+      "chapter": "第六章",
+      "chapterTitle": "邓小平理论"
     },
     {
       "id": "single-093",
@@ -2718,7 +3078,10 @@
       "answer": "D",
       "page": "P170",
       "pageStart": 170,
-      "globalIndex": 93
+      "globalIndex": 93,
+      "chapterIndex": 6,
+      "chapter": "第六章",
+      "chapterTitle": "邓小平理论"
     },
     {
       "id": "single-094",
@@ -2747,7 +3110,10 @@
       "answer": "D",
       "page": "P150",
       "pageStart": 150,
-      "globalIndex": 94
+      "globalIndex": 94,
+      "chapterIndex": 6,
+      "chapter": "第六章",
+      "chapterTitle": "邓小平理论"
     },
     {
       "id": "single-095",
@@ -2776,7 +3142,10 @@
       "answer": "B",
       "page": "P154",
       "pageStart": 154,
-      "globalIndex": 95
+      "globalIndex": 95,
+      "chapterIndex": 6,
+      "chapter": "第六章",
+      "chapterTitle": "邓小平理论"
     },
     {
       "id": "single-096",
@@ -2805,7 +3174,10 @@
       "answer": "B",
       "page": "P153",
       "pageStart": 153,
-      "globalIndex": 96
+      "globalIndex": 96,
+      "chapterIndex": 6,
+      "chapter": "第六章",
+      "chapterTitle": "邓小平理论"
     },
     {
       "id": "single-097",
@@ -2834,7 +3206,10 @@
       "answer": "D",
       "page": "P151",
       "pageStart": 151,
-      "globalIndex": 97
+      "globalIndex": 97,
+      "chapterIndex": 6,
+      "chapter": "第六章",
+      "chapterTitle": "邓小平理论"
     },
     {
       "id": "single-098",
@@ -2863,7 +3238,10 @@
       "answer": "C",
       "page": "P159",
       "pageStart": 159,
-      "globalIndex": 98
+      "globalIndex": 98,
+      "chapterIndex": 6,
+      "chapter": "第六章",
+      "chapterTitle": "邓小平理论"
     },
     {
       "id": "single-099",
@@ -2892,7 +3270,10 @@
       "answer": "B",
       "page": "P155",
       "pageStart": 155,
-      "globalIndex": 99
+      "globalIndex": 99,
+      "chapterIndex": 6,
+      "chapter": "第六章",
+      "chapterTitle": "邓小平理论"
     },
     {
       "id": "single-100",
@@ -2921,7 +3302,10 @@
       "answer": "A",
       "page": "P168",
       "pageStart": 168,
-      "globalIndex": 100
+      "globalIndex": 100,
+      "chapterIndex": 6,
+      "chapter": "第六章",
+      "chapterTitle": "邓小平理论"
     },
     {
       "id": "single-101",
@@ -2950,7 +3334,10 @@
       "answer": "C",
       "page": "P160",
       "pageStart": 160,
-      "globalIndex": 101
+      "globalIndex": 101,
+      "chapterIndex": 6,
+      "chapter": "第六章",
+      "chapterTitle": "邓小平理论"
     },
     {
       "id": "single-102",
@@ -2979,7 +3366,10 @@
       "answer": "D",
       "page": "P167",
       "pageStart": 167,
-      "globalIndex": 102
+      "globalIndex": 102,
+      "chapterIndex": 6,
+      "chapter": "第六章",
+      "chapterTitle": "邓小平理论"
     },
     {
       "id": "single-103",
@@ -3008,7 +3398,10 @@
       "answer": "B",
       "page": "P191",
       "pageStart": 191,
-      "globalIndex": 103
+      "globalIndex": 103,
+      "chapterIndex": 7,
+      "chapter": "第七章",
+      "chapterTitle": "“三个代表”重要思想"
     },
     {
       "id": "single-104",
@@ -3037,7 +3430,10 @@
       "answer": "B",
       "page": "P193",
       "pageStart": 193,
-      "globalIndex": 104
+      "globalIndex": 104,
+      "chapterIndex": 7,
+      "chapter": "第七章",
+      "chapterTitle": "“三个代表”重要思想"
     },
     {
       "id": "single-105",
@@ -3066,7 +3462,10 @@
       "answer": "A",
       "page": "P201",
       "pageStart": 201,
-      "globalIndex": 105
+      "globalIndex": 105,
+      "chapterIndex": 7,
+      "chapter": "第七章",
+      "chapterTitle": "“三个代表”重要思想"
     },
     {
       "id": "single-106",
@@ -3095,7 +3494,10 @@
       "answer": "A",
       "page": "P206",
       "pageStart": 206,
-      "globalIndex": 106
+      "globalIndex": 106,
+      "chapterIndex": 7,
+      "chapter": "第七章",
+      "chapterTitle": "“三个代表”重要思想"
     },
     {
       "id": "single-107",
@@ -3124,7 +3526,10 @@
       "answer": "D",
       "page": "P201",
       "pageStart": 201,
-      "globalIndex": 107
+      "globalIndex": 107,
+      "chapterIndex": 7,
+      "chapter": "第七章",
+      "chapterTitle": "“三个代表”重要思想"
     },
     {
       "id": "single-108",
@@ -3153,7 +3558,10 @@
       "answer": "A",
       "page": "P201",
       "pageStart": 201,
-      "globalIndex": 108
+      "globalIndex": 108,
+      "chapterIndex": 7,
+      "chapter": "第七章",
+      "chapterTitle": "“三个代表”重要思想"
     },
     {
       "id": "single-109",
@@ -3182,7 +3590,10 @@
       "answer": "C",
       "page": "P194",
       "pageStart": 194,
-      "globalIndex": 109
+      "globalIndex": 109,
+      "chapterIndex": 7,
+      "chapter": "第七章",
+      "chapterTitle": "“三个代表”重要思想"
     },
     {
       "id": "single-110",
@@ -3211,7 +3622,10 @@
       "answer": "B",
       "page": "P217",
       "pageStart": 217,
-      "globalIndex": 110
+      "globalIndex": 110,
+      "chapterIndex": 7,
+      "chapter": "第七章",
+      "chapterTitle": "“三个代表”重要思想"
     },
     {
       "id": "single-111",
@@ -3240,7 +3654,10 @@
       "answer": "A",
       "page": "P191",
       "pageStart": 191,
-      "globalIndex": 111
+      "globalIndex": 111,
+      "chapterIndex": 7,
+      "chapter": "第七章",
+      "chapterTitle": "“三个代表”重要思想"
     },
     {
       "id": "single-112",
@@ -3269,7 +3686,10 @@
       "answer": "B",
       "page": "P195",
       "pageStart": 195,
-      "globalIndex": 112
+      "globalIndex": 112,
+      "chapterIndex": 7,
+      "chapter": "第七章",
+      "chapterTitle": "“三个代表”重要思想"
     },
     {
       "id": "single-113",
@@ -3298,7 +3718,10 @@
       "answer": "D",
       "page": "P191",
       "pageStart": 191,
-      "globalIndex": 113
+      "globalIndex": 113,
+      "chapterIndex": 7,
+      "chapter": "第七章",
+      "chapterTitle": "“三个代表”重要思想"
     },
     {
       "id": "single-114",
@@ -3327,7 +3750,10 @@
       "answer": "B",
       "page": "P206",
       "pageStart": 206,
-      "globalIndex": 114
+      "globalIndex": 114,
+      "chapterIndex": 7,
+      "chapter": "第七章",
+      "chapterTitle": "“三个代表”重要思想"
     },
     {
       "id": "single-115",
@@ -3356,7 +3782,10 @@
       "answer": "A",
       "page": "P229",
       "pageStart": 229,
-      "globalIndex": 115
+      "globalIndex": 115,
+      "chapterIndex": 8,
+      "chapter": "第八章",
+      "chapterTitle": "科学发展观"
     },
     {
       "id": "single-116",
@@ -3385,7 +3814,10 @@
       "answer": "A",
       "page": "P238",
       "pageStart": 238,
-      "globalIndex": 116
+      "globalIndex": 116,
+      "chapterIndex": 8,
+      "chapter": "第八章",
+      "chapterTitle": "科学发展观"
     },
     {
       "id": "single-117",
@@ -3414,7 +3846,10 @@
       "answer": "D",
       "page": "P237",
       "pageStart": 237,
-      "globalIndex": 117
+      "globalIndex": 117,
+      "chapterIndex": 8,
+      "chapter": "第八章",
+      "chapterTitle": "科学发展观"
     },
     {
       "id": "single-118",
@@ -3443,7 +3878,10 @@
       "answer": "B",
       "page": "P237",
       "pageStart": 237,
-      "globalIndex": 118
+      "globalIndex": 118,
+      "chapterIndex": 8,
+      "chapter": "第八章",
+      "chapterTitle": "科学发展观"
     },
     {
       "id": "single-119",
@@ -3472,7 +3910,10 @@
       "answer": "D",
       "page": "P237",
       "pageStart": 237,
-      "globalIndex": 119
+      "globalIndex": 119,
+      "chapterIndex": 8,
+      "chapter": "第八章",
+      "chapterTitle": "科学发展观"
     },
     {
       "id": "single-120",
@@ -3501,7 +3942,10 @@
       "answer": "B",
       "page": "P240",
       "pageStart": 240,
-      "globalIndex": 120
+      "globalIndex": 120,
+      "chapterIndex": 8,
+      "chapter": "第八章",
+      "chapterTitle": "科学发展观"
     },
     {
       "id": "single-121",
@@ -3530,7 +3974,10 @@
       "answer": "A",
       "page": "P242",
       "pageStart": 242,
-      "globalIndex": 121
+      "globalIndex": 121,
+      "chapterIndex": 8,
+      "chapter": "第八章",
+      "chapterTitle": "科学发展观"
     },
     {
       "id": "single-122",
@@ -3559,7 +4006,10 @@
       "answer": "A",
       "page": "P249",
       "pageStart": 249,
-      "globalIndex": 122
+      "globalIndex": 122,
+      "chapterIndex": 8,
+      "chapter": "第八章",
+      "chapterTitle": "科学发展观"
     },
     {
       "id": "single-123",
@@ -3588,7 +4038,10 @@
       "answer": "B",
       "page": "P249",
       "pageStart": 249,
-      "globalIndex": 123
+      "globalIndex": 123,
+      "chapterIndex": 8,
+      "chapter": "第八章",
+      "chapterTitle": "科学发展观"
     },
     {
       "id": "single-124",
@@ -3617,7 +4070,10 @@
       "answer": "A",
       "page": "P252",
       "pageStart": 252,
-      "globalIndex": 124
+      "globalIndex": 124,
+      "chapterIndex": 8,
+      "chapter": "第八章",
+      "chapterTitle": "科学发展观"
     },
     {
       "id": "single-125",
@@ -3646,7 +4102,10 @@
       "answer": "B",
       "page": "P255",
       "pageStart": 255,
-      "globalIndex": 125
+      "globalIndex": 125,
+      "chapterIndex": 8,
+      "chapter": "第八章",
+      "chapterTitle": "科学发展观"
     },
     {
       "id": "single-126",
@@ -3675,7 +4134,10 @@
       "answer": "B",
       "page": "P258",
       "pageStart": 258,
-      "globalIndex": 126
+      "globalIndex": 126,
+      "chapterIndex": 8,
+      "chapter": "第八章",
+      "chapterTitle": "科学发展观"
     },
     {
       "id": "single-127",
@@ -3704,7 +4166,10 @@
       "answer": "B",
       "page": "P239",
       "pageStart": 239,
-      "globalIndex": 127
+      "globalIndex": 127,
+      "chapterIndex": 8,
+      "chapter": "第八章",
+      "chapterTitle": "科学发展观"
     },
     {
       "id": "multiple-001",
@@ -3733,7 +4198,10 @@
       "answer": "ABD",
       "page": "P9",
       "pageStart": 9,
-      "globalIndex": 128
+      "globalIndex": 128,
+      "chapterIndex": 0,
+      "chapter": "导论",
+      "chapterTitle": "马克思主义中国化时代化"
     },
     {
       "id": "multiple-002",
@@ -3762,7 +4230,10 @@
       "answer": "ABC",
       "page": "P11",
       "pageStart": 11,
-      "globalIndex": 129
+      "globalIndex": 129,
+      "chapterIndex": 0,
+      "chapter": "导论",
+      "chapterTitle": "马克思主义中国化时代化"
     },
     {
       "id": "multiple-003",
@@ -3791,7 +4262,10 @@
       "answer": "ABC",
       "page": "P10、11",
       "pageStart": 10,
-      "globalIndex": 130
+      "globalIndex": 130,
+      "chapterIndex": 0,
+      "chapter": "导论",
+      "chapterTitle": "马克思主义中国化时代化"
     },
     {
       "id": "multiple-004",
@@ -3820,7 +4294,10 @@
       "answer": "ABC",
       "page": "P10",
       "pageStart": 10,
-      "globalIndex": 131
+      "globalIndex": 131,
+      "chapterIndex": 0,
+      "chapter": "导论",
+      "chapterTitle": "马克思主义中国化时代化"
     },
     {
       "id": "multiple-005",
@@ -3849,7 +4326,10 @@
       "answer": "AB",
       "page": "P7",
       "pageStart": 7,
-      "globalIndex": 132
+      "globalIndex": 132,
+      "chapterIndex": 0,
+      "chapter": "导论",
+      "chapterTitle": "马克思主义中国化时代化"
     },
     {
       "id": "multiple-006",
@@ -3878,7 +4358,10 @@
       "answer": "ABC",
       "page": "P5",
       "pageStart": 5,
-      "globalIndex": 133
+      "globalIndex": 133,
+      "chapterIndex": 0,
+      "chapter": "导论",
+      "chapterTitle": "马克思主义中国化时代化"
     },
     {
       "id": "multiple-007",
@@ -3907,7 +4390,10 @@
       "answer": "ABCD",
       "page": "P5",
       "pageStart": 5,
-      "globalIndex": 134
+      "globalIndex": 134,
+      "chapterIndex": 0,
+      "chapter": "导论",
+      "chapterTitle": "马克思主义中国化时代化"
     },
     {
       "id": "multiple-008",
@@ -3936,7 +4422,10 @@
       "answer": "AB",
       "page": "P7",
       "pageStart": 7,
-      "globalIndex": 135
+      "globalIndex": 135,
+      "chapterIndex": 0,
+      "chapter": "导论",
+      "chapterTitle": "马克思主义中国化时代化"
     },
     {
       "id": "multiple-009",
@@ -3965,7 +4454,10 @@
       "answer": "BC",
       "page": "P8",
       "pageStart": 8,
-      "globalIndex": 136
+      "globalIndex": 136,
+      "chapterIndex": 0,
+      "chapter": "导论",
+      "chapterTitle": "马克思主义中国化时代化"
     },
     {
       "id": "multiple-010",
@@ -3994,7 +4486,10 @@
       "answer": "ABC",
       "page": "P17",
       "pageStart": 17,
-      "globalIndex": 137
+      "globalIndex": 137,
+      "chapterIndex": 1,
+      "chapter": "第一章",
+      "chapterTitle": "毛泽东思想及其历史地位"
     },
     {
       "id": "multiple-011",
@@ -4023,7 +4518,10 @@
       "answer": "ABC",
       "page": "P18",
       "pageStart": 18,
-      "globalIndex": 138
+      "globalIndex": 138,
+      "chapterIndex": 1,
+      "chapter": "第一章",
+      "chapterTitle": "毛泽东思想及其历史地位"
     },
     {
       "id": "multiple-012",
@@ -4052,7 +4550,10 @@
       "answer": "ABCD",
       "page": "P20-26",
       "pageStart": 20,
-      "globalIndex": 139
+      "globalIndex": 139,
+      "chapterIndex": 1,
+      "chapter": "第一章",
+      "chapterTitle": "毛泽东思想及其历史地位"
     },
     {
       "id": "multiple-013",
@@ -4082,7 +4583,10 @@
       "page": "",
       "pageStart": null,
       "globalIndex": 140,
-      "sourceNote": "原题库未标注教材页码"
+      "sourceNote": "原题库未标注教材页码",
+      "chapterIndex": 2,
+      "chapter": "第二章",
+      "chapterTitle": "新民主主义革命理论"
     },
     {
       "id": "multiple-014",
@@ -4111,7 +4615,10 @@
       "answer": "AD",
       "page": "P32-37",
       "pageStart": 32,
-      "globalIndex": 141
+      "globalIndex": 141,
+      "chapterIndex": 1,
+      "chapter": "第一章",
+      "chapterTitle": "毛泽东思想及其历史地位"
     },
     {
       "id": "multiple-015",
@@ -4140,7 +4647,10 @@
       "answer": "ABC",
       "page": "P27-28",
       "pageStart": 27,
-      "globalIndex": 142
+      "globalIndex": 142,
+      "chapterIndex": 1,
+      "chapter": "第一章",
+      "chapterTitle": "毛泽东思想及其历史地位"
     },
     {
       "id": "multiple-016",
@@ -4169,7 +4679,10 @@
       "answer": "ABC",
       "page": "P29-30",
       "pageStart": 29,
-      "globalIndex": 143
+      "globalIndex": 143,
+      "chapterIndex": 1,
+      "chapter": "第一章",
+      "chapterTitle": "毛泽东思想及其历史地位"
     },
     {
       "id": "multiple-017",
@@ -4198,7 +4711,10 @@
       "answer": "ABCD",
       "page": "P29-30",
       "pageStart": 29,
-      "globalIndex": 144
+      "globalIndex": 144,
+      "chapterIndex": 1,
+      "chapter": "第一章",
+      "chapterTitle": "毛泽东思想及其历史地位"
     },
     {
       "id": "multiple-018",
@@ -4227,7 +4743,10 @@
       "answer": "BCD",
       "page": "P30-31",
       "pageStart": 30,
-      "globalIndex": 145
+      "globalIndex": 145,
+      "chapterIndex": 1,
+      "chapter": "第一章",
+      "chapterTitle": "毛泽东思想及其历史地位"
     },
     {
       "id": "multiple-019",
@@ -4256,7 +4775,10 @@
       "answer": "ABC",
       "page": "P37",
       "pageStart": 37,
-      "globalIndex": 146
+      "globalIndex": 146,
+      "chapterIndex": 1,
+      "chapter": "第一章",
+      "chapterTitle": "毛泽东思想及其历史地位"
     },
     {
       "id": "multiple-020",
@@ -4285,7 +4807,10 @@
       "answer": "AC",
       "page": "P21",
       "pageStart": 21,
-      "globalIndex": 147
+      "globalIndex": 147,
+      "chapterIndex": 1,
+      "chapter": "第一章",
+      "chapterTitle": "毛泽东思想及其历史地位"
     },
     {
       "id": "multiple-021",
@@ -4314,7 +4839,10 @@
       "answer": "ABC",
       "page": "P21",
       "pageStart": 21,
-      "globalIndex": 148
+      "globalIndex": 148,
+      "chapterIndex": 1,
+      "chapter": "第一章",
+      "chapterTitle": "毛泽东思想及其历史地位"
     },
     {
       "id": "multiple-022",
@@ -4343,7 +4871,10 @@
       "answer": "AD",
       "page": "P15",
       "pageStart": 15,
-      "globalIndex": 149
+      "globalIndex": 149,
+      "chapterIndex": 1,
+      "chapter": "第一章",
+      "chapterTitle": "毛泽东思想及其历史地位"
     },
     {
       "id": "multiple-023",
@@ -4372,7 +4903,10 @@
       "answer": "AD",
       "page": "P36",
       "pageStart": 36,
-      "globalIndex": 150
+      "globalIndex": 150,
+      "chapterIndex": 1,
+      "chapter": "第一章",
+      "chapterTitle": "毛泽东思想及其历史地位"
     },
     {
       "id": "multiple-024",
@@ -4401,7 +4935,10 @@
       "answer": "ABCD",
       "page": "P18",
       "pageStart": 18,
-      "globalIndex": 151
+      "globalIndex": 151,
+      "chapterIndex": 1,
+      "chapter": "第一章",
+      "chapterTitle": "毛泽东思想及其历史地位"
     },
     {
       "id": "multiple-025",
@@ -4430,7 +4967,10 @@
       "answer": "AB",
       "page": "P18",
       "pageStart": 18,
-      "globalIndex": 152
+      "globalIndex": 152,
+      "chapterIndex": 1,
+      "chapter": "第一章",
+      "chapterTitle": "毛泽东思想及其历史地位"
     },
     {
       "id": "multiple-026",
@@ -4459,7 +4999,10 @@
       "answer": "ABCD",
       "page": "P18",
       "pageStart": 18,
-      "globalIndex": 153
+      "globalIndex": 153,
+      "chapterIndex": 1,
+      "chapter": "第一章",
+      "chapterTitle": "毛泽东思想及其历史地位"
     },
     {
       "id": "multiple-027",
@@ -4488,7 +5031,10 @@
       "answer": "ABC",
       "page": "P19",
       "pageStart": 19,
-      "globalIndex": 154
+      "globalIndex": 154,
+      "chapterIndex": 1,
+      "chapter": "第一章",
+      "chapterTitle": "毛泽东思想及其历史地位"
     },
     {
       "id": "multiple-028",
@@ -4517,7 +5063,10 @@
       "answer": "AB",
       "page": "P20",
       "pageStart": 20,
-      "globalIndex": 155
+      "globalIndex": 155,
+      "chapterIndex": 1,
+      "chapter": "第一章",
+      "chapterTitle": "毛泽东思想及其历史地位"
     },
     {
       "id": "multiple-029",
@@ -4546,7 +5095,10 @@
       "answer": "AB",
       "page": "P20",
       "pageStart": 20,
-      "globalIndex": 156
+      "globalIndex": 156,
+      "chapterIndex": 1,
+      "chapter": "第一章",
+      "chapterTitle": "毛泽东思想及其历史地位"
     },
     {
       "id": "multiple-030",
@@ -4575,7 +5127,10 @@
       "answer": "AD",
       "page": "P20",
       "pageStart": 20,
-      "globalIndex": 157
+      "globalIndex": 157,
+      "chapterIndex": 1,
+      "chapter": "第一章",
+      "chapterTitle": "毛泽东思想及其历史地位"
     },
     {
       "id": "multiple-031",
@@ -4604,7 +5159,10 @@
       "answer": "AB",
       "page": "P21",
       "pageStart": 21,
-      "globalIndex": 158
+      "globalIndex": 158,
+      "chapterIndex": 1,
+      "chapter": "第一章",
+      "chapterTitle": "毛泽东思想及其历史地位"
     },
     {
       "id": "multiple-032",
@@ -4633,7 +5191,10 @@
       "answer": "ABCD",
       "page": "P22",
       "pageStart": 22,
-      "globalIndex": 159
+      "globalIndex": 159,
+      "chapterIndex": 1,
+      "chapter": "第一章",
+      "chapterTitle": "毛泽东思想及其历史地位"
     },
     {
       "id": "multiple-033",
@@ -4662,7 +5223,10 @@
       "answer": "ABCD",
       "page": "P24",
       "pageStart": 24,
-      "globalIndex": 160
+      "globalIndex": 160,
+      "chapterIndex": 1,
+      "chapter": "第一章",
+      "chapterTitle": "毛泽东思想及其历史地位"
     },
     {
       "id": "multiple-034",
@@ -4691,7 +5255,10 @@
       "answer": "ABD",
       "page": "P41",
       "pageStart": 41,
-      "globalIndex": 161
+      "globalIndex": 161,
+      "chapterIndex": 2,
+      "chapter": "第二章",
+      "chapterTitle": "新民主主义革命理论"
     },
     {
       "id": "multiple-035",
@@ -4720,7 +5287,10 @@
       "answer": "BCD",
       "page": "P41",
       "pageStart": 41,
-      "globalIndex": 162
+      "globalIndex": 162,
+      "chapterIndex": 2,
+      "chapter": "第二章",
+      "chapterTitle": "新民主主义革命理论"
     },
     {
       "id": "multiple-036",
@@ -4749,7 +5319,10 @@
       "answer": "ABC",
       "page": "P45",
       "pageStart": 45,
-      "globalIndex": 163
+      "globalIndex": 163,
+      "chapterIndex": 2,
+      "chapter": "第二章",
+      "chapterTitle": "新民主主义革命理论"
     },
     {
       "id": "multiple-037",
@@ -4778,7 +5351,10 @@
       "answer": "AD",
       "page": "P51",
       "pageStart": 51,
-      "globalIndex": 164
+      "globalIndex": 164,
+      "chapterIndex": 2,
+      "chapter": "第二章",
+      "chapterTitle": "新民主主义革命理论"
     },
     {
       "id": "multiple-038",
@@ -4807,7 +5383,10 @@
       "answer": "ABCD",
       "page": "P48",
       "pageStart": 48,
-      "globalIndex": 165
+      "globalIndex": 165,
+      "chapterIndex": 2,
+      "chapter": "第二章",
+      "chapterTitle": "新民主主义革命理论"
     },
     {
       "id": "multiple-039",
@@ -4836,7 +5415,10 @@
       "answer": "ABCD",
       "page": "P47",
       "pageStart": 47,
-      "globalIndex": 166
+      "globalIndex": 166,
+      "chapterIndex": 2,
+      "chapter": "第二章",
+      "chapterTitle": "新民主主义革命理论"
     },
     {
       "id": "multiple-040",
@@ -4865,7 +5447,10 @@
       "answer": "ABCD",
       "page": "P48",
       "pageStart": 48,
-      "globalIndex": 167
+      "globalIndex": 167,
+      "chapterIndex": 2,
+      "chapter": "第二章",
+      "chapterTitle": "新民主主义革命理论"
     },
     {
       "id": "multiple-041",
@@ -4894,7 +5479,10 @@
       "answer": "CD",
       "page": "P51",
       "pageStart": 51,
-      "globalIndex": 168
+      "globalIndex": 168,
+      "chapterIndex": 2,
+      "chapter": "第二章",
+      "chapterTitle": "新民主主义革命理论"
     },
     {
       "id": "multiple-042",
@@ -4923,7 +5511,10 @@
       "answer": "AB",
       "page": "P48",
       "pageStart": 48,
-      "globalIndex": 169
+      "globalIndex": 169,
+      "chapterIndex": 2,
+      "chapter": "第二章",
+      "chapterTitle": "新民主主义革命理论"
     },
     {
       "id": "multiple-043",
@@ -4952,7 +5543,10 @@
       "answer": "ACD",
       "page": "P49",
       "pageStart": 49,
-      "globalIndex": 170
+      "globalIndex": 170,
+      "chapterIndex": 2,
+      "chapter": "第二章",
+      "chapterTitle": "新民主主义革命理论"
     },
     {
       "id": "multiple-044",
@@ -4981,7 +5575,10 @@
       "answer": "ABCD",
       "page": "P51",
       "pageStart": 51,
-      "globalIndex": 171
+      "globalIndex": 171,
+      "chapterIndex": 2,
+      "chapter": "第二章",
+      "chapterTitle": "新民主主义革命理论"
     },
     {
       "id": "multiple-045",
@@ -5010,7 +5607,10 @@
       "answer": "ABC",
       "page": "P52",
       "pageStart": 52,
-      "globalIndex": 172
+      "globalIndex": 172,
+      "chapterIndex": 2,
+      "chapter": "第二章",
+      "chapterTitle": "新民主主义革命理论"
     },
     {
       "id": "multiple-046",
@@ -5039,7 +5639,10 @@
       "answer": "BD",
       "page": "P51",
       "pageStart": 51,
-      "globalIndex": 173
+      "globalIndex": 173,
+      "chapterIndex": 2,
+      "chapter": "第二章",
+      "chapterTitle": "新民主主义革命理论"
     },
     {
       "id": "multiple-047",
@@ -5068,7 +5671,10 @@
       "answer": "ABCD",
       "page": "P51",
       "pageStart": 51,
-      "globalIndex": 174
+      "globalIndex": 174,
+      "chapterIndex": 2,
+      "chapter": "第二章",
+      "chapterTitle": "新民主主义革命理论"
     },
     {
       "id": "multiple-048",
@@ -5097,7 +5703,10 @@
       "answer": "ABC",
       "page": "P53",
       "pageStart": 53,
-      "globalIndex": 175
+      "globalIndex": 175,
+      "chapterIndex": 2,
+      "chapter": "第二章",
+      "chapterTitle": "新民主主义革命理论"
     },
     {
       "id": "multiple-049",
@@ -5126,7 +5735,10 @@
       "answer": "ABCD",
       "page": "P54-55",
       "pageStart": 54,
-      "globalIndex": 176
+      "globalIndex": 176,
+      "chapterIndex": 2,
+      "chapter": "第二章",
+      "chapterTitle": "新民主主义革命理论"
     },
     {
       "id": "multiple-050",
@@ -5155,7 +5767,10 @@
       "answer": "AD",
       "page": "P59",
       "pageStart": 59,
-      "globalIndex": 177
+      "globalIndex": 177,
+      "chapterIndex": 2,
+      "chapter": "第二章",
+      "chapterTitle": "新民主主义革命理论"
     },
     {
       "id": "multiple-051",
@@ -5184,7 +5799,10 @@
       "answer": "ABCD",
       "page": "P60",
       "pageStart": 60,
-      "globalIndex": 178
+      "globalIndex": 178,
+      "chapterIndex": 2,
+      "chapter": "第二章",
+      "chapterTitle": "新民主主义革命理论"
     },
     {
       "id": "multiple-052",
@@ -5213,7 +5831,10 @@
       "answer": "AB",
       "page": "P60",
       "pageStart": 60,
-      "globalIndex": 179
+      "globalIndex": 179,
+      "chapterIndex": 2,
+      "chapter": "第二章",
+      "chapterTitle": "新民主主义革命理论"
     },
     {
       "id": "multiple-053",
@@ -5242,7 +5863,10 @@
       "answer": "ABCD",
       "page": "P61",
       "pageStart": 61,
-      "globalIndex": 180
+      "globalIndex": 180,
+      "chapterIndex": 2,
+      "chapter": "第二章",
+      "chapterTitle": "新民主主义革命理论"
     },
     {
       "id": "multiple-054",
@@ -5271,7 +5895,10 @@
       "answer": "ABC",
       "page": "P62",
       "pageStart": 62,
-      "globalIndex": 181
+      "globalIndex": 181,
+      "chapterIndex": 2,
+      "chapter": "第二章",
+      "chapterTitle": "新民主主义革命理论"
     },
     {
       "id": "multiple-055",
@@ -5300,7 +5927,10 @@
       "answer": "ABCD",
       "page": "P65",
       "pageStart": 65,
-      "globalIndex": 182
+      "globalIndex": 182,
+      "chapterIndex": 2,
+      "chapter": "第二章",
+      "chapterTitle": "新民主主义革命理论"
     },
     {
       "id": "multiple-056",
@@ -5329,7 +5959,10 @@
       "answer": "ABCD",
       "page": "P63",
       "pageStart": 63,
-      "globalIndex": 183
+      "globalIndex": 183,
+      "chapterIndex": 2,
+      "chapter": "第二章",
+      "chapterTitle": "新民主主义革命理论"
     },
     {
       "id": "multiple-057",
@@ -5358,7 +5991,10 @@
       "answer": "ABC",
       "page": "P48",
       "pageStart": 48,
-      "globalIndex": 184
+      "globalIndex": 184,
+      "chapterIndex": 2,
+      "chapter": "第二章",
+      "chapterTitle": "新民主主义革命理论"
     },
     {
       "id": "multiple-058",
@@ -5387,7 +6023,10 @@
       "answer": "ABC",
       "page": "P49",
       "pageStart": 49,
-      "globalIndex": 185
+      "globalIndex": 185,
+      "chapterIndex": 2,
+      "chapter": "第二章",
+      "chapterTitle": "新民主主义革命理论"
     },
     {
       "id": "multiple-059",
@@ -5416,7 +6055,10 @@
       "answer": "ABCD",
       "page": "P64",
       "pageStart": 64,
-      "globalIndex": 186
+      "globalIndex": 186,
+      "chapterIndex": 2,
+      "chapter": "第二章",
+      "chapterTitle": "新民主主义革命理论"
     },
     {
       "id": "multiple-060",
@@ -5445,7 +6087,10 @@
       "answer": "ABCD",
       "page": "P65",
       "pageStart": 65,
-      "globalIndex": 187
+      "globalIndex": 187,
+      "chapterIndex": 2,
+      "chapter": "第二章",
+      "chapterTitle": "新民主主义革命理论"
     },
     {
       "id": "multiple-061",
@@ -5474,7 +6119,10 @@
       "answer": "BD",
       "page": "P68",
       "pageStart": 68,
-      "globalIndex": 188
+      "globalIndex": 188,
+      "chapterIndex": 3,
+      "chapter": "第三章",
+      "chapterTitle": "社会主义改造理论"
     },
     {
       "id": "multiple-062",
@@ -5503,7 +6151,10 @@
       "answer": "AD",
       "page": "P69",
       "pageStart": 69,
-      "globalIndex": 189
+      "globalIndex": 189,
+      "chapterIndex": 3,
+      "chapter": "第三章",
+      "chapterTitle": "社会主义改造理论"
     },
     {
       "id": "multiple-063",
@@ -5532,7 +6183,10 @@
       "answer": "ABD",
       "page": "P72",
       "pageStart": 72,
-      "globalIndex": 190
+      "globalIndex": 190,
+      "chapterIndex": 3,
+      "chapter": "第三章",
+      "chapterTitle": "社会主义改造理论"
     },
     {
       "id": "multiple-064",
@@ -5561,7 +6215,10 @@
       "answer": "ABD",
       "page": "P72-73",
       "pageStart": 72,
-      "globalIndex": 191
+      "globalIndex": 191,
+      "chapterIndex": 3,
+      "chapter": "第三章",
+      "chapterTitle": "社会主义改造理论"
     },
     {
       "id": "multiple-065",
@@ -5590,7 +6247,10 @@
       "answer": "ABCD",
       "page": "P70-71",
       "pageStart": 70,
-      "globalIndex": 192
+      "globalIndex": 192,
+      "chapterIndex": 3,
+      "chapter": "第三章",
+      "chapterTitle": "社会主义改造理论"
     },
     {
       "id": "multiple-066",
@@ -5619,7 +6279,10 @@
       "answer": "ABCD",
       "page": "P72",
       "pageStart": 72,
-      "globalIndex": 193
+      "globalIndex": 193,
+      "chapterIndex": 3,
+      "chapter": "第三章",
+      "chapterTitle": "社会主义改造理论"
     },
     {
       "id": "multiple-067",
@@ -5648,7 +6311,10 @@
       "answer": "ACD",
       "page": "P77",
       "pageStart": 77,
-      "globalIndex": 194
+      "globalIndex": 194,
+      "chapterIndex": 3,
+      "chapter": "第三章",
+      "chapterTitle": "社会主义改造理论"
     },
     {
       "id": "multiple-068",
@@ -5677,7 +6343,10 @@
       "answer": "AB",
       "page": "P74",
       "pageStart": 74,
-      "globalIndex": 195
+      "globalIndex": 195,
+      "chapterIndex": 3,
+      "chapter": "第三章",
+      "chapterTitle": "社会主义改造理论"
     },
     {
       "id": "multiple-069",
@@ -5706,7 +6375,10 @@
       "answer": "ABCD",
       "page": "P76-78",
       "pageStart": 76,
-      "globalIndex": 196
+      "globalIndex": 196,
+      "chapterIndex": 3,
+      "chapter": "第三章",
+      "chapterTitle": "社会主义改造理论"
     },
     {
       "id": "multiple-070",
@@ -5735,7 +6407,10 @@
       "answer": "BCD",
       "page": "P79",
       "pageStart": 79,
-      "globalIndex": 197
+      "globalIndex": 197,
+      "chapterIndex": 3,
+      "chapter": "第三章",
+      "chapterTitle": "社会主义改造理论"
     },
     {
       "id": "multiple-071",
@@ -5764,7 +6439,10 @@
       "answer": "ABD",
       "page": "P79",
       "pageStart": 79,
-      "globalIndex": 198
+      "globalIndex": 198,
+      "chapterIndex": 3,
+      "chapter": "第三章",
+      "chapterTitle": "社会主义改造理论"
     },
     {
       "id": "multiple-072",
@@ -5793,7 +6471,10 @@
       "answer": "ABCD",
       "page": "P80",
       "pageStart": 80,
-      "globalIndex": 199
+      "globalIndex": 199,
+      "chapterIndex": 3,
+      "chapter": "第三章",
+      "chapterTitle": "社会主义改造理论"
     },
     {
       "id": "multiple-073",
@@ -5822,7 +6503,10 @@
       "answer": "ABCD",
       "page": "P80-81",
       "pageStart": 80,
-      "globalIndex": 200
+      "globalIndex": 200,
+      "chapterIndex": 3,
+      "chapter": "第三章",
+      "chapterTitle": "社会主义改造理论"
     },
     {
       "id": "multiple-074",
@@ -5851,7 +6535,10 @@
       "answer": "ABD",
       "page": "P81",
       "pageStart": 81,
-      "globalIndex": 201
+      "globalIndex": 201,
+      "chapterIndex": 3,
+      "chapter": "第三章",
+      "chapterTitle": "社会主义改造理论"
     },
     {
       "id": "multiple-075",
@@ -5880,7 +6567,10 @@
       "answer": "ABCD",
       "page": "P82",
       "pageStart": 82,
-      "globalIndex": 202
+      "globalIndex": 202,
+      "chapterIndex": 3,
+      "chapter": "第三章",
+      "chapterTitle": "社会主义改造理论"
     },
     {
       "id": "multiple-076",
@@ -5909,7 +6599,10 @@
       "answer": "ACD",
       "page": "P82-83",
       "pageStart": 82,
-      "globalIndex": 203
+      "globalIndex": 203,
+      "chapterIndex": 3,
+      "chapter": "第三章",
+      "chapterTitle": "社会主义改造理论"
     },
     {
       "id": "multiple-077",
@@ -5938,7 +6631,10 @@
       "answer": "AC",
       "page": "P86-87",
       "pageStart": 86,
-      "globalIndex": 204
+      "globalIndex": 204,
+      "chapterIndex": 3,
+      "chapter": "第三章",
+      "chapterTitle": "社会主义改造理论"
     },
     {
       "id": "multiple-078",
@@ -5967,7 +6663,10 @@
       "answer": "ABC",
       "page": "P83-85",
       "pageStart": 83,
-      "globalIndex": 205
+      "globalIndex": 205,
+      "chapterIndex": 3,
+      "chapter": "第三章",
+      "chapterTitle": "社会主义改造理论"
     },
     {
       "id": "multiple-079",
@@ -5996,7 +6695,10 @@
       "answer": "AB",
       "page": "P86",
       "pageStart": 86,
-      "globalIndex": 206
+      "globalIndex": 206,
+      "chapterIndex": 3,
+      "chapter": "第三章",
+      "chapterTitle": "社会主义改造理论"
     },
     {
       "id": "multiple-080",
@@ -6025,7 +6727,10 @@
       "answer": "ABCD",
       "page": "P87",
       "pageStart": 87,
-      "globalIndex": 207
+      "globalIndex": 207,
+      "chapterIndex": 3,
+      "chapter": "第三章",
+      "chapterTitle": "社会主义改造理论"
     },
     {
       "id": "multiple-081",
@@ -6054,7 +6759,10 @@
       "answer": "ABCD",
       "page": "P89-91",
       "pageStart": 89,
-      "globalIndex": 208
+      "globalIndex": 208,
+      "chapterIndex": 3,
+      "chapter": "第三章",
+      "chapterTitle": "社会主义改造理论"
     },
     {
       "id": "multiple-082",
@@ -6083,7 +6791,10 @@
       "answer": "ABC",
       "page": "P116",
       "pageStart": 116,
-      "globalIndex": 209
+      "globalIndex": 209,
+      "chapterIndex": 4,
+      "chapter": "第四章",
+      "chapterTitle": "社会主义建设道路初步探索"
     },
     {
       "id": "multiple-083",
@@ -6112,7 +6823,10 @@
       "answer": "BCD",
       "page": "P104",
       "pageStart": 104,
-      "globalIndex": 210
+      "globalIndex": 210,
+      "chapterIndex": 4,
+      "chapter": "第四章",
+      "chapterTitle": "社会主义建设道路初步探索"
     },
     {
       "id": "multiple-084",
@@ -6141,7 +6855,10 @@
       "answer": "BCD",
       "page": "P109",
       "pageStart": 109,
-      "globalIndex": 211
+      "globalIndex": 211,
+      "chapterIndex": 4,
+      "chapter": "第四章",
+      "chapterTitle": "社会主义建设道路初步探索"
     },
     {
       "id": "multiple-085",
@@ -6170,7 +6887,10 @@
       "answer": "ABC",
       "page": "P94",
       "pageStart": 94,
-      "globalIndex": 212
+      "globalIndex": 212,
+      "chapterIndex": 4,
+      "chapter": "第四章",
+      "chapterTitle": "社会主义建设道路初步探索"
     },
     {
       "id": "multiple-086",
@@ -6199,7 +6919,10 @@
       "answer": "ABD",
       "page": "P94-96",
       "pageStart": 94,
-      "globalIndex": 213
+      "globalIndex": 213,
+      "chapterIndex": 4,
+      "chapter": "第四章",
+      "chapterTitle": "社会主义建设道路初步探索"
     },
     {
       "id": "multiple-087",
@@ -6228,7 +6951,10 @@
       "answer": "ACD",
       "page": "P98",
       "pageStart": 98,
-      "globalIndex": 214
+      "globalIndex": 214,
+      "chapterIndex": 4,
+      "chapter": "第四章",
+      "chapterTitle": "社会主义建设道路初步探索"
     },
     {
       "id": "multiple-088",
@@ -6257,7 +6983,10 @@
       "answer": "ACD",
       "page": "P100",
       "pageStart": 100,
-      "globalIndex": 215
+      "globalIndex": 215,
+      "chapterIndex": 4,
+      "chapter": "第四章",
+      "chapterTitle": "社会主义建设道路初步探索"
     },
     {
       "id": "multiple-089",
@@ -6286,7 +7015,10 @@
       "answer": "ABC",
       "page": "P105",
       "pageStart": 105,
-      "globalIndex": 216
+      "globalIndex": 216,
+      "chapterIndex": 4,
+      "chapter": "第四章",
+      "chapterTitle": "社会主义建设道路初步探索"
     },
     {
       "id": "multiple-090",
@@ -6315,7 +7047,10 @@
       "answer": "ABD",
       "page": "P110-111",
       "pageStart": 110,
-      "globalIndex": 217
+      "globalIndex": 217,
+      "chapterIndex": 4,
+      "chapter": "第四章",
+      "chapterTitle": "社会主义建设道路初步探索"
     },
     {
       "id": "multiple-091",
@@ -6344,7 +7079,10 @@
       "answer": "ABCD",
       "page": "P112-115",
       "pageStart": 112,
-      "globalIndex": 218
+      "globalIndex": 218,
+      "chapterIndex": 4,
+      "chapter": "第四章",
+      "chapterTitle": "社会主义建设道路初步探索"
     },
     {
       "id": "multiple-092",
@@ -6373,7 +7111,10 @@
       "answer": "ABC",
       "page": "P95",
       "pageStart": 95,
-      "globalIndex": 219
+      "globalIndex": 219,
+      "chapterIndex": 4,
+      "chapter": "第四章",
+      "chapterTitle": "社会主义建设道路初步探索"
     },
     {
       "id": "multiple-093",
@@ -6402,7 +7143,10 @@
       "answer": "ABCD",
       "page": "P116",
       "pageStart": 116,
-      "globalIndex": 220
+      "globalIndex": 220,
+      "chapterIndex": 4,
+      "chapter": "第四章",
+      "chapterTitle": "社会主义建设道路初步探索"
     },
     {
       "id": "multiple-094",
@@ -6431,7 +7175,10 @@
       "answer": "ABC",
       "page": "P112",
       "pageStart": 112,
-      "globalIndex": 221
+      "globalIndex": 221,
+      "chapterIndex": 4,
+      "chapter": "第四章",
+      "chapterTitle": "社会主义建设道路初步探索"
     },
     {
       "id": "multiple-095",
@@ -6460,7 +7207,10 @@
       "answer": "AD",
       "page": "P104",
       "pageStart": 104,
-      "globalIndex": 222
+      "globalIndex": 222,
+      "chapterIndex": 4,
+      "chapter": "第四章",
+      "chapterTitle": "社会主义建设道路初步探索"
     },
     {
       "id": "multiple-096",
@@ -6489,7 +7239,10 @@
       "answer": "CD",
       "page": "P94、97",
       "pageStart": 94,
-      "globalIndex": 223
+      "globalIndex": 223,
+      "chapterIndex": 4,
+      "chapter": "第四章",
+      "chapterTitle": "社会主义建设道路初步探索"
     },
     {
       "id": "multiple-097",
@@ -6518,7 +7271,10 @@
       "answer": "ABCD",
       "page": "P120",
       "pageStart": 120,
-      "globalIndex": 224
+      "globalIndex": 224,
+      "chapterIndex": 5,
+      "chapter": "第五章",
+      "chapterTitle": "中国特色社会主义理论体系形成发展"
     },
     {
       "id": "multiple-098",
@@ -6547,7 +7303,10 @@
       "answer": "ABC",
       "page": "P128",
       "pageStart": 128,
-      "globalIndex": 225
+      "globalIndex": 225,
+      "chapterIndex": 5,
+      "chapter": "第五章",
+      "chapterTitle": "中国特色社会主义理论体系形成发展"
     },
     {
       "id": "multiple-099",
@@ -6576,7 +7335,10 @@
       "answer": "ABC",
       "page": "P126",
       "pageStart": 126,
-      "globalIndex": 226
+      "globalIndex": 226,
+      "chapterIndex": 5,
+      "chapter": "第五章",
+      "chapterTitle": "中国特色社会主义理论体系形成发展"
     },
     {
       "id": "multiple-100",
@@ -6605,7 +7367,10 @@
       "answer": "ABCD",
       "page": "P127",
       "pageStart": 127,
-      "globalIndex": 227
+      "globalIndex": 227,
+      "chapterIndex": 5,
+      "chapter": "第五章",
+      "chapterTitle": "中国特色社会主义理论体系形成发展"
     },
     {
       "id": "multiple-101",
@@ -6634,7 +7399,10 @@
       "answer": "ABC",
       "page": "P154",
       "pageStart": 154,
-      "globalIndex": 228
+      "globalIndex": 228,
+      "chapterIndex": 6,
+      "chapter": "第六章",
+      "chapterTitle": "邓小平理论"
     },
     {
       "id": "multiple-102",
@@ -6663,7 +7431,10 @@
       "answer": "BCD",
       "page": "P152",
       "pageStart": 152,
-      "globalIndex": 229
+      "globalIndex": 229,
+      "chapterIndex": 6,
+      "chapter": "第六章",
+      "chapterTitle": "邓小平理论"
     },
     {
       "id": "multiple-103",
@@ -6692,7 +7463,10 @@
       "answer": "CD",
       "page": "P157",
       "pageStart": 157,
-      "globalIndex": 230
+      "globalIndex": 230,
+      "chapterIndex": 6,
+      "chapter": "第六章",
+      "chapterTitle": "邓小平理论"
     },
     {
       "id": "multiple-104",
@@ -6721,7 +7495,10 @@
       "answer": "ABC",
       "page": "P171",
       "pageStart": 171,
-      "globalIndex": 231
+      "globalIndex": 231,
+      "chapterIndex": 6,
+      "chapter": "第六章",
+      "chapterTitle": "邓小平理论"
     },
     {
       "id": "multiple-105",
@@ -6750,7 +7527,10 @@
       "answer": "ABD",
       "page": "P164",
       "pageStart": 164,
-      "globalIndex": 232
+      "globalIndex": 232,
+      "chapterIndex": 6,
+      "chapter": "第六章",
+      "chapterTitle": "邓小平理论"
     },
     {
       "id": "multiple-106",
@@ -6779,7 +7559,10 @@
       "answer": "ABCD",
       "page": "P165",
       "pageStart": 165,
-      "globalIndex": 233
+      "globalIndex": 233,
+      "chapterIndex": 6,
+      "chapter": "第六章",
+      "chapterTitle": "邓小平理论"
     },
     {
       "id": "multiple-107",
@@ -6808,7 +7591,10 @@
       "answer": "ACD",
       "page": "P187-189",
       "pageStart": 187,
-      "globalIndex": 234
+      "globalIndex": 234,
+      "chapterIndex": 6,
+      "chapter": "第六章",
+      "chapterTitle": "邓小平理论"
     },
     {
       "id": "multiple-108",
@@ -6837,7 +7623,10 @@
       "answer": "AB",
       "page": "P167",
       "pageStart": 167,
-      "globalIndex": 235
+      "globalIndex": 235,
+      "chapterIndex": 6,
+      "chapter": "第六章",
+      "chapterTitle": "邓小平理论"
     },
     {
       "id": "multiple-109",
@@ -6866,7 +7655,10 @@
       "answer": "ABC",
       "page": "P165-166",
       "pageStart": 165,
-      "globalIndex": 236
+      "globalIndex": 236,
+      "chapterIndex": 6,
+      "chapter": "第六章",
+      "chapterTitle": "邓小平理论"
     },
     {
       "id": "multiple-110",
@@ -6895,7 +7687,10 @@
       "answer": "ABCD",
       "page": "P172",
       "pageStart": 172,
-      "globalIndex": 237
+      "globalIndex": 237,
+      "chapterIndex": 6,
+      "chapter": "第六章",
+      "chapterTitle": "邓小平理论"
     },
     {
       "id": "multiple-111",
@@ -6924,7 +7719,10 @@
       "answer": "BCD",
       "page": "P168",
       "pageStart": 168,
-      "globalIndex": 238
+      "globalIndex": 238,
+      "chapterIndex": 6,
+      "chapter": "第六章",
+      "chapterTitle": "邓小平理论"
     },
     {
       "id": "multiple-112",
@@ -6953,7 +7751,10 @@
       "answer": "ABC",
       "page": "P188",
       "pageStart": 188,
-      "globalIndex": 239
+      "globalIndex": 239,
+      "chapterIndex": 6,
+      "chapter": "第六章",
+      "chapterTitle": "邓小平理论"
     },
     {
       "id": "multiple-113",
@@ -6982,7 +7783,10 @@
       "answer": "ABD",
       "page": "P162-163",
       "pageStart": 162,
-      "globalIndex": 240
+      "globalIndex": 240,
+      "chapterIndex": 6,
+      "chapter": "第六章",
+      "chapterTitle": "邓小平理论"
     },
     {
       "id": "multiple-114",
@@ -7011,7 +7815,10 @@
       "answer": "ABCD",
       "page": "P153",
       "pageStart": 153,
-      "globalIndex": 241
+      "globalIndex": 241,
+      "chapterIndex": 6,
+      "chapter": "第六章",
+      "chapterTitle": "邓小平理论"
     },
     {
       "id": "multiple-115",
@@ -7040,7 +7847,10 @@
       "answer": "ABCD",
       "page": "P152",
       "pageStart": 152,
-      "globalIndex": 242
+      "globalIndex": 242,
+      "chapterIndex": 6,
+      "chapter": "第六章",
+      "chapterTitle": "邓小平理论"
     },
     {
       "id": "multiple-116",
@@ -7069,7 +7879,10 @@
       "answer": "ABCD",
       "page": "P158",
       "pageStart": 158,
-      "globalIndex": 243
+      "globalIndex": 243,
+      "chapterIndex": 6,
+      "chapter": "第六章",
+      "chapterTitle": "邓小平理论"
     },
     {
       "id": "multiple-117",
@@ -7098,7 +7911,10 @@
       "answer": "ABCD",
       "page": "P159",
       "pageStart": 159,
-      "globalIndex": 244
+      "globalIndex": 244,
+      "chapterIndex": 6,
+      "chapter": "第六章",
+      "chapterTitle": "邓小平理论"
     },
     {
       "id": "multiple-118",
@@ -7127,7 +7943,10 @@
       "answer": "ABCD",
       "page": "P159-160",
       "pageStart": 159,
-      "globalIndex": 245
+      "globalIndex": 245,
+      "chapterIndex": 6,
+      "chapter": "第六章",
+      "chapterTitle": "邓小平理论"
     },
     {
       "id": "multiple-119",
@@ -7156,7 +7975,10 @@
       "answer": "BC",
       "page": "P161",
       "pageStart": 161,
-      "globalIndex": 246
+      "globalIndex": 246,
+      "chapterIndex": 6,
+      "chapter": "第六章",
+      "chapterTitle": "邓小平理论"
     },
     {
       "id": "multiple-120",
@@ -7185,7 +8007,10 @@
       "answer": "ABD",
       "page": "P172-174",
       "pageStart": 172,
-      "globalIndex": 247
+      "globalIndex": 247,
+      "chapterIndex": 6,
+      "chapter": "第六章",
+      "chapterTitle": "邓小平理论"
     },
     {
       "id": "multiple-121",
@@ -7214,7 +8039,10 @@
       "answer": "ABC",
       "page": "P159",
       "pageStart": 159,
-      "globalIndex": 248
+      "globalIndex": 248,
+      "chapterIndex": 6,
+      "chapter": "第六章",
+      "chapterTitle": "邓小平理论"
     },
     {
       "id": "multiple-122",
@@ -7243,7 +8071,10 @@
       "answer": "ABCD",
       "page": "P226",
       "pageStart": 226,
-      "globalIndex": 249
+      "globalIndex": 249,
+      "chapterIndex": 7,
+      "chapter": "第七章",
+      "chapterTitle": "“三个代表”重要思想"
     },
     {
       "id": "multiple-123",
@@ -7272,7 +8103,10 @@
       "answer": "ABC",
       "page": "P209",
       "pageStart": 209,
-      "globalIndex": 250
+      "globalIndex": 250,
+      "chapterIndex": 7,
+      "chapter": "第七章",
+      "chapterTitle": "“三个代表”重要思想"
     },
     {
       "id": "multiple-124",
@@ -7301,7 +8135,10 @@
       "answer": "ABC",
       "page": "P211",
       "pageStart": 211,
-      "globalIndex": 251
+      "globalIndex": 251,
+      "chapterIndex": 7,
+      "chapter": "第七章",
+      "chapterTitle": "“三个代表”重要思想"
     },
     {
       "id": "multiple-125",
@@ -7330,7 +8167,10 @@
       "answer": "ABCD",
       "page": "P209",
       "pageStart": 209,
-      "globalIndex": 252
+      "globalIndex": 252,
+      "chapterIndex": 7,
+      "chapter": "第七章",
+      "chapterTitle": "“三个代表”重要思想"
     },
     {
       "id": "multiple-126",
@@ -7359,7 +8199,10 @@
       "answer": "ABCD",
       "page": "P195",
       "pageStart": 195,
-      "globalIndex": 253
+      "globalIndex": 253,
+      "chapterIndex": 7,
+      "chapter": "第七章",
+      "chapterTitle": "“三个代表”重要思想"
     },
     {
       "id": "multiple-127",
@@ -7388,7 +8231,10 @@
       "answer": "ABCD",
       "page": "P217",
       "pageStart": 217,
-      "globalIndex": 254
+      "globalIndex": 254,
+      "chapterIndex": 7,
+      "chapter": "第七章",
+      "chapterTitle": "“三个代表”重要思想"
     },
     {
       "id": "multiple-128",
@@ -7417,7 +8263,10 @@
       "answer": "ABC",
       "page": "P195",
       "pageStart": 195,
-      "globalIndex": 255
+      "globalIndex": 255,
+      "chapterIndex": 7,
+      "chapter": "第七章",
+      "chapterTitle": "“三个代表”重要思想"
     },
     {
       "id": "multiple-129",
@@ -7446,7 +8295,10 @@
       "answer": "ABC",
       "page": "P207",
       "pageStart": 207,
-      "globalIndex": 256
+      "globalIndex": 256,
+      "chapterIndex": 7,
+      "chapter": "第七章",
+      "chapterTitle": "“三个代表”重要思想"
     },
     {
       "id": "multiple-130",
@@ -7475,7 +8327,10 @@
       "answer": "ABCD",
       "page": "P232",
       "pageStart": 232,
-      "globalIndex": 257
+      "globalIndex": 257,
+      "chapterIndex": 8,
+      "chapter": "第八章",
+      "chapterTitle": "科学发展观"
     },
     {
       "id": "multiple-131",
@@ -7504,7 +8359,10 @@
       "answer": "ABD",
       "page": "P237",
       "pageStart": 237,
-      "globalIndex": 258
+      "globalIndex": 258,
+      "chapterIndex": 8,
+      "chapter": "第八章",
+      "chapterTitle": "科学发展观"
     },
     {
       "id": "multiple-132",
@@ -7533,7 +8391,10 @@
       "answer": "ACD",
       "page": "P243",
       "pageStart": 243,
-      "globalIndex": 259
+      "globalIndex": 259,
+      "chapterIndex": 8,
+      "chapter": "第八章",
+      "chapterTitle": "科学发展观"
     },
     {
       "id": "multiple-133",
@@ -7562,7 +8423,10 @@
       "answer": "BCD",
       "page": "P247",
       "pageStart": 247,
-      "globalIndex": 260
+      "globalIndex": 260,
+      "chapterIndex": 8,
+      "chapter": "第八章",
+      "chapterTitle": "科学发展观"
     },
     {
       "id": "multiple-134",
@@ -7591,7 +8455,10 @@
       "answer": "ABD",
       "page": "P252",
       "pageStart": 252,
-      "globalIndex": 261
+      "globalIndex": 261,
+      "chapterIndex": 8,
+      "chapter": "第八章",
+      "chapterTitle": "科学发展观"
     },
     {
       "id": "multiple-135",
@@ -7620,7 +8487,10 @@
       "answer": "ABCD",
       "page": "P254",
       "pageStart": 254,
-      "globalIndex": 262
+      "globalIndex": 262,
+      "chapterIndex": 8,
+      "chapter": "第八章",
+      "chapterTitle": "科学发展观"
     },
     {
       "id": "multiple-136",
@@ -7649,7 +8519,10 @@
       "answer": "ABCD",
       "page": "P238",
       "pageStart": 238,
-      "globalIndex": 263
+      "globalIndex": 263,
+      "chapterIndex": 8,
+      "chapter": "第八章",
+      "chapterTitle": "科学发展观"
     },
     {
       "id": "multiple-137",
@@ -7678,7 +8551,10 @@
       "answer": "ABC",
       "page": "P236",
       "pageStart": 236,
-      "globalIndex": 264
+      "globalIndex": 264,
+      "chapterIndex": 8,
+      "chapter": "第八章",
+      "chapterTitle": "科学发展观"
     },
     {
       "id": "multiple-138",
@@ -7707,7 +8583,10 @@
       "answer": "AB",
       "page": "P236",
       "pageStart": 236,
-      "globalIndex": 265
+      "globalIndex": 265,
+      "chapterIndex": 8,
+      "chapter": "第八章",
+      "chapterTitle": "科学发展观"
     },
     {
       "id": "multiple-139",
@@ -7736,7 +8615,10 @@
       "answer": "AC",
       "page": "P236",
       "pageStart": 236,
-      "globalIndex": 266
+      "globalIndex": 266,
+      "chapterIndex": 8,
+      "chapter": "第八章",
+      "chapterTitle": "科学发展观"
     },
     {
       "id": "multiple-140",
@@ -7765,7 +8647,10 @@
       "answer": "ABCD",
       "page": "P239",
       "pageStart": 239,
-      "globalIndex": 267
+      "globalIndex": 267,
+      "chapterIndex": 8,
+      "chapter": "第八章",
+      "chapterTitle": "科学发展观"
     },
     {
       "id": "multiple-141",
@@ -7794,7 +8679,10 @@
       "answer": "ABC",
       "page": "P246",
       "pageStart": 246,
-      "globalIndex": 268
+      "globalIndex": 268,
+      "chapterIndex": 8,
+      "chapter": "第八章",
+      "chapterTitle": "科学发展观"
     },
     {
       "id": "judge-001",
@@ -7806,7 +8694,10 @@
       "answer": "√",
       "page": "P2",
       "pageStart": 2,
-      "globalIndex": 269
+      "globalIndex": 269,
+      "chapterIndex": 0,
+      "chapter": "导论",
+      "chapterTitle": "马克思主义中国化时代化"
     },
     {
       "id": "judge-002",
@@ -7818,7 +8709,10 @@
       "answer": "√",
       "page": "P7",
       "pageStart": 7,
-      "globalIndex": 270
+      "globalIndex": 270,
+      "chapterIndex": 0,
+      "chapter": "导论",
+      "chapterTitle": "马克思主义中国化时代化"
     },
     {
       "id": "judge-003",
@@ -7830,7 +8724,10 @@
       "answer": "√",
       "page": "P1",
       "pageStart": 1,
-      "globalIndex": 271
+      "globalIndex": 271,
+      "chapterIndex": 0,
+      "chapter": "导论",
+      "chapterTitle": "马克思主义中国化时代化"
     },
     {
       "id": "judge-004",
@@ -7842,7 +8739,10 @@
       "answer": "√",
       "page": "P2",
       "pageStart": 2,
-      "globalIndex": 272
+      "globalIndex": 272,
+      "chapterIndex": 0,
+      "chapter": "导论",
+      "chapterTitle": "马克思主义中国化时代化"
     },
     {
       "id": "judge-005",
@@ -7854,7 +8754,10 @@
       "answer": "×",
       "page": "P3",
       "pageStart": 3,
-      "globalIndex": 273
+      "globalIndex": 273,
+      "chapterIndex": 0,
+      "chapter": "导论",
+      "chapterTitle": "马克思主义中国化时代化"
     },
     {
       "id": "judge-006",
@@ -7866,7 +8769,10 @@
       "answer": "×",
       "page": "P3",
       "pageStart": 3,
-      "globalIndex": 274
+      "globalIndex": 274,
+      "chapterIndex": 0,
+      "chapter": "导论",
+      "chapterTitle": "马克思主义中国化时代化"
     },
     {
       "id": "judge-007",
@@ -7878,7 +8784,10 @@
       "answer": "√",
       "page": "P3",
       "pageStart": 3,
-      "globalIndex": 275
+      "globalIndex": 275,
+      "chapterIndex": 0,
+      "chapter": "导论",
+      "chapterTitle": "马克思主义中国化时代化"
     },
     {
       "id": "judge-008",
@@ -7890,7 +8799,10 @@
       "answer": "√",
       "page": "P3",
       "pageStart": 3,
-      "globalIndex": 276
+      "globalIndex": 276,
+      "chapterIndex": 0,
+      "chapter": "导论",
+      "chapterTitle": "马克思主义中国化时代化"
     },
     {
       "id": "judge-009",
@@ -7902,7 +8814,10 @@
       "answer": "√",
       "page": "P3",
       "pageStart": 3,
-      "globalIndex": 277
+      "globalIndex": 277,
+      "chapterIndex": 0,
+      "chapter": "导论",
+      "chapterTitle": "马克思主义中国化时代化"
     },
     {
       "id": "judge-010",
@@ -7914,7 +8829,10 @@
       "answer": "√",
       "page": "P3",
       "pageStart": 3,
-      "globalIndex": 278
+      "globalIndex": 278,
+      "chapterIndex": 0,
+      "chapter": "导论",
+      "chapterTitle": "马克思主义中国化时代化"
     },
     {
       "id": "judge-011",
@@ -7926,7 +8844,10 @@
       "answer": "√",
       "page": "P3",
       "pageStart": 3,
-      "globalIndex": 279
+      "globalIndex": 279,
+      "chapterIndex": 0,
+      "chapter": "导论",
+      "chapterTitle": "马克思主义中国化时代化"
     },
     {
       "id": "judge-012",
@@ -7938,7 +8859,10 @@
       "answer": "√",
       "page": "P6",
       "pageStart": 6,
-      "globalIndex": 280
+      "globalIndex": 280,
+      "chapterIndex": 0,
+      "chapter": "导论",
+      "chapterTitle": "马克思主义中国化时代化"
     },
     {
       "id": "judge-013",
@@ -7950,7 +8874,10 @@
       "answer": "×",
       "page": "P7",
       "pageStart": 7,
-      "globalIndex": 281
+      "globalIndex": 281,
+      "chapterIndex": 0,
+      "chapter": "导论",
+      "chapterTitle": "马克思主义中国化时代化"
     },
     {
       "id": "judge-014",
@@ -7962,7 +8889,10 @@
       "answer": "×",
       "page": "P7",
       "pageStart": 7,
-      "globalIndex": 282
+      "globalIndex": 282,
+      "chapterIndex": 0,
+      "chapter": "导论",
+      "chapterTitle": "马克思主义中国化时代化"
     },
     {
       "id": "judge-015",
@@ -7974,7 +8904,10 @@
       "answer": "√",
       "page": "P7",
       "pageStart": 7,
-      "globalIndex": 283
+      "globalIndex": 283,
+      "chapterIndex": 0,
+      "chapter": "导论",
+      "chapterTitle": "马克思主义中国化时代化"
     },
     {
       "id": "judge-016",
@@ -7986,7 +8919,10 @@
       "answer": "√",
       "page": "P10",
       "pageStart": 10,
-      "globalIndex": 284
+      "globalIndex": 284,
+      "chapterIndex": 0,
+      "chapter": "导论",
+      "chapterTitle": "马克思主义中国化时代化"
     },
     {
       "id": "judge-017",
@@ -7998,7 +8934,10 @@
       "answer": "×",
       "page": "P11",
       "pageStart": 11,
-      "globalIndex": 285
+      "globalIndex": 285,
+      "chapterIndex": 0,
+      "chapter": "导论",
+      "chapterTitle": "马克思主义中国化时代化"
     },
     {
       "id": "judge-018",
@@ -8010,7 +8949,10 @@
       "answer": "×",
       "page": "P8",
       "pageStart": 8,
-      "globalIndex": 286
+      "globalIndex": 286,
+      "chapterIndex": 0,
+      "chapter": "导论",
+      "chapterTitle": "马克思主义中国化时代化"
     },
     {
       "id": "judge-019",
@@ -8022,7 +8964,10 @@
       "answer": "√",
       "page": "P10",
       "pageStart": 10,
-      "globalIndex": 287
+      "globalIndex": 287,
+      "chapterIndex": 0,
+      "chapter": "导论",
+      "chapterTitle": "马克思主义中国化时代化"
     },
     {
       "id": "judge-020",
@@ -8034,7 +8979,10 @@
       "answer": "√",
       "page": "P11",
       "pageStart": 11,
-      "globalIndex": 288
+      "globalIndex": 288,
+      "chapterIndex": 0,
+      "chapter": "导论",
+      "chapterTitle": "马克思主义中国化时代化"
     },
     {
       "id": "judge-021",
@@ -8046,7 +8994,10 @@
       "answer": "√",
       "page": "P15",
       "pageStart": 15,
-      "globalIndex": 289
+      "globalIndex": 289,
+      "chapterIndex": 1,
+      "chapter": "第一章",
+      "chapterTitle": "毛泽东思想及其历史地位"
     },
     {
       "id": "judge-022",
@@ -8058,7 +9009,10 @@
       "answer": "×",
       "page": "P16",
       "pageStart": 16,
-      "globalIndex": 290
+      "globalIndex": 290,
+      "chapterIndex": 1,
+      "chapter": "第一章",
+      "chapterTitle": "毛泽东思想及其历史地位"
     },
     {
       "id": "judge-023",
@@ -8070,7 +9024,10 @@
       "answer": "√",
       "page": "P17",
       "pageStart": 17,
-      "globalIndex": 291
+      "globalIndex": 291,
+      "chapterIndex": 1,
+      "chapter": "第一章",
+      "chapterTitle": "毛泽东思想及其历史地位"
     },
     {
       "id": "judge-024",
@@ -8082,7 +9039,10 @@
       "answer": "√",
       "page": "P18",
       "pageStart": 18,
-      "globalIndex": 292
+      "globalIndex": 292,
+      "chapterIndex": 1,
+      "chapter": "第一章",
+      "chapterTitle": "毛泽东思想及其历史地位"
     },
     {
       "id": "judge-025",
@@ -8094,7 +9054,10 @@
       "answer": "×",
       "page": "P20",
       "pageStart": 20,
-      "globalIndex": 293
+      "globalIndex": 293,
+      "chapterIndex": 1,
+      "chapter": "第一章",
+      "chapterTitle": "毛泽东思想及其历史地位"
     },
     {
       "id": "judge-026",
@@ -8106,7 +9069,10 @@
       "answer": "×",
       "page": "P18",
       "pageStart": 18,
-      "globalIndex": 294
+      "globalIndex": 294,
+      "chapterIndex": 1,
+      "chapter": "第一章",
+      "chapterTitle": "毛泽东思想及其历史地位"
     },
     {
       "id": "judge-027",
@@ -8118,7 +9084,10 @@
       "answer": "×",
       "page": "P17",
       "pageStart": 17,
-      "globalIndex": 295
+      "globalIndex": 295,
+      "chapterIndex": 1,
+      "chapter": "第一章",
+      "chapterTitle": "毛泽东思想及其历史地位"
     },
     {
       "id": "judge-028",
@@ -8130,7 +9099,10 @@
       "answer": "√",
       "page": "P25",
       "pageStart": 25,
-      "globalIndex": 296
+      "globalIndex": 296,
+      "chapterIndex": 1,
+      "chapter": "第一章",
+      "chapterTitle": "毛泽东思想及其历史地位"
     },
     {
       "id": "judge-029",
@@ -8142,7 +9114,10 @@
       "answer": "×",
       "page": "P37",
       "pageStart": 37,
-      "globalIndex": 297
+      "globalIndex": 297,
+      "chapterIndex": 1,
+      "chapter": "第一章",
+      "chapterTitle": "毛泽东思想及其历史地位"
     },
     {
       "id": "judge-030",
@@ -8154,7 +9129,10 @@
       "answer": "×",
       "page": "P21",
       "pageStart": 21,
-      "globalIndex": 298
+      "globalIndex": 298,
+      "chapterIndex": 1,
+      "chapter": "第一章",
+      "chapterTitle": "毛泽东思想及其历史地位"
     },
     {
       "id": "judge-031",
@@ -8166,7 +9144,10 @@
       "answer": "×",
       "page": "P21",
       "pageStart": 21,
-      "globalIndex": 299
+      "globalIndex": 299,
+      "chapterIndex": 1,
+      "chapter": "第一章",
+      "chapterTitle": "毛泽东思想及其历史地位"
     },
     {
       "id": "judge-032",
@@ -8178,7 +9159,10 @@
       "answer": "√",
       "page": "P25",
       "pageStart": 25,
-      "globalIndex": 300
+      "globalIndex": 300,
+      "chapterIndex": 1,
+      "chapter": "第一章",
+      "chapterTitle": "毛泽东思想及其历史地位"
     },
     {
       "id": "judge-033",
@@ -8190,7 +9174,10 @@
       "answer": "√",
       "page": "P28",
       "pageStart": 28,
-      "globalIndex": 301
+      "globalIndex": 301,
+      "chapterIndex": 1,
+      "chapter": "第一章",
+      "chapterTitle": "毛泽东思想及其历史地位"
     },
     {
       "id": "judge-034",
@@ -8202,7 +9189,10 @@
       "answer": "√",
       "page": "P29",
       "pageStart": 29,
-      "globalIndex": 302
+      "globalIndex": 302,
+      "chapterIndex": 1,
+      "chapter": "第一章",
+      "chapterTitle": "毛泽东思想及其历史地位"
     },
     {
       "id": "judge-035",
@@ -8214,7 +9204,10 @@
       "answer": "√",
       "page": "P31",
       "pageStart": 31,
-      "globalIndex": 303
+      "globalIndex": 303,
+      "chapterIndex": 1,
+      "chapter": "第一章",
+      "chapterTitle": "毛泽东思想及其历史地位"
     },
     {
       "id": "judge-036",
@@ -8226,7 +9219,10 @@
       "answer": "√",
       "page": "P29",
       "pageStart": 29,
-      "globalIndex": 304
+      "globalIndex": 304,
+      "chapterIndex": 1,
+      "chapter": "第一章",
+      "chapterTitle": "毛泽东思想及其历史地位"
     },
     {
       "id": "judge-037",
@@ -8238,7 +9234,10 @@
       "answer": "√",
       "page": "P20",
       "pageStart": 20,
-      "globalIndex": 305
+      "globalIndex": 305,
+      "chapterIndex": 1,
+      "chapter": "第一章",
+      "chapterTitle": "毛泽东思想及其历史地位"
     },
     {
       "id": "judge-038",
@@ -8250,7 +9249,10 @@
       "answer": "√",
       "page": "P21",
       "pageStart": 21,
-      "globalIndex": 306
+      "globalIndex": 306,
+      "chapterIndex": 1,
+      "chapter": "第一章",
+      "chapterTitle": "毛泽东思想及其历史地位"
     },
     {
       "id": "judge-039",
@@ -8262,7 +9264,10 @@
       "answer": "√",
       "page": "P28",
       "pageStart": 28,
-      "globalIndex": 307
+      "globalIndex": 307,
+      "chapterIndex": 1,
+      "chapter": "第一章",
+      "chapterTitle": "毛泽东思想及其历史地位"
     },
     {
       "id": "judge-040",
@@ -8274,7 +9279,10 @@
       "answer": "×",
       "page": "P30-32",
       "pageStart": 30,
-      "globalIndex": 308
+      "globalIndex": 308,
+      "chapterIndex": 1,
+      "chapter": "第一章",
+      "chapterTitle": "毛泽东思想及其历史地位"
     },
     {
       "id": "judge-041",
@@ -8286,7 +9294,10 @@
       "answer": "×",
       "page": "P41",
       "pageStart": 41,
-      "globalIndex": 309
+      "globalIndex": 309,
+      "chapterIndex": 2,
+      "chapter": "第二章",
+      "chapterTitle": "新民主主义革命理论"
     },
     {
       "id": "judge-042",
@@ -8298,7 +9309,10 @@
       "answer": "×",
       "page": "P39",
       "pageStart": 39,
-      "globalIndex": 310
+      "globalIndex": 310,
+      "chapterIndex": 2,
+      "chapter": "第二章",
+      "chapterTitle": "新民主主义革命理论"
     },
     {
       "id": "judge-043",
@@ -8310,7 +9324,10 @@
       "answer": "√",
       "page": "P40",
       "pageStart": 40,
-      "globalIndex": 311
+      "globalIndex": 311,
+      "chapterIndex": 2,
+      "chapter": "第二章",
+      "chapterTitle": "新民主主义革命理论"
     },
     {
       "id": "judge-044",
@@ -8322,7 +9339,10 @@
       "answer": "√",
       "page": "P41",
       "pageStart": 41,
-      "globalIndex": 312
+      "globalIndex": 312,
+      "chapterIndex": 2,
+      "chapter": "第二章",
+      "chapterTitle": "新民主主义革命理论"
     },
     {
       "id": "judge-045",
@@ -8334,7 +9354,10 @@
       "answer": "×",
       "page": "P44",
       "pageStart": 44,
-      "globalIndex": 313
+      "globalIndex": 313,
+      "chapterIndex": 2,
+      "chapter": "第二章",
+      "chapterTitle": "新民主主义革命理论"
     },
     {
       "id": "judge-046",
@@ -8346,7 +9369,10 @@
       "answer": "√",
       "page": "P45",
       "pageStart": 45,
-      "globalIndex": 314
+      "globalIndex": 314,
+      "chapterIndex": 2,
+      "chapter": "第二章",
+      "chapterTitle": "新民主主义革命理论"
     },
     {
       "id": "judge-047",
@@ -8358,7 +9384,10 @@
       "answer": "√",
       "page": "P47",
       "pageStart": 47,
-      "globalIndex": 315
+      "globalIndex": 315,
+      "chapterIndex": 2,
+      "chapter": "第二章",
+      "chapterTitle": "新民主主义革命理论"
     },
     {
       "id": "judge-048",
@@ -8370,7 +9399,10 @@
       "answer": "√",
       "page": "P51",
       "pageStart": 51,
-      "globalIndex": 316
+      "globalIndex": 316,
+      "chapterIndex": 2,
+      "chapter": "第二章",
+      "chapterTitle": "新民主主义革命理论"
     },
     {
       "id": "judge-049",
@@ -8382,7 +9414,10 @@
       "answer": "×",
       "page": "P47",
       "pageStart": 47,
-      "globalIndex": 317
+      "globalIndex": 317,
+      "chapterIndex": 2,
+      "chapter": "第二章",
+      "chapterTitle": "新民主主义革命理论"
     },
     {
       "id": "judge-050",
@@ -8394,7 +9429,10 @@
       "answer": "×",
       "page": "P49",
       "pageStart": 49,
-      "globalIndex": 318
+      "globalIndex": 318,
+      "chapterIndex": 2,
+      "chapter": "第二章",
+      "chapterTitle": "新民主主义革命理论"
     },
     {
       "id": "judge-051",
@@ -8406,7 +9444,10 @@
       "answer": "√",
       "page": "P52",
       "pageStart": 52,
-      "globalIndex": 319
+      "globalIndex": 319,
+      "chapterIndex": 2,
+      "chapter": "第二章",
+      "chapterTitle": "新民主主义革命理论"
     },
     {
       "id": "judge-052",
@@ -8418,7 +9459,10 @@
       "answer": "√",
       "page": "P53",
       "pageStart": 53,
-      "globalIndex": 320
+      "globalIndex": 320,
+      "chapterIndex": 2,
+      "chapter": "第二章",
+      "chapterTitle": "新民主主义革命理论"
     },
     {
       "id": "judge-053",
@@ -8430,7 +9474,10 @@
       "answer": "√",
       "page": "P53",
       "pageStart": 53,
-      "globalIndex": 321
+      "globalIndex": 321,
+      "chapterIndex": 2,
+      "chapter": "第二章",
+      "chapterTitle": "新民主主义革命理论"
     },
     {
       "id": "judge-054",
@@ -8442,7 +9489,10 @@
       "answer": "×",
       "page": "P45",
       "pageStart": 45,
-      "globalIndex": 322
+      "globalIndex": 322,
+      "chapterIndex": 2,
+      "chapter": "第二章",
+      "chapterTitle": "新民主主义革命理论"
     },
     {
       "id": "judge-055",
@@ -8454,7 +9504,10 @@
       "answer": "×",
       "page": "P56",
       "pageStart": 56,
-      "globalIndex": 323
+      "globalIndex": 323,
+      "chapterIndex": 2,
+      "chapter": "第二章",
+      "chapterTitle": "新民主主义革命理论"
     },
     {
       "id": "judge-056",
@@ -8466,7 +9519,10 @@
       "answer": "√",
       "page": "P57",
       "pageStart": 57,
-      "globalIndex": 324
+      "globalIndex": 324,
+      "chapterIndex": 2,
+      "chapter": "第二章",
+      "chapterTitle": "新民主主义革命理论"
     },
     {
       "id": "judge-057",
@@ -8478,7 +9534,10 @@
       "answer": "×",
       "page": "P59",
       "pageStart": 59,
-      "globalIndex": 325
+      "globalIndex": 325,
+      "chapterIndex": 2,
+      "chapter": "第二章",
+      "chapterTitle": "新民主主义革命理论"
     },
     {
       "id": "judge-058",
@@ -8490,7 +9549,10 @@
       "answer": "√",
       "page": "P61",
       "pageStart": 61,
-      "globalIndex": 326
+      "globalIndex": 326,
+      "chapterIndex": 2,
+      "chapter": "第二章",
+      "chapterTitle": "新民主主义革命理论"
     },
     {
       "id": "judge-059",
@@ -8502,7 +9564,10 @@
       "answer": "√",
       "page": "P63",
       "pageStart": 63,
-      "globalIndex": 327
+      "globalIndex": 327,
+      "chapterIndex": 2,
+      "chapter": "第二章",
+      "chapterTitle": "新民主主义革命理论"
     },
     {
       "id": "judge-060",
@@ -8514,7 +9579,10 @@
       "answer": "√",
       "page": "P65",
       "pageStart": 65,
-      "globalIndex": 328
+      "globalIndex": 328,
+      "chapterIndex": 2,
+      "chapter": "第二章",
+      "chapterTitle": "新民主主义革命理论"
     },
     {
       "id": "judge-061",
@@ -8526,7 +9594,10 @@
       "answer": "×",
       "page": "P78",
       "pageStart": 78,
-      "globalIndex": 329
+      "globalIndex": 329,
+      "chapterIndex": 3,
+      "chapter": "第三章",
+      "chapterTitle": "社会主义改造理论"
     },
     {
       "id": "judge-062",
@@ -8538,7 +9609,10 @@
       "answer": "×",
       "page": "P78",
       "pageStart": 78,
-      "globalIndex": 330
+      "globalIndex": 330,
+      "chapterIndex": 3,
+      "chapter": "第三章",
+      "chapterTitle": "社会主义改造理论"
     },
     {
       "id": "judge-063",
@@ -8550,7 +9624,10 @@
       "answer": "√",
       "page": "P80",
       "pageStart": 80,
-      "globalIndex": 331
+      "globalIndex": 331,
+      "chapterIndex": 3,
+      "chapter": "第三章",
+      "chapterTitle": "社会主义改造理论"
     },
     {
       "id": "judge-064",
@@ -8562,7 +9639,10 @@
       "answer": "√",
       "page": "P79",
       "pageStart": 79,
-      "globalIndex": 332
+      "globalIndex": 332,
+      "chapterIndex": 3,
+      "chapter": "第三章",
+      "chapterTitle": "社会主义改造理论"
     },
     {
       "id": "judge-065",
@@ -8574,7 +9654,10 @@
       "answer": "×",
       "page": "P84",
       "pageStart": 84,
-      "globalIndex": 333
+      "globalIndex": 333,
+      "chapterIndex": 3,
+      "chapter": "第三章",
+      "chapterTitle": "社会主义改造理论"
     },
     {
       "id": "judge-066",
@@ -8586,7 +9669,10 @@
       "answer": "√",
       "page": "P68",
       "pageStart": 68,
-      "globalIndex": 334
+      "globalIndex": 334,
+      "chapterIndex": 3,
+      "chapter": "第三章",
+      "chapterTitle": "社会主义改造理论"
     },
     {
       "id": "judge-067",
@@ -8598,7 +9684,10 @@
       "answer": "×",
       "page": "P88",
       "pageStart": 88,
-      "globalIndex": 335
+      "globalIndex": 335,
+      "chapterIndex": 3,
+      "chapter": "第三章",
+      "chapterTitle": "社会主义改造理论"
     },
     {
       "id": "judge-068",
@@ -8610,7 +9699,10 @@
       "answer": "√",
       "page": "P89",
       "pageStart": 89,
-      "globalIndex": 336
+      "globalIndex": 336,
+      "chapterIndex": 3,
+      "chapter": "第三章",
+      "chapterTitle": "社会主义改造理论"
     },
     {
       "id": "judge-069",
@@ -8622,7 +9714,10 @@
       "answer": "√",
       "page": "P89-90",
       "pageStart": 89,
-      "globalIndex": 337
+      "globalIndex": 337,
+      "chapterIndex": 3,
+      "chapter": "第三章",
+      "chapterTitle": "社会主义改造理论"
     },
     {
       "id": "judge-070",
@@ -8634,7 +9729,10 @@
       "answer": "√",
       "page": "P69",
       "pageStart": 69,
-      "globalIndex": 338
+      "globalIndex": 338,
+      "chapterIndex": 3,
+      "chapter": "第三章",
+      "chapterTitle": "社会主义改造理论"
     },
     {
       "id": "judge-071",
@@ -8646,7 +9744,10 @@
       "answer": "√",
       "page": "P90",
       "pageStart": 90,
-      "globalIndex": 339
+      "globalIndex": 339,
+      "chapterIndex": 3,
+      "chapter": "第三章",
+      "chapterTitle": "社会主义改造理论"
     },
     {
       "id": "judge-072",
@@ -8658,7 +9759,10 @@
       "answer": "√",
       "page": "P83",
       "pageStart": 83,
-      "globalIndex": 340
+      "globalIndex": 340,
+      "chapterIndex": 3,
+      "chapter": "第三章",
+      "chapterTitle": "社会主义改造理论"
     },
     {
       "id": "judge-073",
@@ -8670,7 +9774,10 @@
       "answer": "×",
       "page": "P69",
       "pageStart": 69,
-      "globalIndex": 341
+      "globalIndex": 341,
+      "chapterIndex": 3,
+      "chapter": "第三章",
+      "chapterTitle": "社会主义改造理论"
     },
     {
       "id": "judge-074",
@@ -8682,7 +9789,10 @@
       "answer": "×",
       "page": "P70",
       "pageStart": 70,
-      "globalIndex": 342
+      "globalIndex": 342,
+      "chapterIndex": 3,
+      "chapter": "第三章",
+      "chapterTitle": "社会主义改造理论"
     },
     {
       "id": "judge-075",
@@ -8694,7 +9804,10 @@
       "answer": "×",
       "page": "P72",
       "pageStart": 72,
-      "globalIndex": 343
+      "globalIndex": 343,
+      "chapterIndex": 3,
+      "chapter": "第三章",
+      "chapterTitle": "社会主义改造理论"
     },
     {
       "id": "judge-076",
@@ -8706,7 +9819,10 @@
       "answer": "√",
       "page": "P71",
       "pageStart": 71,
-      "globalIndex": 344
+      "globalIndex": 344,
+      "chapterIndex": 3,
+      "chapter": "第三章",
+      "chapterTitle": "社会主义改造理论"
     },
     {
       "id": "judge-077",
@@ -8718,7 +9834,10 @@
       "answer": "√",
       "page": "P84",
       "pageStart": 84,
-      "globalIndex": 345
+      "globalIndex": 345,
+      "chapterIndex": 3,
+      "chapter": "第三章",
+      "chapterTitle": "社会主义改造理论"
     },
     {
       "id": "judge-078",
@@ -8730,7 +9849,10 @@
       "answer": "√",
       "page": "P80",
       "pageStart": 80,
-      "globalIndex": 346
+      "globalIndex": 346,
+      "chapterIndex": 3,
+      "chapter": "第三章",
+      "chapterTitle": "社会主义改造理论"
     },
     {
       "id": "judge-079",
@@ -8742,7 +9864,10 @@
       "answer": "×",
       "page": "P80",
       "pageStart": 80,
-      "globalIndex": 347
+      "globalIndex": 347,
+      "chapterIndex": 3,
+      "chapter": "第三章",
+      "chapterTitle": "社会主义改造理论"
     },
     {
       "id": "judge-080",
@@ -8754,7 +9879,10 @@
       "answer": "×",
       "page": "P67",
       "pageStart": 67,
-      "globalIndex": 348
+      "globalIndex": 348,
+      "chapterIndex": 3,
+      "chapter": "第三章",
+      "chapterTitle": "社会主义改造理论"
     },
     {
       "id": "judge-081",
@@ -8766,7 +9894,10 @@
       "answer": "√",
       "page": "P103",
       "pageStart": 103,
-      "globalIndex": 349
+      "globalIndex": 349,
+      "chapterIndex": 4,
+      "chapter": "第四章",
+      "chapterTitle": "社会主义建设道路初步探索"
     },
     {
       "id": "judge-082",
@@ -8778,7 +9909,10 @@
       "answer": "×",
       "page": "P113",
       "pageStart": 113,
-      "globalIndex": 350
+      "globalIndex": 350,
+      "chapterIndex": 4,
+      "chapter": "第四章",
+      "chapterTitle": "社会主义建设道路初步探索"
     },
     {
       "id": "judge-083",
@@ -8790,7 +9924,10 @@
       "answer": "×",
       "page": "P93",
       "pageStart": 93,
-      "globalIndex": 351
+      "globalIndex": 351,
+      "chapterIndex": 4,
+      "chapter": "第四章",
+      "chapterTitle": "社会主义建设道路初步探索"
     },
     {
       "id": "judge-084",
@@ -8802,7 +9939,10 @@
       "answer": "×",
       "page": "P97",
       "pageStart": 97,
-      "globalIndex": 352
+      "globalIndex": 352,
+      "chapterIndex": 4,
+      "chapter": "第四章",
+      "chapterTitle": "社会主义建设道路初步探索"
     },
     {
       "id": "judge-085",
@@ -8814,7 +9954,10 @@
       "answer": "×",
       "page": "P97",
       "pageStart": 97,
-      "globalIndex": 353
+      "globalIndex": 353,
+      "chapterIndex": 4,
+      "chapter": "第四章",
+      "chapterTitle": "社会主义建设道路初步探索"
     },
     {
       "id": "judge-086",
@@ -8826,7 +9969,10 @@
       "answer": "√",
       "page": "P97",
       "pageStart": 97,
-      "globalIndex": 354
+      "globalIndex": 354,
+      "chapterIndex": 4,
+      "chapter": "第四章",
+      "chapterTitle": "社会主义建设道路初步探索"
     },
     {
       "id": "judge-087",
@@ -8838,7 +9984,10 @@
       "answer": "√",
       "page": "P97",
       "pageStart": 97,
-      "globalIndex": 355
+      "globalIndex": 355,
+      "chapterIndex": 4,
+      "chapter": "第四章",
+      "chapterTitle": "社会主义建设道路初步探索"
     },
     {
       "id": "judge-088",
@@ -8850,7 +9999,10 @@
       "answer": "×",
       "page": "P99",
       "pageStart": 99,
-      "globalIndex": 356
+      "globalIndex": 356,
+      "chapterIndex": 4,
+      "chapter": "第四章",
+      "chapterTitle": "社会主义建设道路初步探索"
     },
     {
       "id": "judge-089",
@@ -8862,7 +10014,10 @@
       "answer": "×",
       "page": "P99",
       "pageStart": 99,
-      "globalIndex": 357
+      "globalIndex": 357,
+      "chapterIndex": 4,
+      "chapter": "第四章",
+      "chapterTitle": "社会主义建设道路初步探索"
     },
     {
       "id": "judge-090",
@@ -8874,7 +10029,10 @@
       "answer": "√",
       "page": "P102",
       "pageStart": 102,
-      "globalIndex": 358
+      "globalIndex": 358,
+      "chapterIndex": 4,
+      "chapter": "第四章",
+      "chapterTitle": "社会主义建设道路初步探索"
     },
     {
       "id": "judge-091",
@@ -8886,7 +10044,10 @@
       "answer": "√",
       "page": "P103",
       "pageStart": 103,
-      "globalIndex": 359
+      "globalIndex": 359,
+      "chapterIndex": 4,
+      "chapter": "第四章",
+      "chapterTitle": "社会主义建设道路初步探索"
     },
     {
       "id": "judge-092",
@@ -8898,7 +10059,10 @@
       "answer": "√",
       "page": "P103",
       "pageStart": 103,
-      "globalIndex": 360
+      "globalIndex": 360,
+      "chapterIndex": 4,
+      "chapter": "第四章",
+      "chapterTitle": "社会主义建设道路初步探索"
     },
     {
       "id": "judge-093",
@@ -8910,7 +10074,10 @@
       "answer": "√",
       "page": "P115",
       "pageStart": 115,
-      "globalIndex": 361
+      "globalIndex": 361,
+      "chapterIndex": 4,
+      "chapter": "第四章",
+      "chapterTitle": "社会主义建设道路初步探索"
     },
     {
       "id": "judge-094",
@@ -8922,7 +10089,10 @@
       "answer": "×",
       "page": "P94",
       "pageStart": 94,
-      "globalIndex": 362
+      "globalIndex": 362,
+      "chapterIndex": 4,
+      "chapter": "第四章",
+      "chapterTitle": "社会主义建设道路初步探索"
     },
     {
       "id": "judge-095",
@@ -8934,7 +10104,10 @@
       "answer": "×",
       "page": "P99",
       "pageStart": 99,
-      "globalIndex": 363
+      "globalIndex": 363,
+      "chapterIndex": 4,
+      "chapter": "第四章",
+      "chapterTitle": "社会主义建设道路初步探索"
     },
     {
       "id": "judge-096",
@@ -8946,7 +10119,10 @@
       "answer": "×",
       "page": "P103",
       "pageStart": 103,
-      "globalIndex": 364
+      "globalIndex": 364,
+      "chapterIndex": 4,
+      "chapter": "第四章",
+      "chapterTitle": "社会主义建设道路初步探索"
     },
     {
       "id": "judge-097",
@@ -8958,7 +10134,10 @@
       "answer": "√",
       "page": "P102",
       "pageStart": 102,
-      "globalIndex": 365
+      "globalIndex": 365,
+      "chapterIndex": 4,
+      "chapter": "第四章",
+      "chapterTitle": "社会主义建设道路初步探索"
     },
     {
       "id": "judge-098",
@@ -8970,7 +10149,10 @@
       "answer": "×",
       "page": "P103",
       "pageStart": 103,
-      "globalIndex": 366
+      "globalIndex": 366,
+      "chapterIndex": 4,
+      "chapter": "第四章",
+      "chapterTitle": "社会主义建设道路初步探索"
     },
     {
       "id": "judge-099",
@@ -8982,7 +10164,10 @@
       "answer": "×",
       "page": "P98",
       "pageStart": 98,
-      "globalIndex": 367
+      "globalIndex": 367,
+      "chapterIndex": 4,
+      "chapter": "第四章",
+      "chapterTitle": "社会主义建设道路初步探索"
     },
     {
       "id": "judge-100",
@@ -8994,7 +10179,10 @@
       "answer": "√",
       "page": "P98",
       "pageStart": 98,
-      "globalIndex": 368
+      "globalIndex": 368,
+      "chapterIndex": 4,
+      "chapter": "第四章",
+      "chapterTitle": "社会主义建设道路初步探索"
     },
     {
       "id": "judge-101",
@@ -9006,7 +10194,10 @@
       "answer": "√",
       "page": "P135",
       "pageStart": 135,
-      "globalIndex": 369
+      "globalIndex": 369,
+      "chapterIndex": 6,
+      "chapter": "第六章",
+      "chapterTitle": "邓小平理论"
     },
     {
       "id": "judge-102",
@@ -9018,7 +10209,10 @@
       "answer": "√",
       "page": "P129",
       "pageStart": 129,
-      "globalIndex": 370
+      "globalIndex": 370,
+      "chapterIndex": 5,
+      "chapter": "第五章",
+      "chapterTitle": "中国特色社会主义理论体系形成发展"
     },
     {
       "id": "judge-103",
@@ -9030,7 +10224,10 @@
       "answer": "×",
       "page": "P147",
       "pageStart": 147,
-      "globalIndex": 371
+      "globalIndex": 371,
+      "chapterIndex": 6,
+      "chapter": "第六章",
+      "chapterTitle": "邓小平理论"
     },
     {
       "id": "judge-104",
@@ -9042,7 +10239,10 @@
       "answer": "√",
       "page": "P140",
       "pageStart": 140,
-      "globalIndex": 372
+      "globalIndex": 372,
+      "chapterIndex": 6,
+      "chapter": "第六章",
+      "chapterTitle": "邓小平理论"
     },
     {
       "id": "judge-105",
@@ -9054,7 +10254,10 @@
       "answer": "×",
       "page": "P120",
       "pageStart": 120,
-      "globalIndex": 373
+      "globalIndex": 373,
+      "chapterIndex": 5,
+      "chapter": "第五章",
+      "chapterTitle": "中国特色社会主义理论体系形成发展"
     },
     {
       "id": "judge-106",
@@ -9066,7 +10269,10 @@
       "answer": "√",
       "page": "P135",
       "pageStart": 135,
-      "globalIndex": 374
+      "globalIndex": 374,
+      "chapterIndex": 6,
+      "chapter": "第六章",
+      "chapterTitle": "邓小平理论"
     },
     {
       "id": "judge-107",
@@ -9078,7 +10284,10 @@
       "answer": "×",
       "page": "P138",
       "pageStart": 138,
-      "globalIndex": 375
+      "globalIndex": 375,
+      "chapterIndex": 6,
+      "chapter": "第六章",
+      "chapterTitle": "邓小平理论"
     },
     {
       "id": "judge-108",
@@ -9090,7 +10299,10 @@
       "answer": "√",
       "page": "P136",
       "pageStart": 136,
-      "globalIndex": 376
+      "globalIndex": 376,
+      "chapterIndex": 6,
+      "chapter": "第六章",
+      "chapterTitle": "邓小平理论"
     },
     {
       "id": "judge-109",
@@ -9102,7 +10314,10 @@
       "answer": "√",
       "page": "P135",
       "pageStart": 135,
-      "globalIndex": 377
+      "globalIndex": 377,
+      "chapterIndex": 6,
+      "chapter": "第六章",
+      "chapterTitle": "邓小平理论"
     },
     {
       "id": "judge-110",
@@ -9114,7 +10329,10 @@
       "answer": "√",
       "page": "P132",
       "pageStart": 132,
-      "globalIndex": 378
+      "globalIndex": 378,
+      "chapterIndex": 5,
+      "chapter": "第五章",
+      "chapterTitle": "中国特色社会主义理论体系形成发展"
     },
     {
       "id": "judge-111",
@@ -9126,7 +10344,10 @@
       "answer": "√",
       "page": "P154",
       "pageStart": 154,
-      "globalIndex": 379
+      "globalIndex": 379,
+      "chapterIndex": 6,
+      "chapter": "第六章",
+      "chapterTitle": "邓小平理论"
     },
     {
       "id": "judge-112",
@@ -9138,7 +10359,10 @@
       "answer": "√",
       "page": "P160",
       "pageStart": 160,
-      "globalIndex": 380
+      "globalIndex": 380,
+      "chapterIndex": 6,
+      "chapter": "第六章",
+      "chapterTitle": "邓小平理论"
     },
     {
       "id": "judge-113",
@@ -9150,7 +10374,10 @@
       "answer": "√",
       "page": "P167",
       "pageStart": 167,
-      "globalIndex": 381
+      "globalIndex": 381,
+      "chapterIndex": 6,
+      "chapter": "第六章",
+      "chapterTitle": "邓小平理论"
     },
     {
       "id": "judge-114",
@@ -9162,7 +10389,10 @@
       "answer": "√",
       "page": "P167",
       "pageStart": 167,
-      "globalIndex": 382
+      "globalIndex": 382,
+      "chapterIndex": 6,
+      "chapter": "第六章",
+      "chapterTitle": "邓小平理论"
     },
     {
       "id": "judge-115",
@@ -9174,7 +10404,10 @@
       "answer": "×",
       "page": "P152",
       "pageStart": 152,
-      "globalIndex": 383
+      "globalIndex": 383,
+      "chapterIndex": 6,
+      "chapter": "第六章",
+      "chapterTitle": "邓小平理论"
     },
     {
       "id": "judge-116",
@@ -9186,7 +10419,10 @@
       "answer": "√",
       "page": "P171",
       "pageStart": 171,
-      "globalIndex": 384
+      "globalIndex": 384,
+      "chapterIndex": 6,
+      "chapter": "第六章",
+      "chapterTitle": "邓小平理论"
     },
     {
       "id": "judge-117",
@@ -9198,7 +10434,10 @@
       "answer": "×",
       "page": "P188",
       "pageStart": 188,
-      "globalIndex": 385
+      "globalIndex": 385,
+      "chapterIndex": 6,
+      "chapter": "第六章",
+      "chapterTitle": "邓小平理论"
     },
     {
       "id": "judge-118",
@@ -9210,7 +10449,10 @@
       "answer": "√",
       "page": "P163",
       "pageStart": 163,
-      "globalIndex": 386
+      "globalIndex": 386,
+      "chapterIndex": 6,
+      "chapter": "第六章",
+      "chapterTitle": "邓小平理论"
     },
     {
       "id": "judge-119",
@@ -9222,7 +10464,10 @@
       "answer": "×",
       "page": "P180",
       "pageStart": 180,
-      "globalIndex": 387
+      "globalIndex": 387,
+      "chapterIndex": 6,
+      "chapter": "第六章",
+      "chapterTitle": "邓小平理论"
     },
     {
       "id": "judge-120",
@@ -9234,7 +10479,10 @@
       "answer": "√",
       "page": "P151",
       "pageStart": 151,
-      "globalIndex": 388
+      "globalIndex": 388,
+      "chapterIndex": 6,
+      "chapter": "第六章",
+      "chapterTitle": "邓小平理论"
     },
     {
       "id": "judge-121",
@@ -9246,7 +10494,10 @@
       "answer": "√",
       "page": "P172",
       "pageStart": 172,
-      "globalIndex": 389
+      "globalIndex": 389,
+      "chapterIndex": 6,
+      "chapter": "第六章",
+      "chapterTitle": "邓小平理论"
     },
     {
       "id": "judge-122",
@@ -9258,7 +10509,10 @@
       "answer": "×",
       "page": "P160",
       "pageStart": 160,
-      "globalIndex": 390
+      "globalIndex": 390,
+      "chapterIndex": 6,
+      "chapter": "第六章",
+      "chapterTitle": "邓小平理论"
     },
     {
       "id": "judge-123",
@@ -9270,7 +10524,10 @@
       "answer": "×",
       "page": "P151",
       "pageStart": 151,
-      "globalIndex": 391
+      "globalIndex": 391,
+      "chapterIndex": 6,
+      "chapter": "第六章",
+      "chapterTitle": "邓小平理论"
     },
     {
       "id": "judge-124",
@@ -9282,7 +10539,10 @@
       "answer": "×",
       "page": "P168",
       "pageStart": 168,
-      "globalIndex": 392
+      "globalIndex": 392,
+      "chapterIndex": 6,
+      "chapter": "第六章",
+      "chapterTitle": "邓小平理论"
     },
     {
       "id": "judge-125",
@@ -9294,7 +10554,10 @@
       "answer": "×",
       "page": "P164",
       "pageStart": 164,
-      "globalIndex": 393
+      "globalIndex": 393,
+      "chapterIndex": 6,
+      "chapter": "第六章",
+      "chapterTitle": "邓小平理论"
     },
     {
       "id": "judge-126",
@@ -9306,7 +10569,10 @@
       "answer": "√",
       "page": "P167",
       "pageStart": 167,
-      "globalIndex": 394
+      "globalIndex": 394,
+      "chapterIndex": 6,
+      "chapter": "第六章",
+      "chapterTitle": "邓小平理论"
     },
     {
       "id": "judge-127",
@@ -9318,7 +10584,10 @@
       "answer": "√",
       "page": "P183",
       "pageStart": 183,
-      "globalIndex": 395
+      "globalIndex": 395,
+      "chapterIndex": 6,
+      "chapter": "第六章",
+      "chapterTitle": "邓小平理论"
     },
     {
       "id": "judge-128",
@@ -9330,7 +10599,10 @@
       "answer": "√",
       "page": "P168",
       "pageStart": 168,
-      "globalIndex": 396
+      "globalIndex": 396,
+      "chapterIndex": 6,
+      "chapter": "第六章",
+      "chapterTitle": "邓小平理论"
     },
     {
       "id": "judge-129",
@@ -9342,7 +10614,10 @@
       "answer": "√",
       "page": "P171",
       "pageStart": 171,
-      "globalIndex": 397
+      "globalIndex": 397,
+      "chapterIndex": 6,
+      "chapter": "第六章",
+      "chapterTitle": "邓小平理论"
     },
     {
       "id": "judge-130",
@@ -9354,7 +10629,10 @@
       "answer": "√",
       "page": "P185",
       "pageStart": 185,
-      "globalIndex": 398
+      "globalIndex": 398,
+      "chapterIndex": 6,
+      "chapter": "第六章",
+      "chapterTitle": "邓小平理论"
     },
     {
       "id": "judge-131",
@@ -9366,7 +10644,10 @@
       "answer": "×",
       "page": "P171",
       "pageStart": 171,
-      "globalIndex": 399
+      "globalIndex": 399,
+      "chapterIndex": 6,
+      "chapter": "第六章",
+      "chapterTitle": "邓小平理论"
     },
     {
       "id": "judge-132",
@@ -9378,7 +10659,10 @@
       "answer": "√",
       "page": "P169",
       "pageStart": 169,
-      "globalIndex": 400
+      "globalIndex": 400,
+      "chapterIndex": 6,
+      "chapter": "第六章",
+      "chapterTitle": "邓小平理论"
     },
     {
       "id": "judge-133",
@@ -9390,7 +10674,10 @@
       "answer": "×",
       "page": "P191",
       "pageStart": 191,
-      "globalIndex": 401
+      "globalIndex": 401,
+      "chapterIndex": 7,
+      "chapter": "第七章",
+      "chapterTitle": "“三个代表”重要思想"
     },
     {
       "id": "judge-134",
@@ -9402,7 +10689,10 @@
       "answer": "√",
       "page": "P191",
       "pageStart": 191,
-      "globalIndex": 402
+      "globalIndex": 402,
+      "chapterIndex": 7,
+      "chapter": "第七章",
+      "chapterTitle": "“三个代表”重要思想"
     },
     {
       "id": "judge-135",
@@ -9414,7 +10704,10 @@
       "answer": "√",
       "page": "P216",
       "pageStart": 216,
-      "globalIndex": 403
+      "globalIndex": 403,
+      "chapterIndex": 7,
+      "chapter": "第七章",
+      "chapterTitle": "“三个代表”重要思想"
     },
     {
       "id": "judge-136",
@@ -9426,7 +10719,10 @@
       "answer": "√",
       "page": "P226",
       "pageStart": 226,
-      "globalIndex": 404
+      "globalIndex": 404,
+      "chapterIndex": 7,
+      "chapter": "第七章",
+      "chapterTitle": "“三个代表”重要思想"
     },
     {
       "id": "judge-137",
@@ -9438,7 +10734,10 @@
       "answer": "×",
       "page": "P193",
       "pageStart": 193,
-      "globalIndex": 405
+      "globalIndex": 405,
+      "chapterIndex": 7,
+      "chapter": "第七章",
+      "chapterTitle": "“三个代表”重要思想"
     },
     {
       "id": "judge-138",
@@ -9450,7 +10749,10 @@
       "answer": "×",
       "page": "P201",
       "pageStart": 201,
-      "globalIndex": 406
+      "globalIndex": 406,
+      "chapterIndex": 7,
+      "chapter": "第七章",
+      "chapterTitle": "“三个代表”重要思想"
     },
     {
       "id": "judge-139",
@@ -9462,7 +10764,10 @@
       "answer": "×",
       "page": "P201",
       "pageStart": 201,
-      "globalIndex": 407
+      "globalIndex": 407,
+      "chapterIndex": 7,
+      "chapter": "第七章",
+      "chapterTitle": "“三个代表”重要思想"
     },
     {
       "id": "judge-140",
@@ -9474,7 +10779,10 @@
       "answer": "√",
       "page": "P222",
       "pageStart": 222,
-      "globalIndex": 408
+      "globalIndex": 408,
+      "chapterIndex": 7,
+      "chapter": "第七章",
+      "chapterTitle": "“三个代表”重要思想"
     },
     {
       "id": "judge-141",
@@ -9486,7 +10794,10 @@
       "answer": "√",
       "page": "P195",
       "pageStart": 195,
-      "globalIndex": 409
+      "globalIndex": 409,
+      "chapterIndex": 7,
+      "chapter": "第七章",
+      "chapterTitle": "“三个代表”重要思想"
     },
     {
       "id": "judge-142",
@@ -9498,7 +10809,10 @@
       "answer": "×",
       "page": "P196",
       "pageStart": 196,
-      "globalIndex": 410
+      "globalIndex": 410,
+      "chapterIndex": 7,
+      "chapter": "第七章",
+      "chapterTitle": "“三个代表”重要思想"
     },
     {
       "id": "judge-143",
@@ -9510,7 +10824,10 @@
       "answer": "√",
       "page": "P196",
       "pageStart": 196,
-      "globalIndex": 411
+      "globalIndex": 411,
+      "chapterIndex": 7,
+      "chapter": "第七章",
+      "chapterTitle": "“三个代表”重要思想"
     },
     {
       "id": "judge-144",
@@ -9522,7 +10839,10 @@
       "answer": "√",
       "page": "P222",
       "pageStart": 222,
-      "globalIndex": 412
+      "globalIndex": 412,
+      "chapterIndex": 7,
+      "chapter": "第七章",
+      "chapterTitle": "“三个代表”重要思想"
     },
     {
       "id": "judge-145",
@@ -9534,7 +10854,10 @@
       "answer": "×",
       "page": "P210",
       "pageStart": 210,
-      "globalIndex": 413
+      "globalIndex": 413,
+      "chapterIndex": 7,
+      "chapter": "第七章",
+      "chapterTitle": "“三个代表”重要思想"
     },
     {
       "id": "judge-146",
@@ -9546,7 +10869,10 @@
       "answer": "√",
       "page": "P191",
       "pageStart": 191,
-      "globalIndex": 414
+      "globalIndex": 414,
+      "chapterIndex": 7,
+      "chapter": "第七章",
+      "chapterTitle": "“三个代表”重要思想"
     },
     {
       "id": "judge-147",
@@ -9558,7 +10884,10 @@
       "answer": "√",
       "page": "P193",
       "pageStart": 193,
-      "globalIndex": 415
+      "globalIndex": 415,
+      "chapterIndex": 7,
+      "chapter": "第七章",
+      "chapterTitle": "“三个代表”重要思想"
     },
     {
       "id": "judge-148",
@@ -9570,7 +10899,10 @@
       "answer": "√",
       "page": "P221",
       "pageStart": 221,
-      "globalIndex": 416
+      "globalIndex": 416,
+      "chapterIndex": 7,
+      "chapter": "第七章",
+      "chapterTitle": "“三个代表”重要思想"
     },
     {
       "id": "judge-149",
@@ -9582,7 +10914,10 @@
       "answer": "×",
       "page": "P195",
       "pageStart": 195,
-      "globalIndex": 417
+      "globalIndex": 417,
+      "chapterIndex": 7,
+      "chapter": "第七章",
+      "chapterTitle": "“三个代表”重要思想"
     },
     {
       "id": "judge-150",
@@ -9594,7 +10929,10 @@
       "answer": "√",
       "page": "P220",
       "pageStart": 220,
-      "globalIndex": 418
+      "globalIndex": 418,
+      "chapterIndex": 7,
+      "chapter": "第七章",
+      "chapterTitle": "“三个代表”重要思想"
     },
     {
       "id": "judge-151",
@@ -9606,7 +10944,10 @@
       "answer": "√",
       "page": "P223",
       "pageStart": 223,
-      "globalIndex": 419
+      "globalIndex": 419,
+      "chapterIndex": 7,
+      "chapter": "第七章",
+      "chapterTitle": "“三个代表”重要思想"
     },
     {
       "id": "judge-152",
@@ -9618,7 +10959,10 @@
       "answer": "√",
       "page": "P221",
       "pageStart": 221,
-      "globalIndex": 420
+      "globalIndex": 420,
+      "chapterIndex": 7,
+      "chapter": "第七章",
+      "chapterTitle": "“三个代表”重要思想"
     },
     {
       "id": "judge-153",
@@ -9630,7 +10974,10 @@
       "answer": "√",
       "page": "P229",
       "pageStart": 229,
-      "globalIndex": 421
+      "globalIndex": 421,
+      "chapterIndex": 8,
+      "chapter": "第八章",
+      "chapterTitle": "科学发展观"
     },
     {
       "id": "judge-154",
@@ -9642,7 +10989,10 @@
       "answer": "√",
       "page": "P229",
       "pageStart": 229,
-      "globalIndex": 422
+      "globalIndex": 422,
+      "chapterIndex": 8,
+      "chapter": "第八章",
+      "chapterTitle": "科学发展观"
     },
     {
       "id": "judge-155",
@@ -9654,7 +11004,10 @@
       "answer": "√",
       "page": "P232-233",
       "pageStart": 232,
-      "globalIndex": 423
+      "globalIndex": 423,
+      "chapterIndex": 8,
+      "chapter": "第八章",
+      "chapterTitle": "科学发展观"
     },
     {
       "id": "judge-156",
@@ -9666,7 +11019,10 @@
       "answer": "√",
       "page": "P236",
       "pageStart": 236,
-      "globalIndex": 424
+      "globalIndex": 424,
+      "chapterIndex": 8,
+      "chapter": "第八章",
+      "chapterTitle": "科学发展观"
     },
     {
       "id": "judge-157",
@@ -9678,7 +11034,10 @@
       "answer": "×",
       "page": "P254",
       "pageStart": 254,
-      "globalIndex": 425
+      "globalIndex": 425,
+      "chapterIndex": 8,
+      "chapter": "第八章",
+      "chapterTitle": "科学发展观"
     },
     {
       "id": "judge-158",
@@ -9690,7 +11049,10 @@
       "answer": "×",
       "page": "P250",
       "pageStart": 250,
-      "globalIndex": 426
+      "globalIndex": 426,
+      "chapterIndex": 8,
+      "chapter": "第八章",
+      "chapterTitle": "科学发展观"
     },
     {
       "id": "judge-159",
@@ -9702,7 +11064,10 @@
       "answer": "×",
       "page": "P247",
       "pageStart": 247,
-      "globalIndex": 427
+      "globalIndex": 427,
+      "chapterIndex": 8,
+      "chapter": "第八章",
+      "chapterTitle": "科学发展观"
     },
     {
       "id": "judge-160",
@@ -9714,7 +11079,10 @@
       "answer": "×",
       "page": "P243",
       "pageStart": 243,
-      "globalIndex": 428
+      "globalIndex": 428,
+      "chapterIndex": 8,
+      "chapter": "第八章",
+      "chapterTitle": "科学发展观"
     },
     {
       "id": "judge-161",
@@ -9726,7 +11094,10 @@
       "answer": "√",
       "page": "P241",
       "pageStart": 241,
-      "globalIndex": 429
+      "globalIndex": 429,
+      "chapterIndex": 8,
+      "chapter": "第八章",
+      "chapterTitle": "科学发展观"
     },
     {
       "id": "judge-162",
@@ -9738,7 +11109,10 @@
       "answer": "√",
       "page": "P233",
       "pageStart": 233,
-      "globalIndex": 430
+      "globalIndex": 430,
+      "chapterIndex": 8,
+      "chapter": "第八章",
+      "chapterTitle": "科学发展观"
     },
     {
       "id": "judge-163",
@@ -9750,7 +11124,10 @@
       "answer": "√",
       "page": "P257",
       "pageStart": 257,
-      "globalIndex": 431
+      "globalIndex": 431,
+      "chapterIndex": 8,
+      "chapter": "第八章",
+      "chapterTitle": "科学发展观"
     },
     {
       "id": "judge-164",
@@ -9762,7 +11139,10 @@
       "answer": "√",
       "page": "P241",
       "pageStart": 241,
-      "globalIndex": 432
+      "globalIndex": 432,
+      "chapterIndex": 8,
+      "chapter": "第八章",
+      "chapterTitle": "科学发展观"
     },
     {
       "id": "judge-165",
@@ -9774,7 +11154,10 @@
       "answer": "√",
       "page": "P259",
       "pageStart": 259,
-      "globalIndex": 433
+      "globalIndex": 433,
+      "chapterIndex": 8,
+      "chapter": "第八章",
+      "chapterTitle": "科学发展观"
     },
     {
       "id": "judge-166",
@@ -9786,7 +11169,10 @@
       "answer": "×",
       "page": "P241",
       "pageStart": 241,
-      "globalIndex": 434
+      "globalIndex": 434,
+      "chapterIndex": 8,
+      "chapter": "第八章",
+      "chapterTitle": "科学发展观"
     },
     {
       "id": "judge-167",
@@ -9798,7 +11184,10 @@
       "answer": "√",
       "page": "P260",
       "pageStart": 260,
-      "globalIndex": 435
+      "globalIndex": 435,
+      "chapterIndex": 8,
+      "chapter": "第八章",
+      "chapterTitle": "科学发展观"
     },
     {
       "id": "judge-168",
@@ -9810,7 +11199,10 @@
       "answer": "√",
       "page": "P244",
       "pageStart": 244,
-      "globalIndex": 436
+      "globalIndex": 436,
+      "chapterIndex": 8,
+      "chapter": "第八章",
+      "chapterTitle": "科学发展观"
     },
     {
       "id": "judge-169",
@@ -9822,7 +11214,10 @@
       "answer": "√",
       "page": "P259",
       "pageStart": 259,
-      "globalIndex": 437
+      "globalIndex": 437,
+      "chapterIndex": 8,
+      "chapter": "第八章",
+      "chapterTitle": "科学发展观"
     },
     {
       "id": "judge-170",
@@ -9834,7 +11229,10 @@
       "answer": "×",
       "page": "P250",
       "pageStart": 250,
-      "globalIndex": 438
+      "globalIndex": 438,
+      "chapterIndex": 8,
+      "chapter": "第八章",
+      "chapterTitle": "科学发展观"
     },
     {
       "id": "judge-171",
@@ -9846,7 +11244,10 @@
       "answer": "×",
       "page": "P244",
       "pageStart": 244,
-      "globalIndex": 439
+      "globalIndex": 439,
+      "chapterIndex": 8,
+      "chapter": "第八章",
+      "chapterTitle": "科学发展观"
     },
     {
       "id": "judge-172",
@@ -9858,7 +11259,10 @@
       "answer": "×",
       "page": "P247",
       "pageStart": 247,
-      "globalIndex": 440
+      "globalIndex": 440,
+      "chapterIndex": 8,
+      "chapter": "第八章",
+      "chapterTitle": "科学发展观"
     }
   ]
 }
