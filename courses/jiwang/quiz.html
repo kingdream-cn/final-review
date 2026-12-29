@@ -1637,14 +1637,23 @@ init();
 <div id="review-hub-float" role="navigation" aria-label="返回复习总站与快捷键控制">
   <a href="../../index.html">🏠 总站</a>
   <span class="hub-sep" aria-hidden="true"></span>
-  <button type="button" id="review-hub-space-toggle" aria-pressed="true" title="电脑端按空格键跳转到下一题（点击开关，五科通用）">␣ 空格下题: 开</button>
+  <button type="button" id="review-hub-space-toggle" aria-pressed="true" title="电脑端按空格：选完先提交答案，出结果解析后再按空格跳下一题（点击开关，五科通用）">␣ 空格提交/下题: 开</button>
   <button type="button" id="review-hub-float-close" title="本次浏览隐藏悬浮按钮" aria-label="隐藏悬浮按钮">×</button>
 </div>
 <script>
   (function () {
     var KEY = 'review_hub_space_next_v1';
     var NEXT_IDS = ['#qz-next', '#btnNext', '#nextBtn', '#btn-next-q', '#pNextBtn', '#eNextBtn', '#esNextBtn'];
+    var SUBMIT_IDS = ['#btnSubmit', '#pSubmitMultiBtn'];
     var NEXT_TEXT_RE = /^下一题(?:\s*[→›>])?$/;
+    var SUBMIT_TEXT_RE = /^(?:提交答案|确认提交答案|查看参考要点|查看参考答案|显示参考答案|揭晓正确答案)(?:[\s（(].*)?$/;
+    var FEEDBACK_SELECTORS = [
+      '#qz-fb.ok', '#qz-fb.bad', '#qz-fb #subj-ok',
+      '#feedback.ok', '#feedback.bad', '#feedback.subj',
+      '.banner.ok', '.banner.bad',
+      '.q-feedback.ok', '.q-feedback.bad', '.q-feedback.info',
+      '.feedback-box.feedback-ok', '.feedback-box.feedback-err'
+    ];
     var NON_TEXT_INPUT_TYPES = { button: 1, submit: 1, reset: 1, checkbox: 1, radio: 1 };
 
     var el = document.getElementById('review-hub-float');
@@ -1672,7 +1681,7 @@ init();
     function renderToggle() {
       if (!toggleBtn) return;
       toggleBtn.setAttribute('aria-pressed', enabled ? 'true' : 'false');
-      toggleBtn.textContent = enabled ? '␣ 空格下题: 开' : '␣ 空格下题: 关';
+      toggleBtn.textContent = enabled ? '␣ 空格提交/下题: 开' : '␣ 空格提交/下题: 关';
     }
 
     function pulseToggle() {
@@ -1696,7 +1705,18 @@ init();
       return false;
     }
 
-    function isClickableNext(node) {
+    function isVisibleNode(node) {
+      if (!node) return false;
+      if (el.contains(node)) return false;
+      if (node.closest && node.closest('[hidden], .hidden')) return false;
+      var st = window.getComputedStyle ? window.getComputedStyle(node) : null;
+      if (st && (st.display === 'none' || st.visibility === 'hidden' || st.opacity === '0')) return false;
+      var rect = node.getBoundingClientRect();
+      if (!(rect.width > 0 && rect.height > 0)) return false;
+      return ((node.textContent || '').trim().length > 0);
+    }
+
+    function isClickableBtn(node) {
       if (!node || node.disabled || node.getAttribute('aria-disabled') === 'true') return false;
       if (el.contains(node)) return false;
       if (node.closest && node.closest('[hidden], .hidden')) return false;
@@ -1706,17 +1726,42 @@ init();
       return rect.width > 0 && rect.height > 0;
     }
 
-    function findNextButton() {
-      for (var i = 0; i < NEXT_IDS.length; i++) {
-        var byId = document.querySelector(NEXT_IDS[i]);
-        if (isClickableNext(byId)) return byId;
+    function hasVisibleFeedback() {
+      for (var i = 0; i < FEEDBACK_SELECTORS.length; i++) {
+        var nodes = document.querySelectorAll(FEEDBACK_SELECTORS[i]);
+        for (var j = 0; j < nodes.length; j++) {
+          if (isVisibleNode(nodes[j])) return true;
+        }
+      }
+      return false;
+    }
+
+    function findSubmitButton() {
+      for (var i = 0; i < SUBMIT_IDS.length; i++) {
+        var byId = document.querySelector(SUBMIT_IDS[i]);
+        if (isClickableBtn(byId)) return byId;
       }
       var candidates = document.querySelectorAll('button, a.btn, [role="button"]');
       for (var j = 0; j < candidates.length; j++) {
         var c = candidates[j];
         if (el.contains(c)) continue;
         var txt = (c.textContent || '').trim();
-        if (NEXT_TEXT_RE.test(txt) && isClickableNext(c)) return c;
+        if (SUBMIT_TEXT_RE.test(txt) && isClickableBtn(c)) return c;
+      }
+      return null;
+    }
+
+    function findNextButton() {
+      for (var i = 0; i < NEXT_IDS.length; i++) {
+        var byId = document.querySelector(NEXT_IDS[i]);
+        if (isClickableBtn(byId)) return byId;
+      }
+      var candidates = document.querySelectorAll('button, a.btn, [role="button"]');
+      for (var j = 0; j < candidates.length; j++) {
+        var c = candidates[j];
+        if (el.contains(c)) continue;
+        var txt = (c.textContent || '').trim();
+        if (NEXT_TEXT_RE.test(txt) && isClickableBtn(c)) return c;
       }
       return null;
     }
@@ -1759,8 +1804,14 @@ init();
       if (isEditable(e.target) || isEditable(document.activeElement)) return;
       if (document.querySelector('dialog[open]')) return;
 
-      var nextBtn = findNextButton();
-      if (!nextBtn) return;
+      var targetBtn = null;
+      if (!hasVisibleFeedback()) {
+        targetBtn = findSubmitButton();
+      }
+      if (!targetBtn) {
+        targetBtn = findNextButton();
+      }
+      if (!targetBtn) return;
 
       e.preventDefault();
       if (typeof e.stopImmediatePropagation === 'function') e.stopImmediatePropagation();
@@ -1768,10 +1819,13 @@ init();
       var active = document.activeElement;
       if (active && active !== document.body && typeof active.blur === 'function') {
         var activeTag = (active.tagName || '').toUpperCase();
-        if (activeTag === 'BUTTON' || activeTag === 'A') active.blur();
+        var activeType = activeTag === 'INPUT' ? (active.getAttribute('type') || 'text').toLowerCase() : '';
+        if (activeTag === 'BUTTON' || activeTag === 'A' || (activeTag === 'INPUT' && NON_TEXT_INPUT_TYPES[activeType])) {
+          active.blur();
+        }
       }
 
-      nextBtn.click();
+      targetBtn.click();
       pulseToggle();
     }, true);
   })();
