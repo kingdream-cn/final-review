@@ -154,6 +154,45 @@ def require_file(path: Path, label: str) -> Path:
     return path
 
 
+def copy_web_bundle(entry: Path, out_dir: Path) -> None:
+    """将入口 HTML 及其同级静态资源（assets/data/js/css/img/images 及同目录前端文件）复制到目标目录。"""
+    entry_dir = entry.parent
+    has_assets = any((entry_dir / sub).is_dir() for sub in ("assets", "data", "js", "css", "img", "images"))
+    has_siblings = any(
+        p.is_file() and p.suffix.lower() in {".js", ".css"}
+        for p in entry_dir.iterdir()
+    )
+
+    if has_assets or has_siblings:
+        for sub in ("assets", "data", "js", "css", "img", "images"):
+            sub_dir = entry_dir / sub
+            if sub_dir.is_dir():
+                for src in sub_dir.rglob("*"):
+                    if not src.is_file():
+                        continue
+                    ext = src.suffix.lower()
+                    if ext in FORBIDDEN_EXTS or ext not in ALLOWED_EXTS:
+                        continue
+                    rel = src.relative_to(entry_dir)
+                    if ext in {".html", ".htm"}:
+                        write_html_with_float(src, out_dir / rel)
+                    else:
+                        copy_file(src, out_dir / rel)
+        for src in entry_dir.iterdir():
+            if not src.is_file():
+                continue
+            ext = src.suffix.lower()
+            if src == entry:
+                write_html_with_float(src, out_dir / "index.html")
+            elif ext in ALLOWED_EXTS and ext not in FORBIDDEN_EXTS:
+                if ext in {".html", ".htm"}:
+                    write_html_with_float(src, out_dir / src.name)
+                else:
+                    copy_file(src, out_dir / src.name)
+    else:
+        write_html_with_float(entry, out_dir / "index.html")
+
+
 def sync_tongxin() -> dict:
     src = require_file(
         ROOT / "通信原理/04_在线练习与刷题网页/刷题网页/index.html",
@@ -161,7 +200,7 @@ def sync_tongxin() -> dict:
     )
     out_dir = COURSES / "tongxin"
     reset_dir(out_dir)
-    write_html_with_float(src, out_dir / "index.html")
+    copy_web_bundle(src, out_dir)
     print(f"[OK] tongxin -> {out_dir / 'index.html'}")
     return {"ready": True, "entry": "./courses/tongxin/index.html"}
 
@@ -208,17 +247,10 @@ def sync_xigai() -> dict:
 def sync_maogai() -> dict:
     base = ROOT / "毛概"
     index_src = require_file(base / "index.html", "毛概 index.html")
-    styles_src = require_file(base / "assets/styles.css", "毛概 styles.css")
-    app_src = require_file(base / "assets/app.js", "毛概 app.js")
-    data_src = require_file(base / "data/questions.js", "毛概 questions.js")
-
     out_dir = COURSES / "maogai"
     reset_dir(out_dir)
-    write_html_with_float(index_src, out_dir / "index.html")
-    copy_file(styles_src, out_dir / "assets/styles.css")
-    copy_file(app_src, out_dir / "assets/app.js")
-    copy_file(data_src, out_dir / "data/questions.js")
-    print(f"[OK] maogai  -> {out_dir / 'index.html'} (+ assets/, data/questions.js)")
+    copy_web_bundle(index_src, out_dir)
+    print(f"[OK] maogai  -> {out_dir / 'index.html'} (bundle)")
     return {"ready": True, "entry": "./courses/maogai/index.html"}
 
 
@@ -281,43 +313,6 @@ def detect_storage_keys(entry_dir: Path, entry_html: Path) -> list[str]:
     return keys
 
 
-def copy_gaopin_bundle(entry: Path, out_dir: Path) -> None:
-    entry_dir = entry.parent
-    # 判断是否存在同级静态资源目录或 js/css
-    has_assets = any((entry_dir / sub).is_dir() for sub in ("assets", "data", "js", "css"))
-    has_siblings = any(
-        p.is_file() and p.suffix.lower() in {".js", ".css"}
-        for p in entry_dir.iterdir()
-    )
-
-    if has_assets or has_siblings:
-        for sub in ("assets", "data", "js", "css", "img", "images"):
-            sub_dir = entry_dir / sub
-            if sub_dir.is_dir():
-                for src in sub_dir.rglob("*"):
-                    if not src.is_file():
-                        continue
-                    ext = src.suffix.lower()
-                    if ext in FORBIDDEN_EXTS or ext not in ALLOWED_EXTS:
-                        continue
-                    rel = src.relative_to(entry_dir)
-                    if ext in {".html", ".htm"}:
-                        write_html_with_float(src, out_dir / rel)
-                    else:
-                        copy_file(src, out_dir / rel)
-        for src in entry_dir.iterdir():
-            if not src.is_file():
-                continue
-            ext = src.suffix.lower()
-            if src == entry:
-                write_html_with_float(src, out_dir / "index.html")
-            elif ext in {".js", ".css", ".svg", ".png", ".jpg", ".jpeg", ".webp", ".ico", ".json"}:
-                if ext not in FORBIDDEN_EXTS:
-                    copy_file(src, out_dir / src.name)
-    else:
-        write_html_with_float(entry, out_dir / "index.html")
-
-
 def write_gaopin_placeholder(out_dir: Path) -> None:
     html = """<!doctype html>
 <html lang="zh-CN">
@@ -327,101 +322,25 @@ def write_gaopin_placeholder(out_dir: Path) -> None:
   <title>高频电子线路 · 制作中</title>
   <link rel="icon" type="image/svg+xml" href="../../icon.svg">
   <style>
-    :root {
-      color-scheme: light dark;
-      --bg: #f6f8fa;
-      --card: #ffffff;
-      --text: #0f172a;
-      --muted: #64748b;
-      --line: #e2e8f0;
-      --accent: #0284c7;
-      --accent-soft: #e0f2fe;
-    }
-    @media (prefers-color-scheme: dark) {
-      :root {
-        --bg: #0f172a;
-        --card: #1e293b;
-        --text: #f1f5f9;
-        --muted: #94a3b8;
-        --line: #334155;
-        --accent: #38bdf8;
-        --accent-soft: rgba(56, 189, 248, 0.16);
-      }
-    }
-    * { box-sizing: border-box; }
     body {
-      margin: 0;
-      min-height: 100vh;
-      display: grid;
-      place-items: center;
-      padding: 24px;
-      background: var(--bg);
-      color: var(--text);
+      margin: 0; min-height: 100vh; display: grid; place-items: center; padding: 24px;
+      background: #f6f8fa; color: #0f172a;
       font-family: system-ui, -apple-system, "Segoe UI", "PingFang SC", "Microsoft YaHei", sans-serif;
     }
     .card {
-      width: 100%;
-      max-width: 520px;
-      background: var(--card);
-      border: 1px solid var(--line);
-      border-radius: 20px;
-      padding: 32px 28px;
-      box-shadow: 0 12px 32px rgba(15, 23, 42, 0.08);
+      max-width: 520px; width: 100%; background: #fff; border: 1px solid #e2e8f0;
+      border-radius: 20px; padding: 32px 28px; box-shadow: 0 12px 32px rgba(15,23,42,.08);
     }
-    .badge {
-      display: inline-block;
-      padding: 4px 10px;
-      border-radius: 999px;
-      background: var(--accent-soft);
-      color: var(--accent);
-      font-size: 12px;
-      font-weight: 700;
-      margin-bottom: 14px;
-    }
-    h1 {
-      margin: 0 0 10px;
-      font-size: 24px;
-      letter-spacing: -0.02em;
-    }
-    p {
-      margin: 0 0 14px;
-      color: var(--muted);
-      line-height: 1.7;
-      font-size: 14.5px;
-    }
-    pre {
-      margin: 14px 0 22px;
-      padding: 12px 14px;
-      border-radius: 12px;
-      background: var(--bg);
-      border: 1px solid var(--line);
-      overflow-x: auto;
-      font-size: 13px;
-      color: var(--text);
-    }
-    .btn {
-      display: inline-flex;
-      align-items: center;
-      gap: 6px;
-      padding: 10px 18px;
-      border-radius: 12px;
-      background: var(--accent);
-      color: #fff;
-      text-decoration: none;
-      font-weight: 600;
-      font-size: 14px;
-    }
-    .btn:hover { opacity: 0.92; }
+    h1 { margin: 0 0 10px; font-size: 24px; }
+    p { margin: 0 0 14px; color: #64748b; line-height: 1.7; font-size: 14.5px; }
+    a { display: inline-block; padding: 10px 18px; border-radius: 12px; background: #0284c7; color: #fff; text-decoration: none; font-weight: 600; font-size: 14px; }
   </style>
 </head>
 <body>
   <main class="card">
-    <span class="badge">制作中 · 待同步</span>
-    <h1>高频电子线路</h1>
-    <p>这门课的复习网页还在制作中，总站已经提前预留好入口。</p>
-    <p>等 <code>高频/</code> 目录下的网页做好后，只需在 <code>review-hub/</code> 目录运行下面这行命令，总站就会自动探测、点亮卡片并推送上线：</p>
-    <pre><code>cd review-hub &amp;&amp; ./deploy.sh</code></pre>
-    <a class="btn" href="../../index.html">← 返回复习总站</a>
+    <h1>高频电子线路（待同步）</h1>
+    <p>未检测到网页入口，完成后在 <code>review-hub/</code> 目录运行 <code>./deploy.sh</code> 即可自动接入。</p>
+    <a href="../../index.html">← 返回复习总站</a>
   </main>
 </body>
 </html>
@@ -434,7 +353,8 @@ def sync_gaopin() -> dict:
     out_dir = COURSES / "gaopin"
     reset_dir(out_dir)
 
-    entry = find_gaopin_entry(gaopin_root)
+    preferred = gaopin_root / "07_复习网页/index.html"
+    entry = preferred if preferred.is_file() else find_gaopin_entry(gaopin_root)
     if entry is None:
         write_gaopin_placeholder(out_dir)
         print(f"[--] gaopin  -> 未检测到 HTML，已生成占位页 ({out_dir / 'index.html'})")
@@ -444,7 +364,7 @@ def sync_gaopin() -> dict:
             "detectedKeys": [],
         }
 
-    copy_gaopin_bundle(entry, out_dir)
+    copy_web_bundle(entry, out_dir)
     detected_keys = detect_storage_keys(entry.parent, entry)
     print(f"[OK] gaopin  -> {entry.relative_to(ROOT)} => {out_dir / 'index.html'} (keys: {detected_keys})")
     return {
