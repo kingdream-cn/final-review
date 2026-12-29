@@ -132,6 +132,15 @@ img{max-width:100%;height:auto}.zoomable{cursor:zoom-in;border:1px solid var(--l
 .choice-row input{margin-top:6px;accent-color:var(--accent)}
 .question-nav{display:flex;align-items:center;justify-content:space-between;gap:10px;margin:18px 0 6px}
 .tf-row{display:flex;gap:12px;margin:14px 0}.tf-row .btn{min-width:120px}
+.tf-row .btn.tf-correct{border-color:var(--ok);background:var(--ok-bg);color:var(--ok);font-weight:700}
+.mode-switch{display:inline-flex;border:1px solid var(--line);border-radius:8px;overflow:hidden;background:var(--bg)}
+.mode-switch button{border:0;border-radius:0;min-height:34px;padding:4px 12px;background:transparent;color:var(--muted)}
+.mode-switch button:hover{background:var(--soft);color:var(--ink)}
+.mode-switch button[aria-pressed="true"]{background:var(--accent);color:#fff;font-weight:600}
+#qz-mode-mem[aria-pressed="true"]{background:var(--ok);color:#fff;font-weight:600}
+.choice-row .ans-pill{margin-left:auto;font-size:12px;color:var(--ok);font-weight:600;white-space:nowrap}
+.mem-banner{padding:8px 12px;border-radius:8px;background:var(--ok-bg);border:1px solid #9bd2b3;color:var(--ok);font-size:13px;margin:0 0 12px}
+.fill-correct{border-color:var(--ok)!important;background:var(--ok-bg)!important;color:var(--ok)!important;font-weight:600}
 /* Right TOC */
 #right-toc{position:fixed;top:98px;right:20px;bottom:24px;width:210px;overflow:auto;padding:0 0 0 15px;border-left:1px solid var(--line);z-index:8;scrollbar-width:thin}
 .right-toc-title{font-size:12.5px;font-weight:700;color:var(--ink);margin-bottom:10px;letter-spacing:.05em}
@@ -1534,7 +1543,7 @@ RTT 偏差 RTTd（新）     = (1 − β) × RTTd（旧） + β × |RTTs − RTT
 <ul>
   <li>非本课程的物联网/无线资料已按你的要求（信工专业不考）于 2026-12-29 从目录中删除。</li>
   <li>原在线 HTML 题库（290 题）暂未并入本页答题中心。</li>
-  <li>原 <code>计网刷题.html</code> 保持<strong>原样未修改</strong>（仍为 417 题）；本页答题中心共 <strong>490 题</strong>（合集 389 默认 + 信工测验 71 + 去年卷 28 + 课堂重点 2），使用独立本地存储键 <code>cn-study-room-*</code>，互不覆盖。</li>
+  <li>原 <code>计网刷题.html</code> 保持<strong>原样未修改</strong>（仍为 417 题）；本页答题中心共 <strong>490 题</strong>（合集 389 默认 + 信工测验 71 + 去年卷 28 + 课堂重点 2），支持刷题模式 / 背题模式（直接显示答案，不占刷题进度）一键切换，使用独立本地存储键 <code>cn-study-room-*</code>，互不覆盖。</li>
 </ul>
 
 <h2>四、掌握标准提醒</h2>
@@ -1778,7 +1787,10 @@ calcTcp();
 const bank=JSON.parse(document.getElementById('qdata').textContent);
 const root=$('question-center');
 const KEY='cn-study-room-answers-v1';
+const MODE_KEY='cn-study-room-quiz-mode-v1';
 let rec={};try{rec=JSON.parse(localStorage.getItem(KEY)||'{}')}catch{}
+let mode='drill';
+try{const m=localStorage.getItem(MODE_KEY);if(m==='memorize'||m==='drill')mode=m}catch{}
 const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(rec))}catch{};updateCounts()};
 const typeNames={single:'单选题',multi:'不定项',tf:'判断题',fill:'填空题',subj:'主观/综合'};
 const chapNames=[['all','全部章节'],['1','概述'],['2','物理层'],['3','数据链路层'],['4','网络层'],['5','传输层'],['6','应用层'],['word','Word·去年卷子']];
@@ -1787,7 +1799,7 @@ const normFill=s=>String(s||'').normalize('NFKC').toLowerCase().replace(/[\s。�
 let list=[], pos=0, multiSel=new Set();
 root.innerHTML=`
 <h2>490 题答题与错题中心</h2>
-<p class="small muted">默认题池为《计算机网络各层测试题合集.pdf》<strong>389 题</strong>；可切换信工章节测验 71 题、Word 去年卷子 28 题、课堂重点 2 题或全部 490 题。本页记录独立保存，不影响原 <code>计网刷题.html</code>。</p>
+<p class="small muted">默认题池为《计算机网络各层测试题合集.pdf》<strong>389 题</strong>；可切换信工章节测验 71 题、Word 去年卷子 28 题、课堂重点 2 题或全部 490 题。支持「刷题模式 / 背题模式（直接显示答案，不占刷题进度）」一键切换；本页记录独立保存，不影响原 <code>计网刷题.html</code>。</p>
 <div class="quiz-toolbar">
   <label class="field">题库来源<select id="qz-src"><option value="pdf" selected>合集 PDF（默认 389 题）</option><option value="ziliao">信工章节测验（71 题）</option><option value="word">Word 去年卷子（28 题）</option><option value="class">课堂重点（2 题）</option><option value="all">全部来源（490 题）</option></select></label>
   <label class="field">章节<select id="qz-chap">${chapNames.map(([k,v])=>`<option value="${k}">${v}</option>`).join('')}</select></label>
@@ -1795,7 +1807,11 @@ root.innerHTML=`
   <label class="field">状态<select id="qz-state"><option value="all">全部状态</option><option value="todo">未刷</option><option value="wrong">错题本</option><option value="ok">已答对</option><option value="flag">仅存疑题 (7)</option></select></label>
 </div>
 <div class="quiz-options-row">
-  <input id="qz-search" type="search" placeholder="搜题干关键词，如 CRC、ARP…" style="padding:7px 11px;border:1px solid var(--line);border-radius:7px;background:var(--bg);min-width:220px;flex:1">
+  <div class="mode-switch" role="group" aria-label="刷题或背题模式">
+    <button class="btn sm" id="qz-mode-drill" aria-pressed="true">刷题模式</button>
+    <button class="btn sm" id="qz-mode-mem" aria-pressed="false">背题模式（直显答案）</button>
+  </div>
+  <input id="qz-search" type="search" placeholder="搜题干关键词，如 CRC、ARP…" style="padding:7px 11px;border:1px solid var(--line);border-radius:7px;background:var(--bg);min-width:190px;flex:1">
   <button class="btn sm" id="qz-shuffle">随机打乱</button>
   <button class="btn sm" id="qz-export">导出进度</button>
   <button class="btn sm" id="qz-import-btn">导入进度</button>
@@ -1803,6 +1819,7 @@ root.innerHTML=`
   <button class="btn sm" id="qz-reset">重置进度</button>
 </div>
 <div class="quiz-stat-bar" id="qz-stats" role="status"></div>
+<div id="qz-mem-banner" class="mem-banner" hidden>背题模式已开启：直接高亮并显示正确答案，浏览不计入已答进度与错题本；背熟后切回「刷题模式」即可重新自测（支持键盘 ← / → 快速翻题）。</div>
 <div id="qz-body"></div>
 <div class="question-nav">
   <button class="btn" id="qz-prev">← 上一题</button>
@@ -1844,13 +1861,21 @@ function applyFilter(shuffle=false){
   pos=0; renderQ(); updateCounts();
 }
 
+function syncModeUI(){
+  const isMem=mode==='memorize';
+  $('qz-mode-drill').setAttribute('aria-pressed',String(!isMem));
+  $('qz-mode-mem').setAttribute('aria-pressed',String(isMem));
+  $('qz-mem-banner').hidden=!isMem;
+  try{localStorage.setItem(MODE_KEY,mode)}catch{}
+}
+
 function renderQ(){
   const body=$('qz-body');
   $('qz-pos').textContent=list.length?`${pos+1} / ${list.length}`:'0 / 0';
   $('qz-prev').disabled=pos<=0;
   $('qz-next').disabled=pos>=list.length-1;
   if(!list.length){body.innerHTML='<div class="result">当前筛选下没有题目，请调整来源、章节、题型或状态。</div>';return}
-  const q=list[pos], r=rec[q.id];
+  const q=list[pos], r=rec[q.id], isMem=mode==='memorize';
   multiSel=new Set();
   const flagBadge=q.flag?`<span class="tag warn" title="${esc(q.flagNote||'存疑')}">⚠ 存疑</span>`:'';
   const statBadge=r?.ok===true?'<span class="tag">✓ 已答对</span>':r?.ok===false?'<span class="tag warn">✗ 错题</span>':'<span class="small muted">未作答</span>';
@@ -1879,83 +1904,149 @@ function renderQ(){
 
   if(q.type==='single'){
     inp.className='answer-options';
+    const ansOpt=(q.options||[]).find(x=>x.key===q.answer);
     (q.options||[]).forEach(o=>{
       const btn=document.createElement('button');
       btn.className='choice-row';btn.style.textAlign='left';btn.style.width='100%';
-      btn.innerHTML=`<strong>${esc(o.key)}.</strong><span>${esc(o.text)}</span>`;
-      btn.onclick=()=>{
-        const ok=o.key===q.answer;
-        $$('#qz-input .choice-row').forEach(b=>b.classList.remove('correct','wrong'));
-        btn.classList.add(ok?'correct':'wrong');
-        const ansOpt=(q.options||[]).find(x=>x.key===q.answer);
-        showAns(ok,o.key,`正确答案：<strong>${esc(q.answer)}</strong>${ansOpt?' · '+esc(ansOpt.text):''}`);
-      };
+      const isRight=o.key===q.answer;
+      btn.innerHTML=`<strong>${esc(o.key)}.</strong><span>${esc(o.text)}</span>${isMem&&isRight?'<span class="ans-pill">✓ 正确答案</span>':''}`;
+      if(isMem){
+        if(isRight)btn.classList.add('correct');
+        btn.onclick=()=>{fb.className='result ok';fb.innerHTML=`<strong>背题模式 · 正确答案：${esc(q.answer)}</strong>${ansOpt?' · '+esc(ansOpt.text):''}`};
+      }else{
+        btn.onclick=()=>{
+          const ok=o.key===q.answer;
+          $$('#qz-input .choice-row').forEach(b=>b.classList.remove('correct','wrong'));
+          btn.classList.add(ok?'correct':'wrong');
+          showAns(ok,o.key,`正确答案：<strong>${esc(q.answer)}</strong>${ansOpt?' · '+esc(ansOpt.text):''}`);
+        };
+      }
       inp.append(btn);
     });
+    if(isMem){
+      fb.className='result ok';
+      fb.innerHTML=`<strong>背题模式 · 正确答案：${esc(q.answer)}</strong>${ansOpt?' · '+esc(ansOpt.text):''}`;
+    }
   }else if(q.type==='multi'){
     inp.className='answer-options';
+    const target=[...String(q.answer)].sort().join('');
+    const ansText=(q.options||[]).filter(x=>target.includes(x.key)).map(x=>`${x.key}. ${x.text}`).join('；');
     (q.options||[]).forEach(o=>{
       const label=document.createElement('label');label.className='choice-row';
       const cb=document.createElement('input');cb.type='checkbox';cb.value=o.key;
-      cb.onchange=()=>{if(cb.checked)multiSel.add(o.key);else multiSel.delete(o.key);label.classList.toggle('selected',cb.checked)};
-      label.append(cb);
-      const sp=document.createElement('span');sp.innerHTML=`<strong>${esc(o.key)}.</strong> ${esc(o.text)}`;
-      label.append(sp);inp.append(label);
+      const isRight=target.includes(o.key);
+      if(isMem){
+        cb.checked=isRight;
+        cb.disabled=true;
+        if(isRight)label.classList.add('correct');
+        label.append(cb);
+        const sp=document.createElement('span');sp.innerHTML=`<strong>${esc(o.key)}.</strong> ${esc(o.text)}`;
+        label.append(sp);
+        if(isRight){const pill=document.createElement('span');pill.className='ans-pill';pill.textContent='✓ 正确';label.append(pill)}
+      }else{
+        cb.onchange=()=>{if(cb.checked)multiSel.add(o.key);else multiSel.delete(o.key);label.classList.toggle('selected',cb.checked)};
+        label.append(cb);
+        const sp=document.createElement('span');sp.innerHTML=`<strong>${esc(o.key)}.</strong> ${esc(o.text)}`;
+        label.append(sp);
+      }
+      inp.append(label);
     });
-    const sub=document.createElement('button');sub.className='btn primary';sub.textContent='提交答案';
-    sub.onclick=()=>{
-      const chosen=[...multiSel].sort().join('');
-      if(!chosen){fb.className='result';fb.textContent='请至少勾选一项。';return}
-      const target=[...String(q.answer)].sort().join('');
-      const ok=chosen===target;
-      const ansText=(q.options||[]).filter(x=>target.includes(x.key)).map(x=>`${x.key}. ${x.text}`).join('；');
-      showAns(ok,chosen,`你选：${chosen}　|　正确答案：<strong>${esc(target)}</strong><br>${esc(ansText)}`);
-    };
-    act.append(sub);
+    if(isMem){
+      fb.className='result ok';
+      fb.innerHTML=`<strong>背题模式 · 正确答案：${esc(target)}</strong><br>${esc(ansText)}`;
+    }else{
+      const sub=document.createElement('button');sub.className='btn primary';sub.textContent='提交答案';
+      sub.onclick=()=>{
+        const chosen=[...multiSel].sort().join('');
+        if(!chosen){fb.className='result';fb.textContent='请至少勾选一项。';return}
+        const ok=chosen===target;
+        showAns(ok,chosen,`你选：${chosen}　|　正确答案：<strong>${esc(target)}</strong><br>${esc(ansText)}`);
+      };
+      act.append(sub);
+    }
   }else if(q.type==='tf'){
     inp.className='tf-row';
     ['对','错'].forEach(v=>{
-      const btn=document.createElement('button');btn.className='btn';btn.textContent=v;
-      btn.onclick=()=>{
-        const ok=v===q.answer;
-        showAns(ok,v,`正确答案：<strong>${esc(q.answer)}</strong>`);
-      };
+      const btn=document.createElement('button');btn.className='btn';
+      const isRight=v===q.answer;
+      btn.textContent=isMem&&isRight?`${v} ✓`:v;
+      if(isMem){
+        if(isRight)btn.classList.add('tf-correct');
+        btn.onclick=()=>{fb.className='result ok';fb.innerHTML=`<strong>背题模式 · 正确答案：${esc(q.answer)}</strong>`};
+      }else{
+        btn.onclick=()=>{
+          const ok=v===q.answer;
+          showAns(ok,v,`正确答案：<strong>${esc(q.answer)}</strong>`);
+        };
+      }
       inp.append(btn);
     });
+    if(isMem){
+      fb.className='result ok';
+      fb.innerHTML=`<strong>背题模式 · 正确答案：${esc(q.answer)}</strong>`;
+    }
   }else if(q.type==='fill'){
-    const n=q.blanks||(Array.isArray(q.answer)?q.answer.length:1);
+    const targets=Array.isArray(q.answer)?q.answer:[String(q.answer)];
+    const n=q.blanks||targets.length;
     inp.className='fields';
     const inputs=[];
     for(let i=0;i<n;i++){
       const lb=document.createElement('label');lb.className='field';lb.textContent=`第 ${i+1} 空`;
-      const ip=document.createElement('input');ip.type='text';ip.autocomplete='off';ip.placeholder='输入答案后提交';
+      const ip=document.createElement('input');ip.type='text';ip.autocomplete='off';
+      if(isMem){
+        ip.value=targets[i]??'';
+        ip.readOnly=true;
+        ip.className='fill-correct';
+      }else{
+        ip.placeholder='输入答案后提交';
+      }
       lb.append(ip);inp.append(lb);inputs.push(ip);
     }
-    const sub=document.createElement('button');sub.className='btn primary';sub.textContent='提交答案';
-    sub.onclick=()=>{
-      const vals=inputs.map(x=>x.value.trim());
-      if(vals.some(v=>!v)){fb.className='result';fb.textContent='请先填完所有空再提交。';return}
-      const targets=Array.isArray(q.answer)?q.answer:[String(q.answer)];
-      const normUser=vals.map(normFill), normTgt=targets.map(normFill);
-      const ok=q.unordered
-        ? JSON.stringify([...normUser].sort())===JSON.stringify([...normTgt].sort())
-        : normUser.every((v,i)=>v===normTgt[i]);
-      showAns(ok,vals.join(' / '),`你的填写：${esc(vals.join(' / '))}　|　正确答案：<strong>${esc(targets.join(' / '))}</strong>${q.unordered?'（顺序不限）':''}`);
-    };
-    inputs.forEach(ip=>ip.addEventListener('keydown',e=>{if(e.key==='Enter')sub.click()}));
-    act.append(sub);
+    if(isMem){
+      fb.className='result ok';
+      fb.innerHTML=`<strong>背题模式 · 正确答案：${esc(targets.join(' / '))}</strong>${q.unordered?'（顺序不限）':''}`;
+    }else{
+      const sub=document.createElement('button');sub.className='btn primary';sub.textContent='提交答案';
+      sub.onclick=()=>{
+        const vals=inputs.map(x=>x.value.trim());
+        if(vals.some(v=>!v)){fb.className='result';fb.textContent='请先填完所有空再提交。';return}
+        const normUser=vals.map(normFill), normTgt=targets.map(normFill);
+        const ok=q.unordered
+          ? JSON.stringify([...normUser].sort())===JSON.stringify([...normTgt].sort())
+          : normUser.every((v,i)=>v===normTgt[i]);
+        showAns(ok,vals.join(' / '),`你的填写：${esc(vals.join(' / '))}　|　正确答案：<strong>${esc(targets.join(' / '))}</strong>${q.unordered?'（顺序不限）':''}`);
+      };
+      inputs.forEach(ip=>ip.addEventListener('keydown',e=>{if(e.key==='Enter')sub.click()}));
+      act.append(sub);
+    }
   }else{
-    inp.innerHTML=`<label class="field">写下你的思路/关键步骤（仅作自检）<textarea rows="4" placeholder="先写条件、公式、步骤与单位，再展开参考要点…"></textarea></label>`;
-    const showBtn=document.createElement('button');showBtn.className='btn primary';showBtn.textContent='查看参考要点';
-    showBtn.onclick=()=>{
-      fb.className='result';
-      fb.innerHTML=`<strong>参考要点（自拟，请独立核对）</strong><br>${esc(q.answer).replaceAll('\n','<br>')}<div style="margin-top:12px;display:flex;gap:10px;flex-wrap:wrap"><button class="btn primary sm" id="subj-ok">✓ 我会做（记为通过）</button><button class="btn sm" id="subj-bad">✗ 不会（加入错题本）</button></div>`;
-      $('subj-ok').onclick=()=>showAns(true,'self-ok','已记录为会做。');
-      $('subj-bad').onclick=()=>showAns(false,'self-bad','已加入错题本，建议重做变式。');
-    };
-    act.append(showBtn);
+    if(isMem){
+      fb.className='result ok';
+      fb.innerHTML=`<strong>背题模式 · 参考要点（自拟，请独立核对）</strong><br>${esc(q.answer).replaceAll('\n','<br>')}`;
+    }else{
+      inp.innerHTML=`<label class="field">写下你的思路/关键步骤（仅作自检）<textarea rows="4" placeholder="先写条件、公式、步骤与单位，再展开参考要点…"></textarea></label>`;
+      const showBtn=document.createElement('button');showBtn.className='btn primary';showBtn.textContent='查看参考要点';
+      showBtn.onclick=()=>{
+        fb.className='result';
+        fb.innerHTML=`<strong>参考要点（自拟，请独立核对）</strong><br>${esc(q.answer).replaceAll('\n','<br>')}<div style="margin-top:12px;display:flex;gap:10px;flex-wrap:wrap"><button class="btn primary sm" id="subj-ok">✓ 我会做（记为通过）</button><button class="btn sm" id="subj-bad">✗ 不会（加入错题本）</button></div>`;
+        $('subj-ok').onclick=()=>showAns(true,'self-ok','已记录为会做。');
+        $('subj-bad').onclick=()=>showAns(false,'self-bad','已加入错题本，建议重做变式。');
+      };
+      act.append(showBtn);
+    }
   }
 }
+
+$('qz-mode-drill').onclick=()=>{if(mode!=='drill'){mode='drill';syncModeUI();renderQ()}};
+$('qz-mode-mem').onclick=()=>{if(mode!=='memorize'){mode='memorize';syncModeUI();renderQ()}};
+document.addEventListener('keydown',e=>{
+  if(e.ctrlKey||e.metaKey||e.altKey)return;
+  const tag=(document.activeElement?.tagName||'').toUpperCase();
+  if(tag==='INPUT'||tag==='TEXTAREA'||tag==='SELECT')return;
+  if($('practice').hidden||$('lab-quiz').hidden)return;
+  if(e.key==='ArrowLeft'&&pos>0){pos--;renderQ()}
+  else if(e.key==='ArrowRight'&&pos<list.length-1){pos++;renderQ()}
+});
 
 $('qz-prev').onclick=()=>{if(pos>0){pos--;renderQ()}};
 $('qz-next').onclick=()=>{if(pos<list.length-1){pos++;renderQ()}};
@@ -1981,8 +2072,10 @@ window.applyQuizRoute=(scope,type)=>{
   else if(['2','3','4','5','6'].includes(scope)){$('qz-src').value='pdf';$('qz-chap').value=scope}
   if(type==='flag'){$('qz-state').value='flag';$('qz-type').value='all'}
   else{$('qz-state').value='all';$('qz-type').value=type||'all'}
-  applyFilter(false);
+  syncModeUI();
+applyFilter(false);
 };
+syncModeUI();
 applyFilter(false);
 })();
 </script>
