@@ -6,11 +6,11 @@
 
 | 课程 | 路径 | 当前说明 |
 | :--- | :--- | :--- |
-| 通信原理 | `./courses/tongxin/index.html` | 507 题 · 10 章重点笔记 · 计算与设计大题 |
-| 高频电子线路 | `./courses/gaopin/index.html` | 325 客观题 · 42 简答 · 考纲与电路图解 |
-| 计算机网络 | `./courses/jiwang/study.html` / `quiz.html` | 图解复习室 + 独立 389 题刷题页 |
-| 习概 | `./courses/xigai/index.html` | 18 章 · 227 客观题 + 6 论述 + 模拟卷 |
-| 毛概 | `./courses/maogai/index.html` | 2023 版 · 440 道单选/多选/判断 |
+| 通信原理 | `./courses/tongxin/index.html` | 507 题 · 10 章重点笔记 · 12 道计算与设计大题 |
+| 高频电子线路 | `./courses/gaopin/index.html` | 325 客观题 · 42 简答 · 15 条考纲、手写笔记与真题图库 |
+| 计算机网络 | `./courses/jiwang/study.html` / `quiz.html` | 图解 6 章+附录 · 6 大推演实验室 · 490 题库 + 独立 389 题刷题页 |
+| 习概 | `./courses/xigai/index.html` | 18 章总览 · 227 客观题 + 6 思考题 · 整体/分章刷 |
+| 毛概 | `./courses/maogai/index.html` | 9 章总览 · 440 客观题 · 整体/分章 + 模拟考 |
 
 ## 后续优化任意单科网页后的 3 种更新方式
 

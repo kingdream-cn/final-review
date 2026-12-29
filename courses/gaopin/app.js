@@ -733,6 +733,164 @@
   }
 
   /* ================= TAB 3: PROBLEMS & CALCULATORS ================= */
+  function renderRetestExam() {
+    const rx = STUDY.retestExamA;
+    if (!rx) return;
+    const wrap = $("#sub-retest");
+    const pagesHtml = rx.pages.map((p, idx) => `
+      <div class="retest-page-tile" data-rxpage="${idx}" title="${escapeHtml(p.label)}">
+        <img src="${p.src}" loading="lazy" alt="${escapeHtml(p.label)}" />
+        <span>${escapeHtml(p.label)}</span>
+      </div>
+    `).join("");
+
+    const mcqRows = rx.mcq.map((m) => `
+      <tr>
+        <td style="text-align:center;">${m.no}</td>
+        <td>${escapeHtml(m.stem)}</td>
+        <td class="ans-cell">${escapeHtml(m.ans)}</td>
+        <td><strong>${escapeHtml(m.text)}</strong></td>
+        <td class="${m.note.includes("⚠") ? "note-bad" : "muted"}">${escapeHtml(m.note)}</td>
+      </tr>
+    `).join("");
+
+    const tfRows = rx.tf.map((t) => `
+      <tr>
+        <td style="text-align:center;">${t.no}</td>
+        <td>${escapeHtml(t.stem)}</td>
+        <td class="ans-cell ${t.ans === "对" ? "ans-ok" : "ans-bad"}">${escapeHtml(t.ans)}</td>
+        <td class="muted">${escapeHtml(t.note)}</td>
+      </tr>
+    `).join("");
+
+    const qaCards = rx.qa.map((q) => `
+      <div style="border-top:1px solid var(--border);padding:12px 0;">
+        <div style="display:flex;gap:8px;align-items:center;flex-wrap:wrap;margin-bottom:4px;">
+          <span class="idx-badge">${q.no}</span>
+          <strong>${escapeHtml(q.title)}</strong>
+          <span class="tag tag-blue">${escapeHtml(q.syllabusRef)}</span>
+        </div>
+        <p style="margin:6px 0 0 38px;font-size:0.93rem;">${q.answer}</p>
+        ${q.pitfall ? `<div class="pitfall-box" style="margin-left:38px;">${q.pitfall}</div>` : ""}
+      </div>
+    `).join("");
+
+    const compCards = rx.comprehensive.map((c) => `
+      <div style="border-top:1px solid var(--border);padding:12px 0;">
+        <div style="display:flex;gap:8px;align-items:center;flex-wrap:wrap;margin-bottom:6px;">
+          <span class="idx-badge">${c.no}</span>
+          <strong>${escapeHtml(c.title)}</strong>
+          <span class="tag tag-warn">${escapeHtml(c.syllabusRef)}</span>
+        </div>
+        <ul class="bullet-list" style="margin-left:22px;">
+          ${c.steps.map((s) => `<li>${s}</li>`).join("")}
+        </ul>
+        ${c.pitfall ? `<div class="pitfall-box" style="margin-left:38px;">${c.pitfall}</div>` : ""}
+      </div>
+    `).join("");
+
+    wrap.innerHTML = `
+      <div class="hero-card">
+        <div class="hero-head">
+          <div>
+            <h2>${escapeHtml(rx.title)}</h2>
+            <p class="muted">${escapeHtml(rx.warning)}</p>
+          </div>
+          <button class="btn btn-outline btn-sm" id="btn-rx-view-all">查看大图翻页</button>
+        </div>
+        <div class="retest-strip">${pagesHtml}</div>
+      </div>
+
+      <div class="card-stack">
+        <article class="study-card open">
+          <div class="study-card-head">
+            <div class="study-title-wrap"><span class="idx-badge">一</span><span class="study-title">单项选择题 15 题纠偏速查表（30 分）</span></div>
+            <span class="tag tag-warn">已标出卷面错题</span>
+          </div>
+          <div class="study-card-body">
+            <div class="table-wrap">
+              <table>
+                <thead><tr><th>题号</th><th>题干摘要</th><th>答案</th><th>正确选项内容（背这个）</th><th>原卷备注</th></tr></thead>
+                <tbody>${mcqRows}</tbody>
+              </table>
+            </div>
+          </div>
+        </article>
+
+        <article class="study-card open">
+          <div class="study-card-head">
+            <div class="study-title-wrap"><span class="idx-badge">二</span><span class="study-title">判断题 15 题纠偏速查表（15 分）</span></div>
+            <span class="tag tag-blue">15/15 题库原话</span>
+          </div>
+          <div class="study-card-body">
+            <div class="table-wrap">
+              <table>
+                <thead><tr><th>题号</th><th>题干</th><th>答案</th><th>核心简析</th></tr></thead>
+                <tbody>${tfRows}</tbody>
+              </table>
+            </div>
+          </div>
+        </article>
+
+        <article class="study-card open">
+          <div class="study-card-head">
+            <div class="study-title-wrap"><span class="idx-badge">三</span><span class="study-title">问答与画图题 5 题完整标准答案（25 分）</span></div>
+            <span class="tag tag-warn">含三-3重点纠偏</span>
+          </div>
+          <div class="study-card-body">${qaCards}</div>
+        </article>
+
+        <article class="study-card open">
+          <div class="study-card-head">
+            <div class="study-title-wrap"><span class="idx-badge">四</span><span class="study-title">综合计算与电路分析 3 题纠偏精解（30 分）</span></div>
+            <span class="tag tag-warn">含四-1/四-2纠偏</span>
+          </div>
+          <div class="study-card-body">${compCards}</div>
+        </article>
+      </div>
+    `;
+
+    $$("#sub-retest .study-card-head").forEach((h) => {
+      h.addEventListener("click", () => h.closest(".study-card").classList.toggle("open"));
+    });
+    const openRxLb = (i) => openLightbox(rx.pages.map((p) => ({ src: p.src, caption: p.label })), i);
+    $("#btn-rx-view-all").addEventListener("click", () => openRxLb(0));
+    $$("#sub-retest [data-rxpage]").forEach((tile) => {
+      tile.addEventListener("click", () => openRxLb(Number(tile.dataset.rxpage)));
+    });
+  }
+
+  function renderHandwrittenNotes() {
+    const notes = STUDY.handwrittenNotes || [];
+    const wrap = $("#sub-notes");
+    wrap.innerHTML = notes.map((n, idx) => `
+      <article class="paper-card">
+        <div class="paper-grid">
+          <div class="paper-photo-box">
+            <img src="${n.img}" loading="lazy" alt="${escapeHtml(n.title)}" data-note-idx="${idx}" />
+            <p class="muted" style="text-align:center;margin:6px 0 0;">点击放大/旋转查看清晰手写原图</p>
+          </div>
+          <div class="paper-content">
+            <div style="display:flex;gap:6px;flex-wrap:wrap;margin-bottom:6px;">
+              <span class="tag tag-blue">${escapeHtml(n.syllabusRef)}</span>
+              <span class="tag tag-green">精选必看</span>
+            </div>
+            <h3>${escapeHtml(n.title)}</h3>
+            <ul class="bullet-list" style="margin-top:8px;">
+              ${n.highlights.map((h) => `<li>${h}</li>`).join("")}
+            </ul>
+          </div>
+        </div>
+      </article>
+    `).join("");
+
+    $$("#sub-notes [data-note-idx]").forEach((img) => {
+      img.addEventListener("click", () => {
+        openLightbox(notes.map((n) => ({ src: n.img, caption: n.title })), Number(img.dataset.noteIdx));
+      });
+    });
+  }
+
   function renderPaperProblems() {
     const wrap = $("#sub-paper");
     wrap.innerHTML = STUDY.paperProblems.map((p, idx) => `
@@ -862,7 +1020,10 @@
   function buildPaCalculatorHtml() {
     return `
       <div class="calc-box">
-        <h4>🧮 高频功放导通角与电流分解 验算器</h4>
+        <div style="display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap;margin-bottom:8px;">
+          <h4 style="margin:0;">🧮 高频功放导通角与电流分解 验算器</h4>
+          <button class="btn btn-sm btn-outline" id="btn-pa-preset-retest" type="button">填入重修真卷四-2数据</button>
+        </div>
         <div class="calc-inputs">
           <label class="calc-field">g_c (A/V)<input id="pa-gc" type="number" step="any" value="0.4" /></label>
           <label class="calc-field">U_BZ (V)<input id="pa-ubz" type="number" step="any" value="0.6" /></label>
@@ -920,6 +1081,19 @@
       `;
     };
     ["#pa-gc", "#pa-ubz", "#pa-vbb", "#pa-ubm", "#pa-vcc", "#pa-xi"].forEach((s) => $(s).addEventListener("input", update));
+    const presetBtn = $("#btn-pa-preset-retest");
+    if (presetBtn) {
+      presetBtn.addEventListener("click", () => {
+        $("#pa-gc").value = "1";
+        $("#pa-ubz").value = "0.6";
+        $("#pa-vbb").value = "0.3";
+        $("#pa-ubm").value = "0.9";
+        $("#pa-vcc").value = "12";
+        $("#pa-xi").value = "0.9";
+        update();
+        showToast("已填入重修真卷 A 四-2 数据（θ≈70.5°, i_c1m≈0.263A）");
+      });
+    }
     update();
   }
 
@@ -973,6 +1147,8 @@
   }
 
   function initProblems() {
+    renderRetestExam();
+    renderHandwrittenNotes();
     renderPaperProblems();
     renderCalcTemplates();
     renderShortText();

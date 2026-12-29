@@ -562,15 +562,16 @@ window.STUDY_CONTENT = {
   calcTemplates: [
     {
       id: "calc1",
-      title: "母题 1：并联谐振回路计算（f₀、Rₚ、Q_L、B₀.₇）",
-      problem: "已知一并联谐振回路 L = 180 μH，C = 140 pF，线圈损耗内阻 r = 10 Ω（中心频率附近）。若电源内阻 R_s = 10 kΩ（接入系数 p₁ = 0.5），负载 R_L = 5 kΩ（接入系数 p₂ = 0.2），求 f₀、Q₀、Rₚ、有载品质因数 Q_L 及通频带 B₀.₇。",
+      title: "母题 1：并联谐振回路计算（f₀、Rₚ、Q_L、B₀.₇｜含匝数比折合等效电路）",
+      problem: "已知一并联谐振回路 L = 180 μH，C = 140 pF，线圈损耗内阻 r = 10 Ω（中心频率附近）。若电源内阻 R_s = 10 kΩ（接入系数 p₁ = n₁ = 0.5），负载 R_L = 5 kΩ（接入系数 p₂ = n₂ = 0.2），请：(1) 画出折合等效电路；(2) 求 f₀、Q₀、Rₚ、有载谐振电阻 R_e、有载品质因数 Q_e(Q_L) 及通频带 B₀.₇。",
       steps: [
-        "1. 谐振频率 f₀ = 1 / (2π√(LC)) = 1 / (2π√(180×10⁻⁶ × 140×10⁻¹²)) ≈ <strong>1.003 MHz</strong>（ω₀ ≈ 6.30×10⁶ rad/s）。",
-        "2. 空载品质因数 Q₀ = ω₀L / r = (6.30×10⁶ × 180×10⁻⁶) / 10 ≈ <strong>113.4</strong>。",
-        "3. 空载谐振阻抗 Rₚ = Q₀·ω₀L ≈ 113.4 × 1134 ≈ <strong>128.6 kΩ</strong>（电导 G₀ = 1/Rₚ ≈ 7.78 μS）。",
-        "4. 折合总电导 g_Σ = G₀ + p₁²/R_s + p₂²/R_L = 7.78 + 0.25×100 + 0.04×200 ≈ <strong>40.78 μS</strong>。",
-        "5. 有载品质因数 Q_L = 1 / (ω₀L·g_Σ) = 1 / (1134 × 40.78×10⁻⁶) ≈ <strong>21.6</strong>。",
-        "6. 通频带 B₀.₇ = f₀ / Q_L ≈ 1003 kHz / 21.6 ≈ <strong>46.4 kHz</strong>。"
+        "1. 折合等效电路（电子考纲综合题 3 常考第 1 问）：将 R_s 折合为 R_s/p₁²、R_L 折合为 R_L/p₂²，与回路空载谐振电阻 Rₚ 并联在 L、C 两端。",
+        "2. 谐振频率 f₀ = 1 / (2π√(LC)) = 1 / (2π√(180×10⁻⁶ × 140×10⁻¹²)) ≈ <strong>1.003 MHz</strong>（ω₀ ≈ 6.30×10⁶ rad/s）。",
+        "3. 空载品质因数 Q₀ = ω₀L / r = (6.30×10⁶ × 180×10⁻⁶) / 10 ≈ <strong>113.4</strong>。",
+        "4. 空载谐振阻抗 Rₚ = Q₀·ω₀L ≈ 113.4 × 1134 ≈ <strong>128.6 kΩ</strong>（电导 G₀ = 1/Rₚ ≈ 7.78 μS）。",
+        "5. 折合总电导 g_Σ = G₀ + p₁²/R_s + p₂²/R_L = 7.78 + 0.25×100 + 0.04×200 ≈ <strong>40.78 μS</strong>，有载谐振电阻 R_e = 1/g_Σ ≈ <strong>24.5 kΩ</strong>。",
+        "6. 有载品质因数 Q_e = 1 / (ω₀L·g_Σ) = 1 / (1134 × 40.78×10⁻⁶) ≈ <strong>21.6</strong>。",
+        "7. 通频带 B₀.₇ = f₀ / Q_e ≈ 1003 kHz / 21.6 ≈ <strong>46.4 kHz</strong>。"
       ],
       calculator: "tank"
     },
@@ -587,6 +588,19 @@ window.STUDY_CONTENT = {
         "6. 输出功率 P_o = ½ I_cm1 · ξ V_CC ≈ 0.5 × 0.313 × 10.8 ≈ <strong>1.69 W</strong>；直流功率 P_D = V_CC · I_c0 ≈ 2.09 W。"
       ],
       calculator: "pa"
+    },
+    {
+      id: "calc2b",
+      title: "母题 2B（重修真卷 A 四-2 原题）：正偏压功放转移特性与变幅判断",
+      problem: "谐振功率放大器的晶体管理想化转移特性斜率 g_c = 1 S，导通电压 U_BZ = 0.6 V，已知 V_BB = 0.3 V。cos71° ≈ 0.33，α₁(71°) = 0.439。(1) 当 u_im = 0.9 V 时，作 u_BE 和 i_c 波形，求导通角 θ₁ 和 i_c1m；(2) 当 u_im 减小到 0.6 V 时，说明导通角增加还是减小了？",
+      steps: [
+        "1. (1) 当 u_im = 0.9 V：cosθ₁ = (U_BZ − V_BB) / u_im = (0.6 − 0.3) / 0.9 ≈ <strong>0.333</strong> ⇒ <strong>θ₁ ≈ 71°</strong>。",
+        "2. 峰值电流：i_cmax = g_c(V_BB + u_im − U_BZ) = 1 × (0.3 + 0.9 − 0.6) = <strong>0.6 A</strong>。",
+        "3. 一次谐波电流振幅（<strong>⚠ 纠偏</strong>）：i_c1m = i_cmax · α₁(71°) = 0.6 × 0.439 ≈ <strong>0.263 A</strong>（卷面手写误算为 1.2 A，切勿照抄！）。",
+        "4. (2) 当 u_im 减小到 0.6 V：cosθ₂ = (0.6 − 0.3) / 0.6 = <strong>0.5</strong> ⇒ <strong>θ₂ = 60°</strong> &lt; 71°，故<strong>导通角减小</strong>（i_cmax 降为 0.3 A）。",
+        "5. 顺带提示：可点击上方母题 2 验算器中的「一键填入重修真卷四-2数据」直接核对！"
+      ],
+      calculator: null
     },
     {
       id: "calc3",
@@ -685,6 +699,217 @@ window.STUDY_CONTENT = {
         ["镜像频率干扰", "f_im = f_s + 2f_I（f_L = f_s + f_I）", "与 f_s 混频后也落在中频 f_I", "提高混频前预选器/高放选择性；提高 f_I"],
         ["中频干扰", "f_干扰 = f_I", "直接窜入中放", "加中频陷波器；提高前级选择性"],
         ["交调 / 互调干扰", "强干扰引起放大/混频非线性", "干扰调制转移到有用信号上", "提高前端线性度 / 加 AGC"]
+      ]
+    }
+  ],
+
+  retestExamA: {
+    title: "河南科技学院 2026-2027 电子专业《高频电子线路》重修真卷 A（纠偏标准版）",
+    warning: "同院真卷，客观题 15/15 单选与 15/15 判断均出自现有题库（仅打乱选项顺序），切忌背字母，务必记选项文字！原卷手写答案有多处错误，以下均为纠偏后标准答案。",
+    pages: [
+      { src: "assets/retest_exam/page_01.jpg", label: "第 1 页 · 卷首与单选 1–5" },
+      { src: "assets/retest_exam/page_02.jpg", label: "第 2 页 · 单选 6–15" },
+      { src: "assets/retest_exam/page_03.jpg", label: "第 3 页 · 判断 1–15 与问答 1–3" },
+      { src: "assets/retest_exam/page_04.jpg", label: "第 4 页 · 问答 4–5" },
+      { src: "assets/retest_exam/page_05.jpg", label: "第 5 页 · 综合题 1–2" },
+      { src: "assets/retest_exam/page_06.jpg", label: "第 6 页 · 综合题 3（已转正）" }
+    ],
+    mcq: [
+      { no: 1, stem: "超外差式接收机的结构特点是具有( )电路", ans: "D", text: "混频", note: "卷面答 D（对）" },
+      { no: 2, stem: "下列电路是线性电路的是( )", ans: "D", text: "高频小信号放大器", note: "⚠ 卷面误选 B" },
+      { no: 3, stem: "下列不属于高频振荡回路作用的是( )", ans: "A", text: "放大匹配", note: "卷面答 A（对）" },
+      { no: 4, stem: "高频电路中，晶体管的输入导纳在电路可等效为( )", ans: "B", text: "电导和电容并联", note: "卷面答 B（对）" },
+      { no: 5, stem: "二极管调幅器件具有( )功能", ans: "B", text: "相乘", note: "卷面答 B（对）" },
+      { no: 6, stem: "为了降低整机噪声，对接收机最前端电路的要求是( )", ans: "C", text: "功率增益高", note: "⚠ 卷面误选 B" },
+      { no: 7, stem: "功放电压利用系数相同时，导通角为( )°时输出效率最高", ans: "C", text: "70", note: "卷面答 C（对）" },
+      { no: 8, stem: "功放动态特性的 B 点是( )", ans: "D", text: "放大区与截止区的交点", note: "⚠ 卷面误选 A" },
+      { no: 9, stem: "增加负载电阻后，功放输出功率增加到最大值，功放原来工作于( )状态", ans: "A", text: "欠压", note: "⚠ 卷面误选 C" },
+      { no: 10, stem: "集电极调幅功放工作于( )", ans: "A", text: "过压", note: "⚠ 卷面误选 B" },
+      { no: 11, stem: "把功放的工作状态从临界调整为过压，正确的做法是( )", ans: "A", text: "减小 V_CC", note: "卷面答 A（对）" },
+      { no: 12, stem: "图示互感耦合振荡器电路是( )", ans: "B", text: "互感耦合型振荡器，同名端应是 1", note: "对应题库 image12.png" },
+      { no: 13, stem: "下面频率稳定度最高的电路是( )", ans: "B", text: "石英晶体振荡器", note: "卷面答 B（对）" },
+      { no: 14, stem: "频谱的线性搬移是指( )和( )不变", ans: "C", text: "频谱的相对大小、位置", note: "⚠ 卷面误选 A" },
+      { no: 15, stem: "单二极管调幅电路可以实现( )", ans: "D", text: "AM", note: "⚠ 卷面误选 C" }
+    ],
+    tf: [
+      { no: 1, stem: "LC 并联谐振回路中，电容量增加，谐振频率下降，品质因数也下降。", ans: "对", note: "f₀∝1/√(LC)，Q₀=(1/r)√(L/C)" },
+      { no: 2, stem: "小信号谐振放大器在广播系统中，主要用于接收机。", ans: "对", note: "用于高放与中放" },
+      { no: 3, stem: "中和电路只能对一个频率点实现完全中和。", ans: "对", note: "窄带中和特点" },
+      { no: 4, stem: "由于晶体管内部存在负反馈，引起放大器自激振荡。", ans: "错", note: "是内部正反馈引起" },
+      { no: 5, stem: "用万用表测得功放晶体管 be 之间直流电压为零，该晶体管不能正常工作。", ans: "错", note: "乙类偏置就是 0 V" },
+      { no: 6, stem: "高频功放的集电极电流分解中，谐波次数越高，电流幅值越大。", ans: "错", note: "谐波越高幅值越小" },
+      { no: 7, stem: "功放的直流电源馈电电路中电感和电源并联。", ans: "错", note: "高频扼流圈与电源串联" },
+      { no: 8, stem: "振荡器不需要输入交流信号。", ans: "对", note: "自激产生交流信号" },
+      { no: 9, stem: "与放大器一样，振荡器是一种能量转换器。", ans: "对", note: "直流电能转交流电能" },
+      { no: 10, stem: "石英晶体在振荡电路中可以作短路元件。", ans: "对", note: "串联型晶振 f=f_s 时低阻近短路" },
+      { no: 11, stem: "低频信号频率 300–3400 Hz，用 AM 调制，可以分配信道带宽为 8 kHz。", ans: "对", note: "B_AM=2×3.4=6.8 kHz ≤ 8 kHz" },
+      { no: 12, stem: "低频分量频率越小，相对于载波的位置越近。", ans: "对", note: "边频 f_c±F 距载波为 F" },
+      { no: 13, stem: "单边带调幅波是由双边带滤掉一个边带后获得，滤波后会丢失一部分调制信号信息。", ans: "错", note: "上下边带信息完全对称" },
+      { no: 14, stem: "乘法器调幅电路，只能产生 DSB 信号。", ans: "错", note: "加直流偏置 U_Q 可得 AM" },
+      { no: 15, stem: "包络检波器检波调制度为 1 时的 AM 波，一定会产生负峰切割失真。", ans: "对", note: "实际 R_L′<R_L，故 m_a=1 必切割" }
+    ],
+    qa: [
+      {
+        no: 1,
+        title: "无线通信系统中为什么要使用调制技术？",
+        syllabusRef: "题库简答原题",
+        answer: "① 减小天线尺寸、提高辐射效率（低频波长太长难以直接辐射）；② 实现频分多路复用，防止各路信号在空间混叠干扰，并改善传播特性。",
+        pitfall: ""
+      },
+      {
+        no: 2,
+        title: "惰性失真是什么？如何避免产生这种失真？",
+        syllabusRef: "信工考纲第 14 条",
+        answer: "二极管包络检波器中，放电时间常数 R_L·C 过大，电容放电跟不上包络下降速度，输出下降沿变缓慢斜直线（对角线切割失真）。避免措施：减小 R_L 或 C，满足 R_L·C ≤ √(1−m_a²)/(m_a Ω_max)。",
+        pitfall: ""
+      },
+      {
+        no: 3,
+        title: "如图 u_s 为双边带已调波，u_o 为低频信号，则 u_r 是什么信号？电路 A 是什么电路？",
+        syllabusRef: "第 5 章 · DSB 解调辨析",
+        answer: "u_r 是<strong>与载波同频同相的本地载波信号</strong>（满足 U_rm ≥ U_sm）；DSB <strong>加上</strong>本地载波后变成普通 AM 波，因此电路 A 是<strong>包络检波器</strong>。",
+        pitfall: "⚠ 卷面重点纠偏：图中圆圈是「+」加法器，不是「×」乘法器！只有换成乘法器时，后级才是低通滤波器。"
+      },
+      {
+        no: 4,
+        title: "画出图示电路的交流通路，说明电路类型。",
+        syllabusRef: "信工考纲第 12、13 条（与原纸质图 3 完全一致）",
+        answer: "E_c 交流接地、C_b 短路使基极接地；c-e 间接 C₁，e-地间接 C₂，c-地间接 L 与可变电容 C₃ 串联。电路类型为<strong>共基极改进型电容三点式（克拉泼，Clapp）LC 振荡器</strong>，需 ω &gt; 1/√(LC₃) 使 L-C₃ 支路呈感性。",
+        pitfall: ""
+      },
+      {
+        no: 5,
+        title: "已知调制信号和载波信号如图所示，分别画出调制度为 1 的 AM 和 DSB 的波形图。",
+        syllabusRef: "信工考纲第 4 条",
+        answer: "AM（m_a = 1）：包络在谷点刚好触及 0 轴（U_max = 2U_cm, U_min = 0），载波相位连续；DSB：包络呈 |cosΩt|，在调制信号过零点处高频载波发生 180° 相位反转。",
+        pitfall: ""
+      }
+    ],
+    comprehensive: [
+      {
+        no: 1,
+        title: "输入 u_s 频谱为 9~11.7 kHz 与 12.3~15 kHz（DSB），经乘法器与 u_r 相乘后再经滤波器输出低频 u_o(t)",
+        syllabusRef: "信工考纲第 2、15 条",
+        steps: [
+          "(1) 滤波器为<strong>低通滤波器（LPF）</strong>，整个电路实现<strong>同步检波（相干解调）</strong>。",
+          "(2) u_r 为<strong>同频同相本地载波信号</strong>，频率为上下边带对称中心 <strong>f_c = 12 kHz</strong>。",
+          "(3) u_o′(t) 的频谱（正频率部分）：包含搬移到基带的 <strong>0.3~3 kHz</strong>，以及二倍载频 24 kHz 附近的 <strong>21~23.7 kHz</strong> 与 <strong>24.3~27 kHz</strong>。"
+        ],
+        pitfall: "⚠ 卷面重点纠偏：原卷面第 (3) 问照搬了 9~15 kHz 的输入频谱，这是错的！相乘后必须向左/右搬移 ±12 kHz。"
+      },
+      {
+        no: 2,
+        title: "谐振功放转移特性计算（g_c=1 S, U_BZ=0.6 V, V_BB=0.3 V, u_im=0.9 V→0.6 V）",
+        syllabusRef: "信工考纲第 11 条",
+        steps: [
+          "(1) cosθ₁ = (0.6 − 0.3) / 0.9 ≈ 0.333 ⇒ <strong>θ₁ ≈ 71°</strong>；i_cmax = 1 × (0.3 + 0.9 − 0.6) = <strong>0.6 A</strong>；一次谐波振幅 <strong>i_c1m = 0.6 × 0.439 ≈ 0.263 A</strong>。",
+          "(2) u_im = 0.6 V 时，cosθ₂ = (0.6 − 0.3) / 0.6 = 0.5 ⇒ <strong>θ₂ = 60° &lt; 71°</strong>，<strong>导通角减小</strong>（i_cmax 降为 0.3 A）。"
+        ],
+        pitfall: "⚠ 卷面重点纠偏：原卷面第 (1) 问把 i_c1m 误算成了 1.2 A，正确结果应为 0.263 A！"
+      },
+      {
+        no: 3,
+        title: "变容二极管直接调频电路（原卷第 6 页，已倒图转正）",
+        syllabusRef: "范围提示：信工第 1–5 章不含调频推导",
+        steps: [
+          "振荡部分交流通路：C₅、C₆ 短路，高频扼流圈 L_c1、L_c2 开路，构成变容二极管部分接入的克拉泼振荡电路。",
+          "可直接借用的元件作用话术：R₄、R₅ 分压提供反向偏压；C₅ 隔直；R₂C₁ 与 R₃C₂ 分别为正、负电源去耦滤波器，防止公共电源引入干扰。"
+        ],
+        pitfall: "提示：第 6 章角度调制原理不在信工考纲内，只需借鉴画交流通路与元件作用的标准表述。"
+      }
+    ]
+  },
+
+  handwrittenNotes: [
+    {
+      id: "hn1",
+      img: "assets/handwritten_notes/note_01.jpg",
+      title: "1. 功放馈电方式、基极偏置与滤波匹配网络（计算 8）",
+      syllabusRef: "信工考纲第 9 条（原话命中）",
+      highlights: [
+        "给出老师认可的满分话术：集电极串馈 vs 并馈、基极自给偏压（靠高频扼流圈直流电阻或 R_B 获得反偏）。",
+        "输入/输出 L 形、π 形、T 形滤波匹配网络作用：将外接 50 Ω 负载变换为功放所需的匹配电阻并滤除高次谐波。"
+      ]
+    },
+    {
+      id: "hn2",
+      img: "assets/handwritten_notes/note_02.jpg",
+      title: "2. 并联谐振幅频/相频曲线 + 乘法器功能总表",
+      syllabusRef: "信工考纲第 1、2、15 条",
+      highlights: [
+        "并联谐振幅频与相频特性曲线直观对比 Q=50 与 Q=200 的陡峭度差异。",
+        "底部三行总表直接背诵：振幅调制（BPF 中心 ω_c）、同步检波（LPF）、混频（BPF 中心 ω_I）对应的输入与输出表达式。"
+      ]
+    },
+    {
+      id: "hn3",
+      img: "assets/handwritten_notes/note_03.jpg",
+      title: "3. 三点式振荡器基本结构与交流通路",
+      syllabusRef: "信工考纲第 12、13 条",
+      highlights: [
+        "清晰展示三点式基本电抗模型 jX₁、jX₂、jX₃ 与电感三点式、电容三点式标准交流通路。",
+        "配合“射同基反”准则，做题可直接照此模板画图。"
+      ]
+    },
+    {
+      id: "hn4",
+      img: "assets/handwritten_notes/note_04.jpg",
+      title: "4. 包络检波 AM 展开式和差化积化标准式",
+      syllabusRef: "信工考纲第 7、8 条",
+      highlights: [
+        "演示如何从展开式 u_s(t) = 2cos(ω_c t) + 0.3cos(ω_c+Ω)t + 0.3cos(ω_c−Ω)t 提公因式还原为 AM 标准式。",
+        "一眼读出载波振幅 U_cm = 2 V、f_c = 465 kHz、F = 4 kHz、调制度 m_a = 0.3。"
+      ]
+    },
+    {
+      id: "hn5",
+      img: "assets/handwritten_notes/note_05.jpg",
+      title: "5. 包络检波器 A / B / C 三点波形与表达式",
+      syllabusRef: "信工考纲第 7、8 条 & 5.4 考点",
+      highlights: [
+        "A 点（已调波输入）：U_max = 2.6 V，U_min = 1.4 V。",
+        "B 点（检波输出未隔直）：2 + 0.6cos(2π×4×10³t) V（含直流 2 V + 低频 0.6 V）。",
+        "C 点（隔直后纯低频）：0.6cos(2π×4×10³t) V。"
+      ]
+    },
+    {
+      id: "hn6",
+      img: "assets/handwritten_notes/note_06.jpg",
+      title: "6. 信号源/负载对谐振回路影响 + 并联型石英晶体振荡器",
+      syllabusRef: "信工考纲第 10、13 条 & 客观题",
+      highlights: [
+        "信号源/负载直接接入谐振回路的 3 大影响：Q 值下降、通频带变宽且选择性变差、可能偏移谐振频率。",
+        "并联型晶振原理图与交流通路：石英晶体在回路中起<strong>电感</strong>作用，构成并联谐振回路决定振荡频率。"
+      ]
+    },
+    {
+      id: "hn7",
+      img: "assets/handwritten_notes/note_07.jpg",
+      title: "7. 串联型石英晶体振荡器 + 单频 DSB 波形与频谱",
+      syllabusRef: "信工考纲第 4、8、13 条",
+      highlights: [
+        "串联型晶振交流通路：石英晶体串联在正反馈支路中，起<strong>选频开关（f=f_s 时近似短路）</strong>作用。",
+        "单频调制 DSB 表达式、过零点反相波形与双谱线（无载波）标准画法。"
+      ]
+    },
+    {
+      id: "hn8",
+      img: "assets/handwritten_notes/note_08.jpg",
+      title: "8. 单频调制单边带（SSB）波形与频谱",
+      syllabusRef: "信工考纲第 8 条",
+      highlights: [
+        "单频 SSB 表达式 u_SSB(t) = ½k_a U_rm cos(ω_c ± Ω)t。",
+        "注意防误判：单频调制时 SSB 的时域波形是等幅单频余弦波，频谱只有 1 根谱线。"
+      ]
+    },
+    {
+      id: "hn9",
+      img: "assets/handwritten_notes/note_09.jpg",
+      title: "9. AM / DSB / SSB / FM 波形与频谱特征速记",
+      syllabusRef: "信工考纲第 7、8 条",
+      highlights: [
+        "重点记前 3 条：AM（频谱 3 根）、DSB（波形对称过零反相、频谱 2 根）、SSB（频谱 1 根）。",
+        "FM 仅记“包络等幅、疏密变化、多根边频谱线”用于客观题辨识即可。"
       ]
     }
   ]

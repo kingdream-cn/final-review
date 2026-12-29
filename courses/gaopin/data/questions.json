@@ -5421,6 +5421,25 @@
       "assets/extra_pages/pptqb-2.png",
       "assets/extra_pages/pptqb-3.png",
       "assets/extra_pages/pptqb-4.png"
+    ],
+    "retest_exam": [
+      "assets/retest_exam/page_01.jpg",
+      "assets/retest_exam/page_02.jpg",
+      "assets/retest_exam/page_03.jpg",
+      "assets/retest_exam/page_04.jpg",
+      "assets/retest_exam/page_05.jpg",
+      "assets/retest_exam/page_06.jpg"
+    ],
+    "handwritten_notes": [
+      "assets/handwritten_notes/note_01.jpg",
+      "assets/handwritten_notes/note_02.jpg",
+      "assets/handwritten_notes/note_03.jpg",
+      "assets/handwritten_notes/note_04.jpg",
+      "assets/handwritten_notes/note_05.jpg",
+      "assets/handwritten_notes/note_06.jpg",
+      "assets/handwritten_notes/note_07.jpg",
+      "assets/handwritten_notes/note_08.jpg",
+      "assets/handwritten_notes/note_09.jpg"
     ]
   }
 }
