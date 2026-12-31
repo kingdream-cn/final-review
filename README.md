@@ -9,7 +9,7 @@
 | 通信原理 | `./courses/tongxin/index.html` | 412 题 · 10 章重点笔记 · 12 道计算与设计大题 |
 | 高频电子线路 | `./courses/gaopin/index.html` | 325 客观题 · 42 简答 · 15 条考纲、手写笔记与真题图库 |
 | 计算机网络 | `./courses/jiwang/study.html` / `quiz.html` | 图解 6 章+附录 · 6 大推演实验室 · 490 题库 + 独立 389 题刷题页 |
-| 习概 | `./courses/xigai/index.html` | 18 章 · 227 客观题 + 15 主观重点 + 模拟卷 |
+| 习概 | `./courses/xigai/index.html` | 18 章总览 · 227 客观题 + 15 主观重点 · 整体/分章刷 |
 | 毛概 | `./courses/maogai/index.html` | 9 章总览 · 440 客观题 · 整体/分章 + 模拟考 |
 
 ## 后续优化任意单科网页后的 3 种更新方式

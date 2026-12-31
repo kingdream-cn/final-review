@@ -1,6 +1,6 @@
 // 由 sync.py 自动生成，请勿手动编辑
 window.REVIEW_HUB_STATUS = {
-  "syncedAt": "2026-12-31 10:15",
+  "syncedAt": "2026-12-31 10:19",
   "courses": {
     "tongxin": {
       "ready": true,

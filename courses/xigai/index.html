@@ -1324,6 +1324,278 @@ html[data-theme="dark"] .toast {
   .workspace-grid, .essay-layout { display: block; }
   body { background: #fff; }
 }
+
+/* Chapter Overview & Quick Chapter Nav */
+.chapters-view {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+.chapters-hero {
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 20px 22px;
+  box-shadow: var(--shadow-sm);
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+.chapters-hero-top {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 12px;
+}
+.chapters-eyebrow {
+  font-size: 11.5px;
+  letter-spacing: 0.08em;
+  color: var(--primary);
+  font-weight: 700;
+}
+.chapters-hero h2 {
+  margin: 4px 0 4px;
+  font-family: var(--font-serif);
+  font-size: 22px;
+  color: var(--text);
+}
+.chapters-hero-sub {
+  margin: 0;
+  color: var(--text-2);
+  font-size: 13.5px;
+}
+.chapters-metrics {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+.ch-pill {
+  background: var(--card-soft);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+  padding: 6px 11px;
+  font-size: 12.5px;
+  color: var(--text-2);
+}
+.ch-pill strong { color: var(--text); font-size: 14px; margin-left: 4px; }
+.ch-pill.ok strong { color: var(--success); }
+.ch-pill.err strong { color: var(--danger); }
+.ch-track {
+  height: 7px;
+  border-radius: 999px;
+  background: var(--bg-elev);
+  overflow: hidden;
+}
+.ch-fill {
+  height: 100%;
+  border-radius: 999px;
+  background: var(--primary);
+  transition: width 0.3s ease;
+}
+.ch-hero-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 9px;
+}
+.ch-sec-head {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 10px;
+  padding: 0 2px;
+}
+.ch-sec-head h3 {
+  margin: 0;
+  font-family: var(--font-serif);
+  font-size: 17px;
+  color: var(--text);
+}
+.ch-sec-head span {
+  font-size: 12.5px;
+  color: var(--text-3);
+}
+.chapter-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 13px;
+}
+.chapter-card {
+  appearance: none;
+  text-align: left;
+  width: 100%;
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 15px 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+  cursor: pointer;
+  color: var(--text);
+  font-family: var(--font-sans);
+  box-shadow: var(--shadow-sm);
+  transition: transform 0.14s ease, border-color 0.14s ease, box-shadow 0.14s ease;
+}
+.chapter-card:hover {
+  transform: translateY(-2px);
+  border-color: var(--primary-border);
+  box-shadow: var(--shadow-md);
+}
+.chapter-card.is-essay {
+  border-color: var(--accent-border);
+  background: var(--accent-soft);
+}
+.chapter-card.is-active {
+  border-color: var(--primary);
+  box-shadow: 0 0 0 2px var(--primary-soft);
+}
+.chapter-card-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+}
+.chapter-set {
+  font-size: 11px;
+  letter-spacing: 0.08em;
+  color: var(--text-3);
+  font-weight: 700;
+}
+.chapter-status {
+  font-size: 11px;
+  font-weight: 700;
+  padding: 2px 8px;
+  border-radius: 999px;
+  background: var(--bg-elev);
+  color: var(--text-3);
+}
+.chapter-status.doing { background: var(--warning-soft); color: var(--warning); }
+.chapter-status.done { background: var(--success-soft); color: var(--success); }
+.chapter-short {
+  font-size: 12px;
+  font-weight: 700;
+  color: var(--primary);
+}
+.chapter-card.is-essay .chapter-short { color: var(--accent); }
+.chapter-title {
+  margin: 0;
+  font-family: var(--font-serif);
+  font-size: 15.5px;
+  line-height: 1.32;
+  color: var(--text);
+}
+.chapter-sub {
+  margin: 0;
+  font-size: 12px;
+  color: var(--text-2);
+  line-height: 1.45;
+  flex: 1;
+}
+.chapter-foot {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  font-size: 12px;
+  color: var(--text-3);
+  padding-top: 2px;
+}
+.chapter-foot strong { color: var(--text-2); }
+.chapter-foot .ch-ok { color: var(--success); font-weight: 700; }
+
+/* Sidebar compact chapter quick nav */
+.ch-nav-card {
+  margin-top: 12px;
+}
+.ch-nav-list {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  max-height: 360px;
+  overflow-y: auto;
+  padding-right: 3px;
+}
+.ch-nav-item {
+  appearance: none;
+  width: 100%;
+  text-align: left;
+  border: 1px solid transparent;
+  background: var(--card-soft);
+  border-radius: var(--radius-sm);
+  padding: 7px 9px;
+  cursor: pointer;
+  color: var(--text);
+  font-family: var(--font-sans);
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  transition: background 0.14s ease, border-color 0.14s ease;
+}
+.ch-nav-item:hover {
+  border-color: var(--border-strong);
+  background: var(--bg-elev);
+}
+.ch-nav-item.active {
+  background: var(--accent-soft);
+  border-color: var(--accent-border);
+  box-shadow: inset 3px 0 0 var(--accent);
+}
+.ch-nav-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 6px;
+  font-size: 12.5px;
+}
+.ch-nav-label {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  min-width: 0;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  font-weight: 600;
+}
+.ch-nav-dot {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: var(--border-strong);
+  flex-shrink: 0;
+}
+.ch-nav-item.active .ch-nav-dot { background: var(--accent); }
+.ch-nav-item.done .ch-nav-dot { background: var(--success); }
+.ch-nav-item.doing .ch-nav-dot { background: var(--warning); }
+.ch-nav-cnt {
+  font-size: 11.5px;
+  color: var(--text-3);
+  font-weight: 600;
+  flex-shrink: 0;
+}
+.ch-nav-bar {
+  height: 3px;
+  border-radius: 999px;
+  background: var(--border);
+  overflow: hidden;
+}
+.ch-nav-bar > i {
+  display: block;
+  height: 100%;
+  background: var(--primary);
+}
+.ch-nav-item.active .ch-nav-bar > i { background: var(--accent); }
+.ch-nav-item.done .ch-nav-bar > i { background: var(--success); }
+
+@media (max-width: 960px) {
+  .chapter-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (max-width: 600px) {
+  .chapters-hero { padding: 15px; }
+  .chapters-hero h2 { font-size: 19px; }
+  .chapter-grid { grid-template-columns: 1fr; }
+  .ch-nav-list { max-height: 240px; }
+}
 </style>
 </head>
 <body>
@@ -1339,7 +1611,8 @@ html[data-theme="dark"] .toast {
     </div>
 
     <nav class="nav-tabs" aria-label="主导航">
-      <button class="nav-tab active" data-view="practice">刷题练习</button>
+      <button class="nav-tab active" data-view="chapters">章节总览</button>
+      <button class="nav-tab" data-view="practice">刷题练习</button>
       <button class="nav-tab" data-view="recite">背题速览</button>
       <button class="nav-tab" data-view="memory">错题与记忆 <span class="tab-badge" id="navWrongBadge">0</span></button>
       <button class="nav-tab" data-view="exam">模拟测验</button>
@@ -1354,9 +1627,16 @@ html[data-theme="dark"] .toast {
 </header>
 
 <main class="app-main">
+  <!-- 0. Chapter Overview View -->
+  <section class="view-panel active" id="view-chapters">
+    <div id="chaptersViewHost"></div>
+  </section>
+
   <!-- 1. Practice View -->
-  <section class="view-panel active" id="view-practice">
+  <section class="view-panel" id="view-practice">
     <div class="card filter-bar">
+      <button class="btn btn-sm" id="pBackChaptersBtn" title="返回章节总览">← 章节总览</button>
+      <button class="btn btn-sm btn-soft" id="pOverallBtn" title="切换至全书 227 题整体模式">整体 227 题</button>
       <select class="field-select" id="pChapterSelect" aria-label="选择章节"></select>
       <select class="field-select" id="pTypeSelect" aria-label="选择题型">
         <option value="all">全部题型</option>
@@ -1400,6 +1680,13 @@ html[data-theme="dark"] .toast {
             <button class="btn btn-sm" style="flex:1" id="pRestartSessionBtn">重置本组作答态</button>
             <button class="btn btn-sm" id="closeDrawerBtn1" style="display:none">关闭</button>
           </div>
+        </div>
+        <div class="card card-pad ch-nav-card" style="padding:14px">
+          <div class="side-title">
+            <span>章节快速导航</span>
+            <span class="muted" id="pChNavTotal">227 题</span>
+          </div>
+          <div class="ch-nav-list" id="practiceChapterNav"></div>
         </div>
       </aside>
     </div>
@@ -1456,7 +1743,8 @@ html[data-theme="dark"] .toast {
 
 <nav class="bottom-nav" aria-label="手机导航">
   <div class="bottom-nav-inner">
-    <button class="bottom-tab active" data-view="practice"><span class="b-ico">✎</span><span>刷题</span></button>
+    <button class="bottom-tab active" data-view="chapters"><span class="b-ico">▦</span><span>章节</span></button>
+    <button class="bottom-tab" data-view="practice"><span class="b-ico">✎</span><span>刷题</span></button>
     <button class="bottom-tab" data-view="recite"><span class="b-ico">☰</span><span>背题</span></button>
     <button class="bottom-tab" data-view="memory"><span class="b-ico">⚑</span><span>错题</span></button>
     <button class="bottom-tab" data-view="exam"><span class="b-ico">◷</span><span>模拟</span></button>
@@ -1680,8 +1968,33 @@ const BANK = {"meta":{"title":"习近平新时代中国特色社会主义思想�
   const Q_BY_ID = {};
   BANK.objectiveQuestions.forEach(q => { Q_BY_ID[q.id] = q; });
 
+  const CHAPTER_META = [
+    { title: "习近平新时代中国特色社会主义思想的创立与地位", sub: "时代课题、“两个结合”与“十个明确”“十四个坚持”" },
+    { title: "新时代坚持和发展中国特色社会主义", sub: "主要矛盾转化、基本路线与“四个自信”" },
+    { title: "以中国式现代化全面推进中华民族伟大复兴", sub: "中国梦本质、中国式现代化特征与战略安排" },
+    { title: "坚持党的全面领导", sub: "最大优势、最高原则与党的领导制度体系" },
+    { title: "坚持以人民为中心", sub: "根本立场、群众路线与共同富裕" },
+    { title: "全面深化改革开放", sub: "总目标、国家治理现代化与高水平对外开放" },
+    { title: "推动高质量发展", sub: "新发展阶段、新发展理念与新发展格局" },
+    { title: "教育、科技、人才战略", sub: "第一生产力、第一资源与第一动力协同推进" },
+    { title: "发展全过程人民民主", sub: "人民当家作主、政治制度与爱国统一战线" },
+    { title: "全面依法治国", sub: "习近平法治思想、法治中国与依宪治国" },
+    { title: "建设社会主义文化强国", sub: "文化自信、意识形态领导权与核心价值观" },
+    { title: "保障和改善民生、加强社会建设", sub: "收入分配、就业社保与基层社会治理" },
+    { title: "建设社会主义生态文明", sub: "绿水青山就是金山银山与双碳绿色发展" },
+    { title: "维护和塑造国家安全", sub: "总体国家安全观、宗旨根本与重点领域安全" },
+    { title: "建设巩固国防和强大人民军队", sub: "党对军队绝对领导与新时代强军目标" },
+    { title: "“一国两制”和推进祖国完全统一", sub: "根本宗旨、港澳长治久安与解决台湾问题" },
+    { title: "中国特色大国外交与人类命运共同体", sub: "和平发展道路、“一带一路”与新型国际关系" },
+    { title: "全面从严治党", sub: "伟大自我革命、政治建设统领与反腐败斗争" }
+  ];
+
+  function getChapterMeta(idx) {
+    return CHAPTER_META[idx] || { title: "", sub: "" };
+  }
+
   // Runtime state
-  let currentView = "practice";
+  let currentView = "chapters";
   let autoNextTimer = null;
 
   const practice = {
@@ -1784,12 +2097,14 @@ const BANK = {"meta":{"title":"习近平新时代中国特色社会主义思想�
 
     let optsHtml = '<option value="all">全部章节 (' + BANK.objectiveQuestions.length + ')</option>';
     BANK.chapters.forEach(ch => {
+      const meta = getChapterMeta(ch.index);
       const qs = BANK.objectiveQuestions.filter(q => q.chapterIndex === ch.index);
       const done = qs.filter(q => {
         const s = getObjState(q.id);
         return s.correctCount > 0 || s.wrongCount > 0;
       }).length;
-      optsHtml += '<option value="' + ch.index + '">' + escHtml(ch.name) + ' (' + done + '/' + ch.count + ')</option>';
+      const fullLabel = meta.title ? (ch.name + ' · ' + meta.title) : ch.name;
+      optsHtml += '<option value="' + ch.index + '">' + escHtml(fullLabel) + ' (' + done + '/' + ch.count + ')</option>';
     });
     pSel.innerHTML = optsHtml;
     rSel.innerHTML = optsHtml;
@@ -1806,7 +2121,9 @@ const BANK = {"meta":{"title":"习近平新时代中国特色社会主义思想�
     document.querySelectorAll(".bottom-tab").forEach(el => el.classList.toggle("active", el.dataset.view === view));
     document.getElementById("fabSheetBtn").classList.toggle("visible", view === "practice");
     closeSheetDrawer();
-    if (view === "practice") {
+    if (view === "chapters") {
+      renderChapters();
+    } else if (view === "practice") {
       populateChapterSelects();
       renderPractice();
     } else if (view === "recite") {
@@ -1947,7 +2264,167 @@ const BANK = {"meta":{"title":"习近平新时代中国特色社会主义思想�
     }
   }
 
+  function startChapterOrOverall(chapterVal, scopeVal, shuffleQVal) {
+    practice.chapter = String(chapterVal);
+    practice.type = "all";
+    practice.scope = scopeVal || "all";
+    if (typeof shuffleQVal === "boolean") state.prefs.shuffleQ = shuffleQVal;
+    saveState();
+    populateChapterSelects();
+    document.getElementById("pChapterSelect").value = practice.chapter;
+    document.getElementById("pTypeSelect").value = "all";
+    document.getElementById("pScopeSelect").value = practice.scope;
+    rebuildPracticeList(true);
+    switchView("practice");
+  }
+
+  function renderChapters() {
+    const host = document.getElementById("chaptersViewHost");
+    if (!host) return;
+    const total = BANK.objectiveQuestions.length;
+    let doneTotal = 0, wrongTotal = 0, okAttempts = 0, allAttempts = 0;
+    BANK.objectiveQuestions.forEach(q => {
+      const s = getObjState(q.id);
+      if (s.correctCount > 0 || s.wrongCount > 0) doneTotal++;
+      if (s.inWrongBook) wrongTotal++;
+      okAttempts += s.correctCount || 0;
+      allAttempts += (s.correctCount || 0) + (s.wrongCount || 0);
+    });
+    const pct = total ? Math.round(doneTotal * 100 / total) : 0;
+    const acc = allAttempts ? Math.round(okAttempts * 100 / allAttempts) + "%" : "—";
+    const essayDone = BANK.essays.filter(e => {
+      const es = state.essays[e.id];
+      return es && es.status === "mastered";
+    }).length;
+
+    let html = '<div class="chapters-view">';
+    html += '<section class="chapters-hero">';
+    html += '<div class="chapters-hero-top">';
+    html += '<div>';
+    html += '<div class="chapters-eyebrow">WHOLE BANK · 18 CHAPTERS · ' + total + ' OBJECTIVE + ' + BANK.essays.length + ' ESSAYS</div>';
+    html += '<h2>习概期末 · 整体刷题与分章总览</h2>';
+    html += '<p class="chapters-hero-sub">先按 18 章逐个击破，也可一键切回全书 227 题整体刷题或筛老师划重点。数据仅保存在本机浏览器。</p>';
+    html += '</div>';
+    html += '<div class="chapters-metrics">';
+    html += '<span class="ch-pill">总进度<strong>' + doneTotal + '/' + total + '</strong></span>';
+    html += '<span class="ch-pill ok">正确率<strong>' + acc + '</strong></span>';
+    html += '<span class="ch-pill err">错题本<strong>' + wrongTotal + '</strong></span>';
+    html += '<span class="ch-pill">主观重点<strong>' + essayDone + '/' + BANK.essays.length + '</strong></span>';
+    html += '</div></div>';
+    html += '<div class="ch-track"><div class="ch-fill" style="width:' + pct + '%"></div></div>';
+    html += '<div class="ch-hero-actions">';
+    html += '<button class="btn btn-primary" id="chAllSeqBtn">整体顺序刷（' + total + '题）→</button>';
+    html += '<button class="btn" id="chAllRandBtn">整体随机刷</button>';
+    html += '<button class="btn btn-soft" id="chAllFocusBtn">★ 仅看老师划重点</button>';
+    html += '<button class="btn" id="chAllUnseenBtn">仅刷未做题</button>';
+    html += '<button class="btn" id="chAllWrongBtn">错题重练（' + wrongTotal + '）</button>';
+    html += '</div></section>';
+
+    html += '<div class="ch-sec-head"><h3>按章节刷（导论 + 17 章 + 主观重点）</h3><span>点击任意卡片进入本章练习</span></div>';
+    html += '<div class="chapter-grid">';
+    BANK.chapters.forEach(ch => {
+      const meta = getChapterMeta(ch.index);
+      const qs = BANK.objectiveQuestions.filter(q => q.chapterIndex === ch.index);
+      const done = qs.filter(q => {
+        const s = getObjState(q.id);
+        return s.correctCount > 0 || s.wrongCount > 0;
+      }).length;
+      const ok = qs.filter(q => {
+        const s = getObjState(q.id);
+        return s.lastCorrect === true;
+      }).length;
+      const chPct = qs.length ? Math.round(done * 100 / qs.length) : 0;
+      const stText = done === 0 ? "未开始" : done >= qs.length ? "已刷完" : "进行中";
+      const stCls = done === 0 ? "" : done >= qs.length ? "done" : "doing";
+      const setNo = "SET " + String(ch.index + 1).padStart(2, "0");
+      const activeCls = String(practice.chapter) === String(ch.index) ? " is-active" : "";
+
+      html += '<button type="button" class="chapter-card' + activeCls + '" data-ch-idx="' + ch.index + '">';
+      html += '<div class="chapter-card-top"><span class="chapter-set">' + setNo + '</span><span class="chapter-status ' + stCls + '">' + stText + '</span></div>';
+      html += '<span class="chapter-short">' + escHtml(ch.name) + '</span>';
+      html += '<h4 class="chapter-title">' + escHtml(meta.title || ch.name) + '</h4>';
+      html += '<p class="chapter-sub">' + escHtml(meta.sub || "") + '</p>';
+      html += '<div class="ch-track"><div class="ch-fill" style="width:' + chPct + '%"></div></div>';
+      html += '<div class="chapter-foot"><span><strong>' + done + '/' + qs.length + '</strong> 题</span><span class="ch-ok">对 ' + ok + '</span></div>';
+      html += '</button>';
+    });
+
+    // Essay card as SET 19 (dynamic count: 15)
+    const eStatusText = essayDone === 0 ? "待背诵" : essayDone >= BANK.essays.length ? "已掌握" : "背诵中";
+    const eStatusCls = essayDone === 0 ? "" : essayDone >= BANK.essays.length ? "done" : "doing";
+    html += '<button type="button" class="chapter-card is-essay" id="chEssayCard">';
+    html += '<div class="chapter-card-top"><span class="chapter-set">SET ' + String(BANK.chapters.length + 1).padStart(2, "0") + '</span><span class="chapter-status ' + eStatusCls + '">' + eStatusText + '</span></div>';
+    html += '<span class="chapter-short">主观重点 · ' + BANK.essays.length + ' 题</span>';
+    html += '<h4 class="chapter-title">主观重点要点背诵</h4>';
+    html += '<p class="chapter-sub">支持全遮默背、要点骨架、关键词挖空与自测提纲</p>';
+    html += '<div class="ch-track"><div class="ch-fill" style="width:' + (BANK.essays.length ? Math.round(essayDone * 100 / BANK.essays.length) : 0) + '%;background:var(--accent)"></div></div>';
+    html += '<div class="chapter-foot"><span><strong>' + essayDone + '/' + BANK.essays.length + '</strong> 题已掌握</span><span style="color:var(--accent);font-weight:700">去背诵 →</span></div>';
+    html += '</button>';
+    html += '</div></div>';
+
+    host.innerHTML = html;
+
+    document.getElementById("chAllSeqBtn").addEventListener("click", () => startChapterOrOverall("all", "all", false));
+    document.getElementById("chAllRandBtn").addEventListener("click", () => startChapterOrOverall("all", "all", true));
+    document.getElementById("chAllFocusBtn").addEventListener("click", () => startChapterOrOverall("all", "focus", false));
+    document.getElementById("chAllUnseenBtn").addEventListener("click", () => startChapterOrOverall("all", "unseen", false));
+    document.getElementById("chAllWrongBtn").addEventListener("click", () => startChapterOrOverall("all", "wrong", false));
+    host.querySelectorAll("[data-ch-idx]").forEach(btn => {
+      btn.addEventListener("click", () => startChapterOrOverall(btn.dataset.chIdx, "all", false));
+    });
+    const essayCard = document.getElementById("chEssayCard");
+    if (essayCard) essayCard.addEventListener("click", () => switchView("essay"));
+  }
+
+  function renderChapterQuickNav() {
+    const listEl = document.getElementById("practiceChapterNav");
+    const totalEl = document.getElementById("pChNavTotal");
+    if (!listEl) return;
+    const total = BANK.objectiveQuestions.length;
+    if (totalEl) totalEl.textContent = total + " 题";
+
+    const allDone = BANK.objectiveQuestions.filter(q => {
+      const s = getObjState(q.id);
+      return s.correctCount > 0 || s.wrongCount > 0;
+    }).length;
+    const allPct = total ? Math.round(allDone * 100 / total) : 0;
+    const allActive = String(practice.chapter) === "all";
+    const allCls = (allActive ? " active" : "") + (allDone >= total && total > 0 ? " done" : allDone > 0 ? " doing" : "");
+
+    let html = '<button type="button" class="ch-nav-item' + allCls + '" data-qnav-ch="all">';
+    html += '<div class="ch-nav-row"><span class="ch-nav-label"><i class="ch-nav-dot"></i>全部章节（整体）</span><span class="ch-nav-cnt">' + allDone + '/' + total + '</span></div>';
+    html += '<div class="ch-nav-bar"><i style="width:' + allPct + '%"></i></div></button>';
+
+    BANK.chapters.forEach(ch => {
+      const meta = getChapterMeta(ch.index);
+      const qs = BANK.objectiveQuestions.filter(q => q.chapterIndex === ch.index);
+      const done = qs.filter(q => {
+        const s = getObjState(q.id);
+        return s.correctCount > 0 || s.wrongCount > 0;
+      }).length;
+      const chPct = qs.length ? Math.round(done * 100 / qs.length) : 0;
+      const active = String(practice.chapter) === String(ch.index);
+      const cls = (active ? " active" : "") + (done >= qs.length && qs.length > 0 ? " done" : done > 0 ? " doing" : "");
+      const titleTip = meta.title ? (ch.name + " · " + meta.title) : ch.name;
+      html += '<button type="button" class="ch-nav-item' + cls + '" data-qnav-ch="' + ch.index + '" title="' + escHtml(titleTip) + '">';
+      html += '<div class="ch-nav-row"><span class="ch-nav-label"><i class="ch-nav-dot"></i>' + escHtml(ch.name) + '</span><span class="ch-nav-cnt">' + done + '/' + qs.length + '</span></div>';
+      html += '<div class="ch-nav-bar"><i style="width:' + chPct + '%"></i></div></button>';
+    });
+    listEl.innerHTML = html;
+
+    listEl.querySelectorAll("[data-qnav-ch]").forEach(btn => {
+      btn.addEventListener("click", () => {
+        practice.chapter = btn.dataset.qnavCh;
+        document.getElementById("pChapterSelect").value = practice.chapter;
+        rebuildPracticeList(true);
+        renderPractice();
+        closeSheetDrawer();
+      });
+    });
+  }
+
   function renderPractice() {
+    renderChapterQuickNav();
     const host = document.getElementById("practiceCardHost");
     const sheet = document.getElementById("practiceSheetGrid");
     const total = practice.list.length;
@@ -3256,6 +3733,13 @@ const BANK = {"meta":{"title":"习近平新时代中国特色社会主义思想�
     });
 
     // Practice filters
+    document.getElementById("pBackChaptersBtn").addEventListener("click", () => switchView("chapters"));
+    document.getElementById("pOverallBtn").addEventListener("click", () => {
+      practice.chapter = "all";
+      document.getElementById("pChapterSelect").value = "all";
+      rebuildPracticeList(true);
+      renderPractice();
+    });
     document.getElementById("pChapterSelect").addEventListener("change", e => { practice.chapter = e.target.value; rebuildPracticeList(true); renderPractice(); });
     document.getElementById("pTypeSelect").addEventListener("change", e => { practice.type = e.target.value; rebuildPracticeList(true); renderPractice(); });
     document.getElementById("pScopeSelect").addEventListener("change", e => { practice.scope = e.target.value; rebuildPracticeList(true); renderPractice(); });
@@ -3367,8 +3851,7 @@ const BANK = {"meta":{"title":"习近平新时代中国特色社会主义思想�
   populateChapterSelects();
   rebuildPracticeList(true);
   bindEvents();
-  document.getElementById("fabSheetBtn").classList.add("visible");
-  renderPractice();
+  switchView("chapters");
 })();
 </script>
 
