@@ -30,6 +30,7 @@ WATCH_TARGETS = [
     ROOT / "高频/07_复习网页",
     ROOT / "计网/计网图解复习室.html",
     ROOT / "计网/计网刷题.html",
+    ROOT / "计网/路由拓扑综合大题交互精讲.html",
     ROOT / "习概/习概刷题.html",
     ROOT / "毛概/index.html",
     ROOT / "毛概/assets",

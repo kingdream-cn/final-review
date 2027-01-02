@@ -229,6 +229,8 @@
     mode: persisted?.lastState?.mode || "chapters", // chapters | practice | recite | wrong | exam
     settings: { ...DEFAULT_SETTINGS, ...(persisted?.settings || {}) },
     progress: persisted?.progress && typeof persisted.progress === "object" ? persisted.progress : {},
+    subjectiveProgress: persisted?.subjectiveProgress && typeof persisted.subjectiveProgress === "object" ? persisted.subjectiveProgress : {},
+    subjectiveSettings: persisted?.subjectiveSettings && typeof persisted.subjectiveSettings === "object" ? persisted.subjectiveSettings : {},
     examHistory: Array.isArray(persisted?.examHistory) ? persisted.examHistory : [],
 
     filters: {
@@ -309,6 +311,8 @@
         version: 1,
         settings: state.settings,
         progress: state.progress,
+        subjectiveProgress: state.subjectiveProgress,
+        subjectiveSettings: state.subjectiveSettings,
         examHistory: state.examHistory.slice(0, 20),
         lastState: {
           mode: state.mode,
@@ -523,6 +527,12 @@
     $("statMastered").textContent = String(mastered);
     $("statBookmarked").textContent = String(bookmarked);
     $("overallProgressFill").style.width = `${Math.round((done / QUESTIONS.length) * 100)}%`;
+
+    const subjBadge = $("subjectiveTabBadge");
+    if (subjBadge && window.MAOGAI_SUBJECTIVE_UI) {
+      const sStats = window.MAOGAI_SUBJECTIVE_UI.getStats(state.subjectiveProgress);
+      subjBadge.textContent = `${sStats.mastered}/${sStats.total}`;
+    }
   }
 
   /* -------------------- Answer Recording -------------------- */
@@ -2177,9 +2187,37 @@
 
   /* -------------------- Answer Sheet Sidebar -------------------- */
 
+  const subjectiveHost = {
+    getSettings: () => state.subjectiveSettings,
+    setSettings: (next) => {
+      state.subjectiveSettings = next;
+      saveState();
+    },
+    getProgress: (tid) => state.subjectiveProgress[tid] || null,
+    getAllProgress: () => state.subjectiveProgress,
+    setProgress: (tid, nextRec) => {
+      state.subjectiveProgress[tid] = nextRec;
+      saveState();
+    },
+    onProgressChange: () => {
+      updateStats();
+    },
+    rerender: () => {
+      renderCurrentView();
+      renderSheet();
+    },
+    toast: (msg) => showToast(msg),
+    closeMobileSheet: () => closeMobileSheet(),
+  };
+
   function renderSheet() {
     const body = $("sheetBody");
     clearEl(body);
+
+    if (state.mode === "subjective" && window.MAOGAI_SUBJECTIVE_UI) {
+      window.MAOGAI_SUBJECTIVE_UI.renderSheet(body, $("sheetTitle"), subjectiveHost);
+      return;
+    }
 
     if (state.mode === "exam" && (state.exam.stage === "active" || state.exam.stage === "report")) {
       $("sheetTitle").textContent = state.exam.stage === "active" ? "本卷答题卡" : "成绩答题卡";
@@ -2405,7 +2443,9 @@
     else if (state.mode === "practice") renderPracticeView(container);
     else if (state.mode === "recite") renderReciteView(container);
     else if (state.mode === "wrong") renderWrongView(container);
-    else renderExamView(container);
+    else if (state.mode === "subjective" && window.MAOGAI_SUBJECTIVE_UI) {
+      window.MAOGAI_SUBJECTIVE_UI.render(container, subjectiveHost);
+    } else renderExamView(container);
   }
 
   /* -------------------- Modals & Drawer -------------------- */
@@ -2496,6 +2536,8 @@
         source: BANK.meta.sourceFile,
         settings: state.settings,
         progress: state.progress,
+        subjectiveProgress: state.subjectiveProgress,
+        subjectiveSettings: state.subjectiveSettings,
         examHistory: state.examHistory,
       };
       const blob = new Blob([JSON.stringify(payload, null, 2)], { type: "application/json;charset=utf-8" });
@@ -2521,6 +2563,12 @@
             throw new Error("invalid schema");
           }
           state.progress = parsed.progress;
+          if (parsed.subjectiveProgress && typeof parsed.subjectiveProgress === "object") {
+            state.subjectiveProgress = parsed.subjectiveProgress;
+          }
+          if (parsed.subjectiveSettings && typeof parsed.subjectiveSettings === "object") {
+            state.subjectiveSettings = parsed.subjectiveSettings;
+          }
           if (parsed.settings && typeof parsed.settings === "object") {
             state.settings = { ...DEFAULT_SETTINGS, ...parsed.settings };
           }
@@ -2558,6 +2606,8 @@
       state.resetConfirmArmed = false;
       btn.textContent = "重置全部学习记录";
       state.progress = {};
+      state.subjectiveProgress = {};
+      state.subjectiveSettings = {};
       state.examHistory = [];
       state.sessionGraded.clear();
       state.sessionMultiDraft.clear();
@@ -2709,6 +2759,11 @@
       } else {
         handleExamChoiceKey(q, k, e);
       }
+      return;
+    }
+
+    if (state.mode === "subjective" && window.MAOGAI_SUBJECTIVE_UI) {
+      window.MAOGAI_SUBJECTIVE_UI.handleKeyDown(e, subjectiveHost);
       return;
     }
 

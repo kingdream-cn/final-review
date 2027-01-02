@@ -1,6 +1,6 @@
 // 由 sync.py 自动生成，请勿手动编辑
 window.REVIEW_HUB_STATUS = {
-  "syncedAt": "2026-12-31 10:19",
+  "syncedAt": "2027-01-02 21:39",
   "courses": {
     "tongxin": {
       "ready": true,
@@ -16,7 +16,8 @@ window.REVIEW_HUB_STATUS = {
     "jiwang": {
       "ready": true,
       "entry": "./courses/jiwang/study.html",
-      "quizEntry": "./courses/jiwang/quiz.html"
+      "quizEntry": "./courses/jiwang/quiz.html",
+      "routingEntry": "./courses/jiwang/routing.html"
     },
     "xigai": {
       "ready": true,

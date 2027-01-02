@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>毛概客观题刷题与记忆回顾（2023版 · 440题）</title>
+  <title>毛概刷题与背诵台（客观440题 · 主观16题）</title>
   <link rel="stylesheet" href="assets/styles.css" />
 </head>
 <body>
@@ -27,6 +27,10 @@
           <span class="tab-badge" id="wrongTabBadge">0</span>
         </button>
         <button class="mode-tab" data-mode="exam" role="tab" aria-selected="false">模拟自测</button>
+        <button class="mode-tab" data-mode="subjective" role="tab" aria-selected="false">
+          主观题背诵
+          <span class="tab-badge" id="subjectiveTabBadge">0/16</span>
+        </button>
       </nav>
 
       <div class="topbar-actions">
@@ -252,6 +256,8 @@
             <tr><td><kbd>S</kbd></td><td>收藏 / 取消收藏当前题</td></tr>
             <tr><td><kbd>Esc</kbd></td><td>关闭弹窗或收起抽屉</td></tr>
             <tr><td><kbd>?</kbd></td><td>打开此快捷键说明</td></tr>
+            <tr><td><kbd>1</kbd> / <kbd>2</kbd> / <kbd>3</kbd></td><td>主观题：快速自评待巩固 / 待复习 / 已掌握</td></tr>
+            <tr><td><kbd>Space</kbd></td><td>主观题挖空全显全遮 / 抽背逐点揭晓</td></tr>
           </tbody>
         </table>
       </div>
@@ -263,6 +269,8 @@
 
   <!-- 离线直开题库数据与主脚本 -->
   <script src="data/questions.js"></script>
+  <script src="data/subjective.js"></script>
+  <script src="assets/subjective.js"></script>
   <script src="assets/app.js"></script>
 
 <!-- REVIEW_HUB_FLOAT_START -->

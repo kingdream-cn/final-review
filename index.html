@@ -574,6 +574,18 @@
       gap: 8px;
     }
 
+    .btn-pair {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 8px;
+    }
+
+    .btn-pair .btn {
+      padding: 8px 8px;
+      font-size: 12.5px;
+      white-space: nowrap;
+    }
+
     .btn {
       display: inline-flex;
       align-items: center;
@@ -858,6 +870,7 @@
         "cn-study-room-read-v1",
         "cn-study-room-answers-v1",
         "cn-study-room-theme",
+        "cn-routing-v2-stage",
         "hf_review_state_v1",
         "hf_review_theme_v1",
         "xigai_study_state_v1",
@@ -871,7 +884,7 @@
         courses: {
           tongxin: { ready: true, entry: "./courses/tongxin/index.html" },
           gaopin: { ready: false, entry: "./courses/gaopin/index.html", detectedKeys: [] },
-          jiwang: { ready: true, entry: "./courses/jiwang/study.html", quizEntry: "./courses/jiwang/quiz.html" },
+          jiwang: { ready: true, entry: "./courses/jiwang/study.html", quizEntry: "./courses/jiwang/quiz.html", routingEntry: "./courses/jiwang/routing.html" },
           xigai: { ready: true, entry: "./courses/xigai/index.html" },
           maogai: { ready: true, entry: "./courses/maogai/index.html" }
         }
@@ -905,8 +918,8 @@
           accent: "#7c3aed",
           soft: "rgba(124, 58, 237, 0.12)",
           cover: "./covers/gaopin.webp",
-          desc: "325 客观题 · 42 简答 · 15 条考纲、手写笔记与真题图库",
-          baseTotal: 325
+          desc: "130 客观题 · 42 简答 · 15 条考纲、手写笔记与真题图库",
+          baseTotal: 130
         },
         {
           slug: "jiwang",
@@ -916,7 +929,7 @@
           accent: "#0d9488",
           soft: "rgba(13, 148, 136, 0.12)",
           cover: "./covers/jiwang.webp",
-          desc: "图解 6 章+附录 · 6 大推演实验室 · 490 题库",
+          desc: "图解 6 章+附录 · 6 大推演 · 490 题库 · 路由拓扑精讲",
           baseTotal: 389
         },
         {
@@ -938,7 +951,7 @@
           accent: "#b45309",
           soft: "rgba(180, 83, 9, 0.12)",
           cover: "./covers/maogai.webp",
-          desc: "9 章总览 · 440 客观题 · 整体/分章 + 模拟考",
+          desc: "9 章总览 · 440 客观题 + 16 专题主观题 · 整体/分章 + 模拟考",
           baseTotal: 440
         }
       ];
@@ -1057,9 +1070,9 @@
           return {
             done,
             wrong,
-            total: 325,
-            pct: Math.min(100, Math.round((done / 325) * 100)),
-            mainText: `已刷 ${done} / 325 题`,
+            total: 130,
+            pct: Math.min(100, Math.round((done / 130) * 100)),
+            mainText: `已刷 ${done} / 130 题`,
             extra: mastered > 0 ? [`考纲已掌握 ${mastered} 项`] : []
           };
         }
@@ -1092,9 +1105,9 @@
         return {
           done,
           wrong,
-          total: 325,
-          pct: Math.min(100, Math.round((done / 325) * 100)),
-          mainText: done > 0 ? `已刷 ${done} / 325 题` : "已刷 0 / 325 题",
+          total: 130,
+          pct: Math.min(100, Math.round((done / 130) * 100)),
+          mainText: done > 0 ? `已刷 ${done} / 130 题` : "已刷 0 / 130 题",
           extra: wrong > 0 ? [`错题 ${wrong}`] : []
         };
       }
@@ -1227,9 +1240,16 @@
           } else if (def.slug === "jiwang") {
             const studyHref = st.entry || "./courses/jiwang/study.html";
             const quizHref = st.quizEntry || "./courses/jiwang/quiz.html";
+            const routingHref = st.routingEntry || "";
+            const subBtns = routingHref
+              ? `<div class="btn-pair">
+                  <a class="btn btn-secondary" href="${esc(quizHref)}" data-course="jiwang" data-label="计网 · 独立刷题页">独立刷题 (389题)</a>
+                  <a class="btn btn-secondary" href="${esc(routingHref)}" data-course="jiwang" data-label="计网 · 路由拓扑精讲">路由拓扑精讲</a>
+                </div>`
+              : `<a class="btn btn-secondary" href="${esc(quizHref)}" data-course="jiwang" data-label="计网 · 独立刷题页">独立刷题页 (389题)</a>`;
             actionsHtml = `
               <a class="btn btn-primary" href="${esc(studyHref)}" data-course="jiwang" data-label="计网 · 图解复习室">图解复习室 →</a>
-              <a class="btn btn-secondary" href="${esc(quizHref)}" data-course="jiwang" data-label="计网 · 独立刷题页">独立刷题页 (389题)</a>
+              ${subBtns}
             `;
           } else {
             actionsHtml = `<a class="btn btn-primary" href="${esc(st.entry)}" data-course="${esc(def.slug)}" data-label="${esc(def.title)}">开始复习 →</a>`;

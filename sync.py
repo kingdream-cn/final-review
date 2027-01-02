@@ -421,10 +421,21 @@ def sync_tongxin() -> dict:
 def sync_jiwang() -> dict:
     src_study = require_file(ROOT / "计网/计网图解复习室.html", "计网图解复习室")
     src_quiz = require_file(ROOT / "计网/计网刷题.html", "计网刷题")
+    src_routing = ROOT / "计网/路由拓扑综合大题交互精讲.html"
     out_dir = COURSES / "jiwang"
     reset_dir(out_dir)
     write_html_with_float(src_study, out_dir / "study.html")
     write_html_with_float(src_quiz, out_dir / "quiz.html")
+    result = {
+        "ready": True,
+        "entry": "./courses/jiwang/study.html",
+        "quizEntry": "./courses/jiwang/quiz.html",
+    }
+    msg_files = [str(out_dir / "study.html"), str(out_dir / "quiz.html")]
+    if src_routing.is_file():
+        write_html_with_float(src_routing, out_dir / "routing.html")
+        result["routingEntry"] = "./courses/jiwang/routing.html"
+        msg_files.append(str(out_dir / "routing.html"))
     redirect_html = """<!doctype html>
 <html lang="zh-CN">
 <head>
@@ -440,12 +451,8 @@ def sync_jiwang() -> dict:
 </html>
 """
     (out_dir / "index.html").write_text(redirect_html, encoding="utf-8")
-    print(f"[OK] jiwang  -> {out_dir / 'study.html'}, {out_dir / 'quiz.html'}")
-    return {
-        "ready": True,
-        "entry": "./courses/jiwang/study.html",
-        "quizEntry": "./courses/jiwang/quiz.html",
-    }
+    print(f"[OK] jiwang  -> {', '.join(msg_files)}")
+    return result
 
 
 def sync_xigai() -> dict:
